@@ -1017,21 +1017,6 @@ Umalator 分叉：浏览器竞速模拟、技能图、构筑对比与技能集�
 
 ---
 
-### 210. [Qu1ckSc0p3r/xxx-umamusume-pretty-derby-mod-free-download](https://github.com/Qu1ckSc0p3r/xxx-umamusume-pretty-derby-mod-free-download)
-
-**干什么的**
-
-无简介；据名疑似赛马娘 Mod 免费下载类仓库，内容未核实。
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 0 · Java · 最后更新 2026-12-03
-
----
 
 ### 211. [Slashito-promt/Uma-Musume-API](https://github.com/Slashito-promt/Uma-Musume-API)
 
@@ -2161,21 +2146,6 @@ SGDK 迷你项目（世嘉 MD 开发）。
 
 ---
 
-### 278. [TheCing/uma-slides](https://github.com/TheCing/uma-slides)
-
-**干什么的**
-
-处女座杯 Oshi 奖幻灯片查看器。
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 2 · Python · 复刻 1 · 最后更新 2026-11-19
-
----
 
 ### 279. [uma-shiyanshi/uma-festa-mobile-ai](https://github.com/uma-shiyanshi/uma-festa-mobile-ai)
 
