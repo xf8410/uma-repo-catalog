@@ -58,21 +58,6 @@ VPNGate VPN 列表（用于玩赛马娘）
 
 ---
 
-### 4. [Ricardo-Juniorr/Login-Page](https://github.com/Ricardo-Juniorr/Login-Page)
-
-**干什么的**
-
-训练练习用登录页面，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · HTML · 最后更新 2022-12-03
-
----
 
 ### 5. [200git/Umamusume-Chara-Id](https://github.com/200git/Umamusume-Chara-Id)
 
@@ -664,21 +649,6 @@ chieri bot 赛马娘模块部分代码
 
 ---
 
-### 40. [RickFerreira/Circuit-Training](https://github.com/RickFerreira/Circuit-Training)
-
-**干什么的**
-
-用 React+TypeScript 组织健身训练回路、动作清单与计时器的网站，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 2 · TypeScript · 最后更新 2022-06-21
-
----
 
 ### 41. [azmiao/umamusume_news](https://github.com/azmiao/umamusume_news)
 
