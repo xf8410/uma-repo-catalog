@@ -1866,21 +1866,6 @@ React 版赛马娘 Wiki
 
 ---
 
-### 730. [fredericocapolo7/PrimalTraining-Elite-Fitness-Strength-Gym](https://github.com/fredericocapolo7/PrimalTraining-Elite-Fitness-Strength-Gym)
-
-**干什么的**
-
-PrimalTraining 是一个专注于高表现和力量的训练中心，提供精英级设施以助突破身体极限。凭借先进的方法，该健身房既服务于运动员 q…
-
-**现在还能用吗**
-
-🟡 数月没更新，需核对版本
-
-**游戏版本：** 未知
-
-⭐ 0 · CSS · 最后更新 2026-05-22
-
----
 
 ### 731. [Itssym/UmamusumeCalculator](https://github.com/Itssym/UmamusumeCalculator)
 
