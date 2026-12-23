@@ -22,7 +22,7 @@
 
 **游戏版本：** 未知
 
-⭐ 1 · Python · Fork 2 · 最后更新 2023-12-31
+⭐ 1 · Python · 复刻 2 · 最后更新 2023-12-31
 
 ---
 
@@ -38,7 +38,7 @@
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 1 · HTML · 最后更新 2023-12-24
 
@@ -56,7 +56,7 @@ Hoi4ウマ娘MOD作成
 
 **游戏版本：** 未知
 
-**分类：** mod_hook_il2cpp
+**分类：** 模组/IL2CPP钩子
 
 ⭐ 0 · 最后更新 2023-12-15
 
@@ -74,7 +74,7 @@ Hoi4ウマ娘MOD作成
 
 **游戏版本：** 未知
 
-⭐ 9 · Python · Fork 4 · 最后更新 2023-12-14
+⭐ 9 · Python · 复刻 4 · 最后更新 2023-12-14
 
 ---
 
@@ -90,7 +90,7 @@ Hoi4ウマ娘MOD作成
 
 **游戏版本：** 未知
 
-⭐ 2 · JavaScript · Fork 1 · 最后更新 2023-11-30
+⭐ 2 · JavaScript · 复刻 1 · 最后更新 2023-11-30
 
 ---
 
@@ -130,7 +130,7 @@ Hoi4ウマ娘MOD作成
 
 **干什么的**
 
-A "Video Training" é uma startup que possui uma plataforma de streaming de vídeos particulares para que as empresas possam realizar treinamento com os funcionários. Nessa plataforma, os funcionários d…
+“Video Training”是一家拥有私人视频流媒体平台的初创公司，供企业为员工开展培训。在该平台上，员工的…
 
 **现在还能用吗**
 
@@ -138,7 +138,7 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **游戏版本：** 未知
 
-⭐ 0 · Java · Fork 1 · 最后更新 2023-11-25
+⭐ 0 · Java · 复刻 1 · 最后更新 2023-11-25
 
 ---
 
@@ -146,7 +146,7 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **干什么的**
 
-A "Video Training" é uma startup que possui uma plataforma de streaming de vídeos particulares para que as empresas possam realizar treinamento com os funcionários. Nessa plataforma, os funcionários d…
+“Video Training”是一家初创公司，拥有一个私有视频流平台，供企业对员工进行培训。在该平台上，员工们……
 
 **现在还能用吗**
 
@@ -154,9 +154,9 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **游戏版本：** 未知
 
-⭐ 0 · TypeScript · Fork 1 · 最后更新 2023-11-25
+⭐ 0 · TypeScript · 复刻 1 · 最后更新 2023-11-25
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -188,7 +188,7 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · Python · 最后更新 2023-10-26
 
@@ -214,7 +214,7 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **干什么的**
 
-ウマ娘の育成レース出場計画を支援するツール
+支援赛马娘育成比赛出赛计划的工具
 
 **现在还能用吗**
 
@@ -222,9 +222,9 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 0 · Vue · Fork 1 · 最后更新 2023-10-20
+⭐ 0 · Vue · 复刻 1 · 最后更新 2023-10-20
 
 ---
 
@@ -248,7 +248,7 @@ A "Video Training" é uma startup que possui uma plataforma de streaming de víd
 
 **干什么的**
 
-This repository consists of the feature visualization of VGG-16 deep model by training on CIFAR-10 and MedNIST datasets.
+本仓库包含在 CIFAR-10 和 MedNIST 数据集上训练的 VGG-16 深度模型的特征可视化。
 
 **现在还能用吗**
 
@@ -256,7 +256,7 @@ This repository consists of the feature visualization of VGG-16 deep model by tr
 
 **游戏版本：** 未知
 
-⭐ 0 · Python · Fork 1 · 最后更新 2023-10-14
+⭐ 0 · Python · 复刻 1 · 最后更新 2023-10-14
 
 ---
 
@@ -272,7 +272,7 @@ This repository consists of the feature visualization of VGG-16 deep model by tr
 
 **游戏版本：** 未知
 
-⭐ 7 · Java · Fork 1 · 最后更新 2023-10-07
+⭐ 7 · Java · 复刻 1 · 最后更新 2023-10-07
 
 ---
 
@@ -288,7 +288,7 @@ This repository consists of the feature visualization of VGG-16 deep model by tr
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script, simulator_ai_training, mod_hook_il2cpp
+**分类：** 自动化/机器人脚本、模拟/AI育成、模组/IL2CPP钩子
 
 ⭐ 4 · Python · 最后更新 2023-10-06
 
@@ -298,7 +298,7 @@ This repository consists of the feature visualization of VGG-16 deep model by tr
 
 **干什么的**
 
-replace umamusume models
+替换赛马娘模型
 
 **现在还能用吗**
 
@@ -306,9 +306,9 @@ replace umamusume models
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 30 · Python · Fork 3 · 最后更新 2023-10-03
+⭐ 30 · Python · 复刻 3 · 最后更新 2023-10-03
 
 ---
 
@@ -324,7 +324,7 @@ replace umamusume models
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · JavaScript · 最后更新 2023-09-29
 
@@ -350,7 +350,7 @@ replace umamusume models
 
 **干什么的**
 
-Página de informações sobre uma consultoria de treino.
+一家训练咨询公司的信息页面。
 
 **现在还能用吗**
 
@@ -414,7 +414,7 @@ Página de informações sobre uma consultoria de treino.
 
 **干什么的**
 
-umamusume gacha history website
+赛马娘抽卡记录网站
 
 **现在还能用吗**
 
@@ -422,7 +422,7 @@ umamusume gacha history website
 
 **游戏版本：** 未知
 
-**分类：** website_wiki_guide
+**分类：** 网站/百科/攻略
 
 ⭐ 2 · TypeScript · 最后更新 2023-09-08
 
@@ -432,7 +432,7 @@ umamusume gacha history website
 
 **干什么的**
 
-Umamusume Protocol Client
+赛马娘协议客户端
 
 **现在还能用吗**
 
@@ -440,9 +440,9 @@ Umamusume Protocol Client
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 7 · C# · Fork 3 · 最后更新 2023-09-06
+⭐ 7 · C# · 复刻 3 · 最后更新 2023-09-06
 
 ---
 
@@ -458,9 +458,9 @@ Umamusume Protocol Client
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 2 · Java · Fork 1 · 最后更新 2023-09-05
+⭐ 2 · Java · 复刻 1 · 最后更新 2023-09-05
 
 标记：archived
 
@@ -478,7 +478,7 @@ Umamusume Protocol Client
 
 **游戏版本：** 未知
 
-⭐ 8 · Python · Fork 1 · 最后更新 2023-09-02
+⭐ 8 · Python · 复刻 1 · 最后更新 2023-09-02
 
 ---
 
@@ -494,7 +494,7 @@ Umamusume Protocol Client
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 5 · Python · 最后更新 2023-08-29
 
@@ -504,7 +504,7 @@ Umamusume Protocol Client
 
 **干什么的**
 
-Esse projeto é a continuação de um outro chamado AluraBooks, desenvolvido durante o curso JS: Consumindo e tratando dados de uma API.
+该项目是另一个名为 AluraBooks 的项目的续作，开发于课程《JS：消费和处理 API 数据》期间。
 
 **现在还能用吗**
 
@@ -520,7 +520,7 @@ Esse projeto é a continuação de um outro chamado AluraBooks, desenvolvido dur
 
 **干什么的**
 
-App Reply: Navegação e Layouts Adaptáveis com Jetpack Compose App Android aprimorado com navegação intuitiva e layouts adaptáveis usando Jetpack Compose. Baseado em um projeto existente, foram feitas …
+Reply 应用：使用 Jetpack Compose 的导航与自适应布局，一款采用 Jetpack Compose、具有直观导航和自适应布局的增强版 Android 应用。基于现有项目，做了…
 
 **现在还能用吗**
 
@@ -568,7 +568,7 @@ App Reply: Navegação e Layouts Adaptáveis com Jetpack Compose App Android apr
 
 **干什么的**
 
-研究開発リテラシー最終課題
+研究开发素养最终课题
 
 **现在还能用吗**
 
@@ -576,7 +576,7 @@ App Reply: Navegação e Layouts Adaptáveis com Jetpack Compose App Android apr
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2023-07-25
 
@@ -610,7 +610,7 @@ vits-umamusume-voice-synthesizer镜像下载
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Dockerfile · 最后更新 2023-07-16
 
@@ -636,7 +636,7 @@ PC 版窗口尺寸记忆恢复工具
 
 **干什么的**
 
-Simulando uma aplicação de internet banking
+模拟一个网上银行应用
 
 **现在还能用吗**
 
@@ -668,7 +668,7 @@ Simulando uma aplicação de internet banking
 
 **干什么的**
 
-umamusume-localify for UnityMono
+面向 UnityMono 的 umamusume-localify
 
 **现在还能用吗**
 
@@ -700,7 +700,7 @@ teio.moe 网站源码
 
 **干什么的**
 
-Basic simulation of Umamusume mechanics in Python
+用 Python 对赛马娘机制进行基础模拟
 
 **现在还能用吗**
 
@@ -708,7 +708,7 @@ Basic simulation of Umamusume mechanics in Python
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
 ⭐ 0 · Jupyter Notebook · 最后更新 2023-06-20
 
@@ -750,7 +750,7 @@ Basic simulation of Umamusume mechanics in Python
 
 **干什么的**
 
-Criação de uma API para uma clínica médica. Projeto desenvolvido para fixar os conhecimentos na nova versão do Spring Boot
+创建一个医疗诊所的 API。为巩固新版 Spring Boot 知识而开发的项目
 
 **现在还能用吗**
 
@@ -766,7 +766,7 @@ Criação de uma API para uma clínica médica. Projeto desenvolvido para fixar 
 
 **干什么的**
 
-Umamusume info screenshot stitcher that works purely on the web client side.
+纯在网页客户端运行的赛马娘信息截图拼接工具。
 
 **现在还能用吗**
 
@@ -774,11 +774,11 @@ Umamusume info screenshot stitcher that works purely on the web client side.
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 4 · JavaScript · 最后更新 2023-05-27
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -794,7 +794,7 @@ Umamusume info screenshot stitcher that works purely on the web client side.
 
 **游戏版本：** 未知
 
-⭐ 7 · Python · Fork 2 · 最后更新 2023-05-21
+⭐ 7 · Python · 复刻 2 · 最后更新 2023-05-21
 
 ---
 
@@ -826,11 +826,11 @@ AMPL 项目，赛马娘题材细节不明（无描述）
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
-⭐ 5 · C++ · Fork 1 · 最后更新 2023-05-06
+⭐ 5 · C++ · 复刻 1 · 最后更新 2023-05-06
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 标记：archived
 
@@ -912,7 +912,7 @@ AMPL 项目，赛马娘题材细节不明（无描述）
 
 **游戏版本：** 未知
 
-⭐ 17 · Python · Fork 3 · 最后更新 2023-04-09
+⭐ 17 · Python · 复刻 3 · 最后更新 2023-04-09
 
 ---
 
@@ -920,7 +920,7 @@ AMPL 项目，赛马娘题材细节不明（无描述）
 
 **干什么的**
 
-ウマ娘のキャラや衣装、ライブのIDと名前を確認できます
+可以查看赛马娘角色、服装和 Live 的 ID 与名称
 
 **现在还能用吗**
 
@@ -928,7 +928,7 @@ AMPL 项目，赛马娘题材细节不明（无描述）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 2 · C# · 最后更新 2023-03-25
 
@@ -946,7 +946,7 @@ AMPL 项目，赛马娘题材细节不明（无描述）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · JavaScript · 最后更新 2023-03-23
 
@@ -988,7 +988,7 @@ Discord 生日/定时活动机器人
 
 **干什么的**
 
-hexo page floating window plugin
+Hexo 页面悬浮窗插件
 
 **现在还能用吗**
 
@@ -996,7 +996,7 @@ hexo page floating window plugin
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 1 · JavaScript · 最后更新 2023-03-10
 
@@ -1006,7 +1006,7 @@ hexo page floating window plugin
 
 **干什么的**
 
-This application simply displays the window of the DMM version of Umamusume in full screen on the most suitable display automatically according to portrait or landscape screen. Administrator privilege…
+本应用会根据横竖屏自动选择最合适的显示器，以全屏显示 DMM 版赛马娘窗口。管理员权限…
 
 **现在还能用吗**
 
@@ -1014,11 +1014,11 @@ This application simply displays the window of the DMM version of Umamusume in f
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · C# · 最后更新 2023-03-09
 
-许可：Apache-2.0
+许可：Apache-2.0 许可证（宽松开源）
 
 ---
 
@@ -1034,7 +1034,7 @@ This application simply displays the window of the DMM version of Umamusume in f
 
 **游戏版本：** 未知
 
-⭐ 50 · Shell · Fork 33 · 最后更新 2023-03-01
+⭐ 50 · Shell · 复刻 33 · 最后更新 2023-03-01
 
 ---
 
@@ -1042,7 +1042,7 @@ This application simply displays the window of the DMM version of Umamusume in f
 
 **干什么的**
 
-aka AtCoder
+又名 AtCoder
 
 **现在还能用吗**
 
@@ -1066,7 +1066,7 @@ compare updated text/比较提取的更新文本
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · Python · 最后更新 2023-02-02
 
@@ -1076,7 +1076,7 @@ compare updated text/比较提取的更新文本
 
 **干什么的**
 
-Visual dashboard to analyse the training process for the UMAP ML method
+用于分析 UMAP 机器学习方法训练过程的可视化仪表盘
 
 **现在还能用吗**
 
@@ -1092,7 +1092,7 @@ Visual dashboard to analyse the training process for the UMAP ML method
 
 **干什么的**
 
-Compare json texts in two folders with the same structure of organization.
+比较两个组织结构相同的文件夹中的 JSON 文本。
 
 **现在还能用吗**
 
@@ -1100,7 +1100,7 @@ Compare json texts in two folders with the same structure of organization.
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 1 · Python · 最后更新 2023-01-31
 
@@ -1110,7 +1110,7 @@ Compare json texts in two folders with the same structure of organization.
 
 **干什么的**
 
-Uma aplicação web para montar treinos de academia e salvar os dados no localStorage do navegador.
+一个用于编排健身训练并将数据保存在浏览器 localStorage 中的 Web 应用。
 
 **现在还能用吗**
 
@@ -1134,7 +1134,7 @@ Uma aplicação web para montar treinos de academia e salvar os dados no localSt
 
 **游戏版本：** 未知
 
-⭐ 0 · TeX · Fork 1 · 最后更新 2023-01-28
+⭐ 0 · TeX · 复刻 1 · 最后更新 2023-01-28
 
 ---
 
@@ -1174,7 +1174,7 @@ Uma aplicação web para montar treinos de academia e salvar os dados no localSt
 
 **干什么的**
 
-A ideia é desenvolver um SPA (aplicação de página única) Internet Banking com o Angular na Versão 6. Apesar dessa ser a nova versão do Framework, vocês podem seguir os tutoriais a partir da versão 2 e…
+目标是用 Angular 第 6 版开发一个 SPA（单页应用）网上银行。尽管这是框架的新版本，你们仍可从第 2 版起跟随教程和…
 
 **现在还能用吗**
 
@@ -1198,9 +1198,9 @@ A ideia é desenvolver um SPA (aplicação de página única) Internet Banking c
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
-⭐ 8 · Fork 3 · 最后更新 2023-01-04
+⭐ 8 · 复刻 3 · 最后更新 2023-01-04
 
 ---
 
