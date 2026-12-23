@@ -22,7 +22,7 @@
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis
+**分类：** 数据工具/分析
 
 ⭐ 0 · Python · 最后更新 2026-11-17
 
@@ -40,7 +40,7 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training, data_tools_analysis
+**分类：** 模拟/AI育成、数据工具/分析
 
 ⭐ 0 · Python · 最后更新 2026-11-17
 
@@ -58,7 +58,7 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training
+**分类：** 模拟/AI育成
 
 ⭐ 0 · Python · 最后更新 2026-11-17
 
@@ -76,7 +76,7 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training, website_wiki_guide
+**分类：** 模拟/AI育成、网站/百科/攻略
 
 ⭐ 0 · TypeScript · 最后更新 2026-11-17
 
@@ -94,7 +94,7 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training, data_tools_analysis
+**分类：** 模拟/AI育成、数据工具/分析
 
 ⭐ 0 · 最后更新 2026-11-17
 
@@ -112,7 +112,7 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** localization_translation, data_tools_analysis, fangame_clone
+**分类：** 本地化翻译、数据工具/分析、同人游戏
 
 ⭐ 0 · 最后更新 2026-11-17
 
@@ -130,11 +130,11 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 6 · C# · Fork 3 · 最后更新 2026-11-16
+⭐ 6 · C# · 复刻 3 · 最后更新 2026-11-16
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -150,11 +150,11 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
 ⭐ 2 · HTML · 最后更新 2026-11-16
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -210,7 +210,7 @@ Uma Musume 育成剧本 反汇编与运行时数据实测档案：方法论、�
 
 **干什么的**
 
-An Umamusume stat gain calculator (mainly built for global server)
+一个赛马娘属性增长计算器（主要为国际服而作）
 
 **现在还能用吗**
 
@@ -218,7 +218,7 @@ An Umamusume stat gain calculator (mainly built for global server)
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
 ⭐ 0 · JavaScript · 最后更新 2026-11-15
 
@@ -244,7 +244,7 @@ An Umamusume stat gain calculator (mainly built for global server)
 
 **干什么的**
 
-NGS et microbiome 2026 : analyse 16S rRNA reproductible du cancer du poumon avec R - ISBST-UMA, 13 novembre 2026 (PRC Microbiote et cancer du poumon)
+NGS 与微生物组 2026：用 R 对肺癌 16S rRNA 进行可复现分析 - ISBST-UMA，2026 年 11 月 13 日（PRC 肺微生物组与癌症）
 
 **现在还能用吗**
 
@@ -260,7 +260,7 @@ NGS et microbiome 2026 : analyse 16S rRNA reproductible du cancer du poumon avec
 
 **干什么的**
 
-A comprehensive Umamusume Pretty Derby fan guide with character profiles, music previews, news feeds, and birthday tracking, powered by a community API.
+一份全面的《赛马娘 Pretty Derby》粉丝指南，包含角色资料、音乐预览、新闻订阅和生日追踪，由社区 API 驱动。
 
 **现在还能用吗**
 
@@ -268,7 +268,7 @@ A comprehensive Umamusume Pretty Derby fan guide with character profiles, music 
 
 **游戏版本：** 未知
 
-**分类：** data_dataset_scraper_api
+**分类：** 数据集/抓取/接口
 
 ⭐ 0 · TypeScript · 最后更新 2026-11-14
 
@@ -318,7 +318,7 @@ A comprehensive Umamusume Pretty Derby fan guide with character profiles, music 
 
 **游戏版本：** 未知
 
-⭐ 186 · Python · Fork 142 · 最后更新 2026-11-13
+⭐ 186 · Python · 复刻 142 · 最后更新 2026-11-13
 
 ---
 
@@ -358,7 +358,7 @@ A comprehensive Umamusume Pretty Derby fan guide with character profiles, music 
 
 **干什么的**
 
-Uma Musume high-efficiency inheritable skill support card search
+《赛马娘》高效可继承技能支援卡搜索
 
 **现在还能用吗**
 
@@ -366,11 +366,11 @@ Uma Musume high-efficiency inheritable skill support card search
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2026-11-13
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -378,7 +378,7 @@ Uma Musume high-efficiency inheritable skill support card search
 
 **干什么的**
 
-Why Umamusume: Pretty Derby (JP) cannot run on macOS or Linux: a file-level comparison of the JP and Global Steam builds
+为什么《赛马娘 Pretty Derby》（日服）无法在 macOS 或 Linux 上运行：日服与国际服 Steam 版本的文件级比较
 
 **现在还能用吗**
 
@@ -386,7 +386,7 @@ Why Umamusume: Pretty Derby (JP) cannot run on macOS or Linux: a file-level comp
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-11-13
 
@@ -396,7 +396,7 @@ Why Umamusume: Pretty Derby (JP) cannot run on macOS or Linux: a file-level comp
 
 **干什么的**
 
-Python Programming Industrial Training Portfolio – Projects 1, 2 and 3. A collection of practical Python projects developed during my internship at DecodeLabs.
+Python 编程工业培训作品集——项目 1、2 和 3。我在 DecodeLabs 实习期间开发的一组实用 Python 项目。
 
 **现在还能用吗**
 
@@ -492,7 +492,7 @@ Pixiv 每日排行（赛马娘与鸣潮）
 
 **干什么的**
 
-Red social de Uma Musume - Umastagram
+赛马娘社交网络 - Umastagram
 
 **现在还能用吗**
 
@@ -500,7 +500,7 @@ Red social de Uma Musume - Umastagram
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 2 · PHP · 最后更新 2026-11-11
 
@@ -590,7 +590,7 @@ WhatsApp 赛马娘机器人（描述标注已停用）
 
 **干什么的**
 
-bring your favorite uma in a simil subway surfer game
+在一款类似《地铁跑酷》的游戏中带上你最喜欢的赛马娘
 
 **现在还能用吗**
 
@@ -598,7 +598,7 @@ bring your favorite uma in a simil subway surfer game
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2026-11-11
 
@@ -608,7 +608,7 @@ bring your favorite uma in a simil subway surfer game
 
 **干什么的**
 
-RAG practice for umamusume global docs
+针对《赛马娘》国际服文档的 RAG 练习
 
 **现在还能用吗**
 
@@ -616,7 +616,7 @@ RAG practice for umamusume global docs
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C# · 最后更新 2026-11-11
 
@@ -634,9 +634,9 @@ RAG practice for umamusume global docs
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
-⭐ 0 · Python · Fork 1 · 最后更新 2026-11-11
+⭐ 0 · Python · 复刻 1 · 最后更新 2026-11-11
 
 ---
 
@@ -644,7 +644,7 @@ RAG practice for umamusume global docs
 
 **干什么的**
 
-ウマ娘の評価点を計算する
+计算《赛马娘》的评价点
 
 **现在还能用吗**
 
@@ -652,7 +652,7 @@ RAG practice for umamusume global docs
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis
+**分类：** 数据工具/分析
 
 ⭐ 3 · HTML · 最后更新 2026-11-10
 
@@ -710,7 +710,7 @@ Steam 团队赛成绩 OCR 捕获，转 TXT/Excel
 
 **干什么的**
 
-Human resources management desktop app in C# WinForms (.NET Framework 4.7.2): add, edit, delete and sort employees with their jobs, salaries and completed training courses.
+C# WinForms（.NET Framework 4.7.2）人力资源管理桌面应用：添加、编辑、删除和排序员工及其职位、薪资和已完成的培训课程。
 
 **现在还能用吗**
 
@@ -726,7 +726,7 @@ Human resources management desktop app in C# WinForms (.NET Framework 4.7.2): ad
 
 **干什么的**
 
-React/TypeScript planner for Uma Musume gacha resources.
+用于规划赛马娘抽卡资源的 React/TypeScript 工具。
 
 **现在还能用吗**
 
@@ -734,7 +734,7 @@ React/TypeScript planner for Uma Musume gacha resources.
 
 **游戏版本：** 未知
 
-⭐ 0 · TypeScript · Fork 1 · 最后更新 2026-11-10
+⭐ 0 · TypeScript · 复刻 1 · 最后更新 2026-11-10
 
 ---
 
@@ -790,7 +790,7 @@ Telegram 机器人：转发 uma-index 英译漫画
 
 **干什么的**
 
-umamusume fangame made in gb studio
+用 GB Studio 制作的赛马娘同人游戏
 
 **现在还能用吗**
 
@@ -798,7 +798,7 @@ umamusume fangame made in gb studio
 
 **游戏版本：** 未知
 
-**分类：** game_fangame
+**分类：** 同人游戏
 
 ⭐ 0 · C · 最后更新 2026-11-09
 
@@ -848,7 +848,7 @@ X/Twitter 赛马娘翻译漫画索引归档
 
 **游戏版本：** 未知
 
-⭐ 0 · TypeScript · Fork 1 · 最后更新 2026-11-08
+⭐ 0 · TypeScript · 复刻 1 · 最后更新 2026-11-08
 
 ---
 
@@ -896,11 +896,11 @@ Steam Global 比赛记录器：房间赛、冠军赛、技能发动、选手统�
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
 ⭐ 0 · HTML · 最后更新 2026-11-07
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -916,11 +916,11 @@ Steam Global 比赛记录器：房间赛、冠军赛、技能发动、选手统�
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 202 · C# · Fork 29 · 最后更新 2026-11-06
+⭐ 202 · C# · 复刻 29 · 最后更新 2026-11-06
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -936,7 +936,7 @@ Steam Global 比赛记录器：房间赛、冠军赛、技能发动、选手统�
 
 **游戏版本：** 未知
 
-⭐ 26 · Java · Fork 14 · 最后更新 2026-11-06
+⭐ 26 · Java · 复刻 14 · 最后更新 2026-11-06
 
 ---
 
@@ -976,7 +976,7 @@ GPT-SoVITS 赛马娘语音合成
 
 **干什么的**
 
-Umamusume RolePlay for Deepseek harness
+面向 DeepSeek 框架的赛马娘角色扮演
 
 **现在还能用吗**
 
@@ -984,11 +984,11 @@ Umamusume RolePlay for Deepseek harness
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 1 · TypeScript · 最后更新 2026-11-06
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -1060,7 +1060,7 @@ MMD 赛马娘着色器
 
 **干什么的**
 
-Uma Collector: Umamusume ekranindan Uma, kart ve takim okuyan Windows uygulamasi (UmaUma sitesi icin)
+Uma Collector：从《赛马娘》画面读取赛马娘、卡牌和队伍的 Windows 应用（供 UmaUma 网站使用）
 
 **现在还能用吗**
 
@@ -1068,7 +1068,7 @@ Uma Collector: Umamusume ekranindan Uma, kart ve takim okuyan Windows uygulamasi
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-11-05
 
@@ -1078,7 +1078,7 @@ Uma Collector: Umamusume ekranindan Uma, kart ve takim okuyan Windows uygulamasi
 
 **干什么的**
 
-this is a umamusume clone with a simple python engine in TTY but it later can have a graphic 2D pixel art mode,thanks for watching
+这是一个赛马娘克隆游戏，在 TTY 中使用简单的 Python 引擎，但之后可以有图形化 2D 像素艺术模式，感谢观看
 
 **现在还能用吗**
 
@@ -1086,11 +1086,11 @@ this is a umamusume clone with a simple python engine in TTY but it later can ha
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · 最后更新 2026-11-04
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -1106,7 +1106,7 @@ CSD2401/CSD2451 软件工程课程项目（Umapyoi 引擎）。
 
 **游戏版本：** 未知
 
-⭐ 0 · C++ · Fork 4 · 最后更新 2026-11-04
+⭐ 0 · C++ · 复刻 4 · 最后更新 2026-11-04
 
 ---
 
@@ -1130,7 +1130,7 @@ CSD2401/CSD2451 软件工程课程项目（Umapyoi 引擎）。
 
 **干什么的**
 
-A Uma Musume site is currently under development; some sections are being secured, and features are being added. It will be updated in the future.
+一个赛马娘网站目前正在开发中；部分板块正在加固，功能正在添加，未来会更新。
 
 **现在还能用吗**
 
@@ -1138,7 +1138,7 @@ A Uma Musume site is currently under development; some sections are being secure
 
 **游戏版本：** 未知
 
-**分类：** website_wiki_guide
+**分类：** 网站/百科/攻略
 
 ⭐ 0 · HTML · 最后更新 2026-11-04
 
@@ -1148,7 +1148,7 @@ A Uma Musume site is currently under development; some sections are being secure
 
 **干什么的**
 
-A web application designed for randomize selection of Uma Musume racetrack with randomized conditions.
+一个用于随机选择赛马娘赛道及随机条件的网页应用。
 
 **现在还能用吗**
 
@@ -1188,7 +1188,7 @@ Windows MuMu 赛马娘丸善斯基自主养成刷粉丝 Skill：Python 配置与
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · Python · 最后更新 2026-11-04
 
@@ -1206,7 +1206,7 @@ Windows MuMu 赛马娘丸善斯基自主养成刷粉丝 Skill：Python 配置与
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-11-03
 
@@ -1216,7 +1216,7 @@ Windows MuMu 赛马娘丸善斯基自主养成刷粉丝 Skill：Python 配置与
 
 **干什么的**
 
-Replaces graves from Deadlock with Manhattan Cafe
+将《Deadlock》中的 Graves 替换为曼哈顿咖啡
 
 **现在还能用吗**
 
@@ -1224,7 +1224,7 @@ Replaces graves from Deadlock with Manhattan Cafe
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 0 · 最后更新 2026-11-03
 
@@ -1266,7 +1266,7 @@ Replaces graves from Deadlock with Manhattan Cafe
 
 **干什么的**
 
-Tools for 2nd Anniversary Selector Support Card Uma Musume
+《赛马娘》2 周年自选支援卡工具
 
 **现在还能用吗**
 
@@ -1274,7 +1274,7 @@ Tools for 2nd Anniversary Selector Support Card Uma Musume
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis
+**分类：** 数据工具/分析
 
 ⭐ 0 · JavaScript · 最后更新 2026-11-01
 
@@ -1300,7 +1300,7 @@ Tools for 2nd Anniversary Selector Support Card Uma Musume
 
 **干什么的**
 
-Simple tool pooling together data about umas and tracks for Umamusume: Pretty Derby
+汇总《赛马娘 Pretty Derby》马娘与赛道数据的简单工具
 
 **现在还能用吗**
 
@@ -1308,11 +1308,11 @@ Simple tool pooling together data about umas and tracks for Umamusume: Pretty De
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · JavaScript · 最后更新 2026-10-31
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -1320,7 +1320,7 @@ Simple tool pooling together data about umas and tracks for Umamusume: Pretty De
 
 **干什么的**
 
-A desktop companion for Uma Musume: Pretty Derby (Global). Plan careers on the community meta, race builds in a Rust port of Moomoolator, and see your collection at your real limit breaks. Free, offline, for Windows.
+《赛马娘 Pretty Derby》（国际服）桌面伴侣工具。按社区主流配装规划育成，用 Rust 移植版 Moomoolator 模拟比赛构筑，并按真实突破上限查看你的收藏。免费、离线、适用于 Windows。
 
 **现在还能用吗**
 
@@ -1328,11 +1328,11 @@ A desktop companion for Uma Musume: Pretty Derby (Global). Plan careers on the c
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
-⭐ 3 · Rust · Fork 2 · 最后更新 2026-10-30
+⭐ 3 · Rust · 复刻 2 · 最后更新 2026-10-30
 
-许可：GPL-3.0
+许可：GPL-3.0 许可证（开源，衍生作品须同样开源）
 
 ---
 
@@ -1348,7 +1348,7 @@ A desktop companion for Uma Musume: Pretty Derby (Global). Plan careers on the c
 
 **游戏版本：** 未知
 
-⭐ 0 · GDScript · Fork 1 · 最后更新 2026-10-30
+⭐ 0 · GDScript · 复刻 1 · 最后更新 2026-10-30
 
 ---
 
@@ -1404,7 +1404,7 @@ A desktop companion for Uma Musume: Pretty Derby (Global). Plan careers on the c
 
 **干什么的**
 
-mod Elden Ring
+艾尔登法环模组
 
 **现在还能用吗**
 
@@ -1412,7 +1412,7 @@ mod Elden Ring
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 0 · C++ · 最后更新 2026-10-29
 
@@ -1422,7 +1422,7 @@ mod Elden Ring
 
 **干什么的**
 
-Umagrid - daily Umamusume grid trivia game
+Umagrid——每日赛马娘网格问答游戏
 
 **现在还能用吗**
 
@@ -1430,7 +1430,7 @@ Umagrid - daily Umamusume grid trivia game
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2026-10-29
 
@@ -1440,7 +1440,7 @@ Umagrid - daily Umamusume grid trivia game
 
 **干什么的**
 
-sito fatto per divertimento per sperimentare con modelli 3d, NON HO DIRITTI SU UMAMUSUME
+为好玩而制作、用于尝试 3D 模型的网站，我对《赛马娘》没有权利
 
 **现在还能用吗**
 
@@ -1448,7 +1448,7 @@ sito fatto per divertimento per sperimentare con modelli 3d, NON HO DIRITTI SU U
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2026-10-29
 
@@ -1466,7 +1466,7 @@ sito fatto per divertimento per sperimentare con modelli 3d, NON HO DIRITTI SU U
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2026-10-29
 
@@ -1492,7 +1492,7 @@ sito fatto per divertimento per sperimentare con modelli 3d, NON HO DIRITTI SU U
 
 **干什么的**
 
-Umamusume race camera, broadcast overlay and visual controls
+赛马娘比赛摄像机、直播叠加层与视觉控制
 
 **现在还能用吗**
 
@@ -1500,7 +1500,7 @@ Umamusume race camera, broadcast overlay and visual controls
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · Rust · 最后更新 2026-10-28
 
@@ -1630,7 +1630,7 @@ Umamusume race camera, broadcast overlay and visual controls
 
 **游戏版本：** 未知
 
-⭐ 42 · Python · Fork 5 · 最后更新 2026-10-27
+⭐ 42 · Python · 复刻 5 · 最后更新 2026-10-27
 
 ---
 
@@ -1686,7 +1686,7 @@ Umamusume race camera, broadcast overlay and visual controls
 
 **干什么的**
 
-Linguagem de programação inspirado em Umamusume
+受赛马娘启发的编程语言
 
 **现在还能用吗**
 
@@ -1694,11 +1694,11 @@ Linguagem de programação inspirado em Umamusume
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C++ · 最后更新 2026-10-26
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -1762,7 +1762,7 @@ Linguagem de programação inspirado em Umamusume
 
 **游戏版本：** 未知
 
-⭐ 2 · HTML · Fork 1 · 最后更新 2026-10-24
+⭐ 2 · HTML · 复刻 1 · 最后更新 2026-10-24
 
 ---
 
@@ -1778,7 +1778,7 @@ Another uma musume exporter, cross-platform | 另一个UMA导出器，支持跨�
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 2 · Python · 最后更新 2026-10-24
 
@@ -1788,7 +1788,7 @@ Another uma musume exporter, cross-platform | 另一个UMA导出器，支持跨�
 
 **干什么的**
 
-Career helper for Umamusume: Pretty Derby (Steam). It reads game state from memory (read-only) and will drive a URA Finale career in advisor → supervised → auto modes.
+《赛马娘 Pretty Derby》（Steam）育成助手。它从内存读取游戏状态（只读），将以顾问 → 监督 → 自动模式推进 URA 总决赛育成。（有封号风险）
 
 **现在还能用吗**
 
@@ -1796,7 +1796,7 @@ Career helper for Umamusume: Pretty Derby (Steam). It reads game state from memo
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · C# · 最后更新 2026-10-24
 
@@ -1814,7 +1814,7 @@ Career helper for Umamusume: Pretty Derby (Steam). It reads game state from memo
 
 **游戏版本：** 未知
 
-⭐ 0 · HTML · Fork 1 · 最后更新 2026-10-24
+⭐ 0 · HTML · 复刻 1 · 最后更新 2026-10-24
 
 ---
 
@@ -1846,7 +1846,7 @@ Career helper for Umamusume: Pretty Derby (Steam). It reads game state from memo
 
 **游戏版本：** 未知
 
-**分类：** website_wiki_guide
+**分类：** 网站/百科/攻略
 
 ⭐ 0 · HTML · 最后更新 2026-10-22
 
@@ -1864,7 +1864,7 @@ Career helper for Umamusume: Pretty Derby (Steam). It reads game state from memo
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis
+**分类：** 数据工具/分析
 
 ⭐ 0 · TypeScript · 最后更新 2026-10-22
 
@@ -1890,7 +1890,7 @@ Career helper for Umamusume: Pretty Derby (Steam). It reads game state from memo
 
 **干什么的**
 
-AI-powered Discord bot for UmaMusume circles, providing player profiles, fan statistics, circle leaderboards, and account linking through a local OpenAI-compatible LLM and the Umamoe API.
+面向赛马娘社团的 AI 驱动 Discord 机器人，通过本地兼容 OpenAI 的 LLM 和 Umamoe API 提供玩家资料、粉丝数统计、社团排行榜和账号绑定。
 
 **现在还能用吗**
 
@@ -1898,7 +1898,7 @@ AI-powered Discord bot for UmaMusume circles, providing player profiles, fan sta
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · Python · 最后更新 2026-10-21
 
@@ -1948,7 +1948,7 @@ Python 仿赛马娘游戏
 
 **游戏版本：** 未知
 
-⭐ 2 · Fork 3 · 最后更新 2026-10-20
+⭐ 2 · 复刻 3 · 最后更新 2026-10-20
 
 ---
 
@@ -1980,7 +1980,7 @@ Python 仿赛马娘游戏
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-10-20
 
@@ -1998,7 +1998,7 @@ Python 仿赛马娘游戏
 
 **游戏版本：** 未知
 
-⭐ 1 · Python · Fork 1 · 最后更新 2026-10-19
+⭐ 1 · Python · 复刻 1 · 最后更新 2026-10-19
 
 ---
 
@@ -2006,7 +2006,7 @@ Python 仿赛马娘游戏
 
 **干什么的**
 
-A program that emulates the racing mechanics from the game *Uma Musume Pretty Derby*, with the ability to copy your Uma Musumes' builds.
+一款模拟游戏《赛马娘 Pretty Derby》比赛机制的程序，可以复制你的赛马娘构筑。
 
 **现在还能用吗**
 
@@ -2014,7 +2014,7 @@ A program that emulates the racing mechanics from the game *Uma Musume Pretty De
 
 **游戏版本：** 未知
 
-**分类：** fangame_clone
+**分类：** 同人游戏
 
 ⭐ 0 · Python · 最后更新 2026-10-19
 
@@ -2024,7 +2024,7 @@ A program that emulates the racing mechanics from the game *Uma Musume Pretty De
 
 **干什么的**
 
-Database for uma musume characters; project for DTS standard 91892
+赛马娘角色数据库；DTS 标准 91892 项目
 
 **现在还能用吗**
 
@@ -2032,7 +2032,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **游戏版本：** 未知
 
-**分类：** data_dataset_scraper_api
+**分类：** 数据集/抓取/接口
 
 ⭐ 0 · HTML · 最后更新 2026-10-19
 
@@ -2074,7 +2074,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **干什么的**
 
-(Work in progress) extension to add umamusumes
+（开发中）用于添加赛马娘的扩展
 
 **现在还能用吗**
 
@@ -2082,7 +2082,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 0 · 最后更新 2026-10-17
 
@@ -2100,7 +2100,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **游戏版本：** 未知
 
-⭐ 1 · JavaScript · Fork 1 · 最后更新 2026-10-16
+⭐ 1 · JavaScript · 复刻 1 · 最后更新 2026-10-16
 
 ---
 
@@ -2164,7 +2164,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-10-15
 
@@ -2174,7 +2174,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **干什么的**
 
-ウマ娘因子比較アプリ サポカ外因子チェッカーの配布用リポジトリ
+赛马娘因子比较应用，支援卡外因子检查器的发布用仓库
 
 **现在还能用吗**
 
@@ -2182,7 +2182,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis
+**分类：** 数据工具/分析
 
 ⭐ 0 · 最后更新 2026-10-15
 
@@ -2192,7 +2192,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **干什么的**
 
-🥕 賽馬娘社群輿情分析平台 — 多平台爬蟲 × AI 分析報告 × LLM Agent × RAG 知識庫 × Discord Bot，Django 5.2 全棧　🥕 Public-opinion analysis platform for the Uma Musume community — crawlers, AI reports, LLM agents, RAG and a Discord …
+🥕 赛马娘社群舆情分析平台 — 多平台爬虫 × AI 分析报告 × LLM Agent × RAG 知识库 × Discord Bot，Django 5.2 全栈　🥕 赛马娘社群舆情分析平台——爬虫、AI 报告、LLM 智能体、RAG 和 Discord …
 
 **现在还能用吗**
 
@@ -2200,11 +2200,11 @@ Database for uma musume characters; project for DTS standard 91892
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · Python · 最后更新 2026-10-15
 
-许可：NOASSERTION
+许可：未识别（无明确许可）
 
 ---
 
@@ -2212,7 +2212,7 @@ Database for uma musume characters; project for DTS standard 91892
 
 **干什么的**
 
-Tools for analyzing skills from the game ウマ娘 プリティーダービー
+分析游戏《赛马娘 Pretty Derby》技能的工具
 
 **现在还能用吗**
 
@@ -2220,9 +2220,9 @@ Tools for analyzing skills from the game ウマ娘 プリティーダービー
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis, fangame_clone
+**分类：** 数据工具/分析、同人游戏
 
-⭐ 71 · TypeScript · Fork 39 · 最后更新 2026-10-14
+⭐ 71 · TypeScript · 复刻 39 · 最后更新 2026-10-14
 
 ---
 
@@ -2310,7 +2310,7 @@ Tools for analyzing skills from the game ウマ娘 プリティーダービー
 
 **干什么的**
 
-CLI screen saver with Umamusume: Pretty Derby visuals.
+带赛马娘 Pretty Derby 视觉效果的 CLI 屏保。
 
 **现在还能用吗**
 
@@ -2318,7 +2318,7 @@ CLI screen saver with Umamusume: Pretty Derby visuals.
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-10-14
 
@@ -2328,7 +2328,7 @@ CLI screen saver with Umamusume: Pretty Derby visuals.
 
 **干什么的**
 
-Umamusume fan app: step counter + music player (docs only)
+赛马娘粉丝应用：计步器加音乐播放器（仅文档）
 
 **现在还能用吗**
 
@@ -2336,7 +2336,7 @@ Umamusume fan app: step counter + music player (docs only)
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2026-10-14
 
@@ -2354,7 +2354,7 @@ Umamusume fan app: step counter + music player (docs only)
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 30 · HTML · 最后更新 2026-10-13
 
@@ -2364,7 +2364,7 @@ Umamusume fan app: step counter + music player (docs only)
 
 **干什么的**
 
-A browser studio for Umamusume chibis, animations, expressions, custom stages and GIF export.
+一个用于《赛马娘》Q 版角色、动画、表情、自定义舞台和 GIF 导出的浏览器工作室。
 
 **现在还能用吗**
 
@@ -2372,7 +2372,7 @@ A browser studio for Umamusume chibis, animations, expressions, custom stages an
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · Python · 最后更新 2026-10-13
 
@@ -2382,7 +2382,7 @@ A browser studio for Umamusume chibis, animations, expressions, custom stages an
 
 **干什么的**
 
-Repository for my **NIAI – NETSOL Batch 3 AI/ML Training** under the NAVTTC program. This repository contains class notes, practical exercises, assignments, and NAVTTC tasks completed throughout the t…
+我的 **NIAI – NETSOL 第 3 期 AI/ML 培训**仓库，属于 NAVTTC 项目。本仓库包含整个 t… 期间完成的课堂笔记、实践练习、作业和 NAVTTC 任务。
 
 **现在还能用吗**
 
@@ -2398,7 +2398,7 @@ Repository for my **NIAI – NETSOL Batch 3 AI/ML Training** under the NAVTTC pr
 
 **干什么的**
 
-Data Pipeline to BigQuery, transforming with dbt
+通往 BigQuery 的数据管道，使用 dbt 进行转换
 
 **现在还能用吗**
 
@@ -2406,7 +2406,7 @@ Data Pipeline to BigQuery, transforming with dbt
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2026-10-12
 
@@ -2456,7 +2456,7 @@ Data Pipeline to BigQuery, transforming with dbt
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2026-10-08
 
@@ -2490,7 +2490,7 @@ Data Pipeline to BigQuery, transforming with dbt
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 1 · 最后更新 2026-10-06
 
@@ -2532,7 +2532,7 @@ Discord Webhook 资讯机器人（奖励/卡池日期等，韩文）
 
 **干什么的**
 
-An image guessing Discord bot for the game Uma Musume
+一个用于赛马娘游戏的图片猜测 Discord 机器人
 
 **现在还能用吗**
 
@@ -2540,7 +2540,7 @@ An image guessing Discord bot for the game Uma Musume
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script, fangame_clone
+**分类：** 自动化/机器人脚本、同人游戏
 
 ⭐ 1 · JavaScript · 最后更新 2026-10-05
 
@@ -2590,7 +2590,7 @@ An image guessing Discord bot for the game Uma Musume
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2026-10-05
 
@@ -2600,7 +2600,7 @@ An image guessing Discord bot for the game Uma Musume
 
 **干什么的**
 
-an VSCode extension, that shows uma's from umamusume dancing around ur working enviroment.
+一个 VSCode 扩展，让赛马娘在你的工作环境周围跳舞。
 
 **现在还能用吗**
 
@@ -2608,7 +2608,7 @@ an VSCode extension, that shows uma's from umamusume dancing around ur working e
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2026-10-05
 
@@ -2618,7 +2618,7 @@ an VSCode extension, that shows uma's from umamusume dancing around ur working e
 
 **干什么的**
 
-umacapture is a software that extracts in-game information from the game ウマ娘 using only image recognition.
+umacapture 是一款仅使用图像识别从游戏《赛马娘》中提取游戏内信息的软件。
 
 **现在还能用吗**
 
@@ -2626,9 +2626,9 @@ umacapture is a software that extracts in-game information from the game ウマ�
 
 **游戏版本：** 未知
 
-**分类：** fangame_clone
+**分类：** 同人游戏
 
-⭐ 32 · Dart · Fork 5 · 最后更新 2026-10-04
+⭐ 32 · Dart · 复刻 5 · 最后更新 2026-10-04
 
 ---
 
