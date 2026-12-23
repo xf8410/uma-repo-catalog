@@ -920,21 +920,6 @@ Windows 上用于赛马娘的 LLM 框架
 
 ---
 
-### 55. [RoniFebrone/LP-Minimalista-training](https://github.com/RoniFebrone/LP-Minimalista-training)
-
-**干什么的**
-
-Next.js 极简风格落地页练习，与赛马娘无明显关系（uma 为葡语“一个”）。
-
-**现在还能用吗**
-
-🟡 数月没更新，需核对版本
-
-**游戏版本：** 未知
-
-⭐ 0 · TypeScript · 最后更新 2025-11-22
-
----
 
 ### 56. [JohnDoeAntler/uma-club-helper-bot](https://github.com/JohnDoeAntler/uma-club-helper-bot)
 
