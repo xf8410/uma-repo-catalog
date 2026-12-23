@@ -14,7 +14,7 @@
 
 **干什么的**
 
-Fan tracker of Uma Rooma, a club in the game Umamusume: Pretty Derby
+《赛马娘 Pretty Derby》游戏中 Uma Rooma 社团的粉丝数追踪器
 
 **现在还能用吗**
 
@@ -22,7 +22,7 @@ Fan tracker of Uma Rooma, a club in the game Umamusume: Pretty Derby
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2025-09-03
 
@@ -32,7 +32,7 @@ Fan tracker of Uma Rooma, a club in the game Umamusume: Pretty Derby
 
 **干什么的**
 
-Im making uma musume training tips to help me playing the games hehe :D
+我在做赛马娘育成攻略来帮自己玩游戏，嘿嘿 :D
 
 **现在还能用吗**
 
@@ -40,7 +40,7 @@ Im making uma musume training tips to help me playing the games hehe :D
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training, fangame_clone
+**分类：** 模拟/AI育成、同人游戏
 
 ⭐ 0 · TypeScript · 最后更新 2025-09-01
 
@@ -50,7 +50,7 @@ Im making uma musume training tips to help me playing the games hehe :D
 
 **干什么的**
 
-欲しいスキルを設定すると編成を構築してくれる、ウマ娘のデッキシミュレーターツールです。
+设置想要的技能就会帮你构建编成的赛马娘卡组模拟器工具。
 
 **现在还能用吗**
 
@@ -58,7 +58,7 @@ Im making uma musume training tips to help me playing the games hehe :D
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · 最后更新 2025-09-01
 
@@ -68,7 +68,7 @@ Im making uma musume training tips to help me playing the games hehe :D
 
 **干什么的**
 
-Race planner for Umamusume
+赛马娘比赛规划工具
 
 **现在还能用吗**
 
@@ -76,7 +76,7 @@ Race planner for Umamusume
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Vue · 最后更新 2025-08-31
 
@@ -94,7 +94,7 @@ Race planner for Umamusume
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · AutoHotkey · 最后更新 2025-08-31
 
@@ -104,7 +104,7 @@ Race planner for Umamusume
 
 **干什么的**
 
-Uma Musume Text-Based Clone
+赛马娘文字版克隆游戏
 
 **现在还能用吗**
 
@@ -112,7 +112,7 @@ Uma Musume Text-Based Clone
 
 **游戏版本：** 未知
 
-**分类：** fangame_clone
+**分类：** 同人游戏
 
 ⭐ 1 · JavaScript · 最后更新 2025-08-30
 
@@ -130,7 +130,7 @@ Uma Musume Text-Based Clone
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2025-08-30
 
@@ -148,7 +148,7 @@ Uma Musume Text-Based Clone
 
 **游戏版本：** 未知
 
-⭐ 323 · Python · Fork 62 · 最后更新 2025-08-29
+⭐ 323 · Python · 复刻 62 · 最后更新 2025-08-29
 
 ---
 
@@ -180,7 +180,7 @@ Uma Musume Text-Based Clone
 
 **游戏版本：** 未知
 
-⭐ 45 · Python · Fork 8 · 最后更新 2025-08-27
+⭐ 45 · Python · 复刻 8 · 最后更新 2025-08-27
 
 ---
 
@@ -212,7 +212,7 @@ C# WPF 桌面点唱机吉祥物应用，可换精灵图，赛马娘主题
 
 **游戏版本：** 未知
 
-⭐ 41 · C# · Fork 5 · 最后更新 2025-08-26
+⭐ 41 · C# · 复刻 5 · 最后更新 2025-08-26
 
 ---
 
@@ -228,7 +228,7 @@ C# WPF 桌面点唱机吉祥物应用，可换精灵图，赛马娘主题
 
 **游戏版本：** 未知
 
-⭐ 10 · PowerShell · Fork 1 · 最后更新 2025-08-26
+⭐ 10 · PowerShell · 复刻 1 · 最后更新 2025-08-26
 
 ---
 
@@ -236,7 +236,7 @@ C# WPF 桌面点唱机吉祥物应用，可换精灵图，赛马娘主题
 
 **干什么的**
 
-umamusume pretty derby event lookup tool using ocr
+使用 OCR 的《赛马娘 Pretty Derby》事件查询工具
 
 **现在还能用吗**
 
@@ -244,7 +244,7 @@ umamusume pretty derby event lookup tool using ocr
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · Rust · 最后更新 2025-08-26
 
@@ -280,11 +280,11 @@ Blender 赛马娘工具，一键添加控制器，骨骼优化显示，UV表情�
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 6 · Python · 最后更新 2025-08-25
 
-许可：BSD-3-Clause
+许可：BSD 三条款许可证（宽松开源）
 
 ---
 
@@ -292,7 +292,7 @@ Blender 赛马娘工具，一键添加控制器，骨骼优化显示，UV表情�
 
 **干什么的**
 
-Symlink manager for Umamusume: Pretty Derby
+《赛马娘 Pretty Derby》符号链接管理器
 
 **现在还能用吗**
 
@@ -300,7 +300,7 @@ Symlink manager for Umamusume: Pretty Derby
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · JavaScript · 最后更新 2025-08-25
 
@@ -358,7 +358,7 @@ Symlink manager for Umamusume: Pretty Derby
 
 **干什么的**
 
-A Discord bot for sharing funny Uma Musume videos
+一个用于分享搞笑赛马娘视频的 Discord 机器人
 
 **现在还能用吗**
 
@@ -366,11 +366,11 @@ A Discord bot for sharing funny Uma Musume videos
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · JavaScript · 最后更新 2025-08-24
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -410,7 +410,7 @@ A Discord bot for sharing funny Uma Musume videos
 
 **干什么的**
 
-please dont mind this... i was just horsing around
+请别在意这个……我只是闹着玩
 
 **现在还能用吗**
 
@@ -434,7 +434,7 @@ please dont mind this... i was just horsing around
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · 最后更新 2025-08-20
 
@@ -444,7 +444,7 @@ please dont mind this... i was just horsing around
 
 **干什么的**
 
-umamusume-voice-text-extractor import to RVC
+赛马娘语音文本提取器，导入到 RVC
 
 **现在还能用吗**
 
@@ -452,7 +452,7 @@ umamusume-voice-text-extractor import to RVC
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · Python · 最后更新 2025-08-19
 
@@ -534,7 +534,7 @@ Umapyoi 及相关模组新手整合包的问题/计划/翻译仓
 
 **游戏版本：** 未知
 
-⭐ 5 · Python · Fork 2 · 最后更新 2025-08-13
+⭐ 5 · Python · 复刻 2 · 最后更新 2025-08-13
 
 ---
 
@@ -550,7 +550,7 @@ Umapyoi 及相关模组新手整合包的问题/计划/翻译仓
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 1 · Python · 最后更新 2025-08-13
 
@@ -608,7 +608,7 @@ GUI 工具，判断育成生涯选项结果（OCR）
 
 **干什么的**
 
-ウマ娘の因子周回アラームです
+赛马娘因子周回闹钟
 
 **现在还能用吗**
 
@@ -680,7 +680,7 @@ GUI 工具，判断育成生涯选项结果（OCR）
 
 **游戏版本：** 未知
 
-⭐ 2 · C · Fork 1 · 最后更新 2025-08-08
+⭐ 2 · C · 复刻 1 · 最后更新 2025-08-08
 
 ---
 
@@ -736,7 +736,7 @@ GUI 工具，判断育成生涯选项结果（OCR）
 
 **干什么的**
 
-project patch bahasa indonesia uma musume jp dari hachimi
+基于 hachimi 的《赛马娘》日服印度尼西亚语补丁项目
 
 **现在还能用吗**
 
@@ -744,9 +744,9 @@ project patch bahasa indonesia uma musume jp dari hachimi
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
-⭐ 4 · Fork 2 · 最后更新 2025-08-07
+⭐ 4 · 复刻 2 · 最后更新 2025-08-07
 
 ---
 
@@ -770,7 +770,7 @@ project patch bahasa indonesia uma musume jp dari hachimi
 
 **干什么的**
 
-Aplicativo desenvolvido para criar uma ficha de treino pessoal com base no IMC(Índice de Massa Corporal).
+为根据 BMI（身体质量指数）创建个人训练计划表而开发的应用。
 
 **现在还能用吗**
 
@@ -802,7 +802,7 @@ Toragame 克隆站
 
 **干什么的**
 
-Career Planner for Umamusume: Pretty Derby (Global Release)
+《赛马娘 Pretty Derby》（国际服）育成规划工具
 
 **现在还能用吗**
 
@@ -810,9 +810,9 @@ Career Planner for Umamusume: Pretty Derby (Global Release)
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 10 · JavaScript · Fork 1 · 最后更新 2025-08-05
+⭐ 10 · JavaScript · 复刻 1 · 最后更新 2025-08-05
 
 ---
 
@@ -820,7 +820,7 @@ Career Planner for Umamusume: Pretty Derby (Global Release)
 
 **干什么的**
 
-i12cpp Resource Dumper for the Global Version of Umamusume Pretty Derby
+面向国际版《赛马娘 Pretty Derby》的 i12cpp 资源转储工具
 
 **现在还能用吗**
 
@@ -828,11 +828,11 @@ i12cpp Resource Dumper for the Global Version of Umamusume Pretty Derby
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 3 · C# · Fork 2 · 最后更新 2025-08-05
+⭐ 3 · C# · 复刻 2 · 最后更新 2025-08-05
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -888,7 +888,7 @@ i12cpp Resource Dumper for the Global Version of Umamusume Pretty Derby
 
 **干什么的**
 
-Umamusume Shader for MMD
+用于 MMD 的赛马娘着色器
 
 **现在还能用吗**
 
@@ -896,9 +896,9 @@ Umamusume Shader for MMD
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 21 · HLSL · Fork 2 · 最后更新 2025-08-03
+⭐ 21 · HLSL · 复刻 2 · 最后更新 2025-08-03
 
 ---
 
@@ -914,7 +914,7 @@ Umamusume Shader for MMD
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2025-08-03
 
@@ -932,11 +932,11 @@ Umamusume Shader for MMD
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Jupyter Notebook · 最后更新 2025-08-03
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -944,7 +944,7 @@ Umamusume Shader for MMD
 
 **干什么的**
 
-a gacha simulator discord bot based on umamusume
+基于《赛马娘》的抽卡模拟器 Discord 机器人
 
 **现在还能用吗**
 
@@ -952,7 +952,7 @@ a gacha simulator discord bot based on umamusume
 
 **游戏版本：** 未知
 
-**分类：** simulator_calculator_optimizer
+**分类：** 模拟/计算/优化
 
 ⭐ 0 · Python · 最后更新 2025-08-03
 
@@ -970,7 +970,7 @@ a gacha simulator discord bot based on umamusume
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · 最后更新 2025-08-02
 
@@ -980,7 +980,7 @@ a gacha simulator discord bot based on umamusume
 
 **干什么的**
 
-DMM版 ウマ娘プリティーダービーのウィンドウサイズの自動調整やMuteを制御するアプリケーション
+控制 DMM 版《赛马娘 Pretty Derby》窗口大小自动调整和静音的应用程序
 
 **现在还能用吗**
 
@@ -988,7 +988,7 @@ DMM版 ウマ娘プリティーダービーのウィンドウサイズの自動�
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 8 · C# · 最后更新 2025-08-01
 
@@ -1014,7 +1014,7 @@ DMM版 ウマ娘プリティーダービーのウィンドウサイズの自動�
 
 **干什么的**
 
-This repository contains comprehensive solar energy training materials developed and delivered by Uma Maheswari at KGTTI, Bengaluru. It includes course modules, presentations, and reference notes for students and professionals in the renewable energy sector.
+本仓库包含 Uma Maheswari 在班加罗尔 KGTTI 开发并讲授的全面太阳能培训材料，包括面向可再生能源领域学生和专业人士的课程模块、演示文稿与参考笔记。
 
 **现在还能用吗**
 
@@ -1214,7 +1214,7 @@ ultimate_umamusume 项目（无描述，性质不明）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2025-07-24
 
@@ -1256,7 +1256,7 @@ ultimate_umamusume 项目（无描述，性质不明）
 
 **干什么的**
 
-このアプリはSteam版ウマ娘のスクリーンショットを撮影するアプリです。This app saves screenshots of Uma Musume (Steam version).
+该应用是拍摄 Steam 版《赛马娘》截图的应用。本应用保存《赛马娘》（Steam 版）的截图。
 
 **现在还能用吗**
 
@@ -1264,7 +1264,7 @@ ultimate_umamusume 项目（无描述，性质不明）
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2025-07-22
 
@@ -1314,7 +1314,7 @@ C 语言粗糙复刻版赛马娘
 
 **游戏版本：** 未知
 
-⭐ 0 · C · Fork 1 · 最后更新 2025-07-17
+⭐ 0 · C · 复刻 1 · 最后更新 2025-07-17
 
 ---
 
@@ -1322,7 +1322,7 @@ C 语言粗糙复刻版赛马娘
 
 **干什么的**
 
-Desafio de Projeto: Criação de Uma Base de Dados e Treinamento da Rede YOLO Bootcamp BairesDev - Machine Learning Training, promovido pela plataforma DIO.
+项目挑战：创建数据库并训练 YOLO 网络，BairesDev 机器学习训练 Bootcamp，由 DIO 平台主办。
 
 **现在还能用吗**
 
@@ -1346,7 +1346,7 @@ Desafio de Projeto: Criação de Uma Base de Dados e Treinamento da Rede YOLO Bo
 
 **游戏版本：** 未知
 
-**分类：** fangame_clone
+**分类：** 同人游戏
 
 ⭐ 0 · JavaScript · 最后更新 2025-07-14
 
@@ -1388,7 +1388,7 @@ Desafio de Projeto: Criação de Uma Base de Dados e Treinamento da Rede YOLO Bo
 
 **干什么的**
 
-UmaMusume Spark Tracker
+赛马娘因子追踪器
 
 **现在还能用吗**
 
@@ -1396,7 +1396,7 @@ UmaMusume Spark Tracker
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2025-07-14
 
@@ -1406,7 +1406,7 @@ UmaMusume Spark Tracker
 
 **干什么的**
 
-Fokus é uma aplicação desenvolvida com o objetivo de aprimorar meus conhecimentos em HTML, CSS, JavaScript, além do uso de ferramentas do ecossistema Front-end como Webpack e Babel. Este projeto é baseado em um curso da Alura, mas está sendo desenvolvido de forma independente por mim como forma de prática e reforço do aprendizado.
+Fokus 是一个旨在提升我在 HTML、CSS、JavaScript 以及 Webpack 和 Babel 等前端生态系统工具方面知识的应用。该项目基于 Alura 的一门课程，但由我独立开发，作为练习和巩固学习。
 
 **现在还能用吗**
 
@@ -1422,7 +1422,7 @@ Fokus é uma aplicação desenvolvida com o objetivo de aprimorar meus conhecime
 
 **干什么的**
 
-ウマ娘のヴ姉妹を識別するアプリ
+识别赛马娘“ヴ”姐妹的应用
 
 **现在还能用吗**
 
@@ -1446,7 +1446,7 @@ PC 版赛马娘自动模式
 
 **游戏版本：** 未知
 
-⭐ 0 · Fork 4 · 最后更新 2025-07-13
+⭐ 0 · 复刻 4 · 最后更新 2025-07-13
 
 ---
 
@@ -1454,7 +1454,7 @@ PC 版赛马娘自动模式
 
 **干什么的**
 
-オリジナルウマ娘の設定を作ってくれます
+帮你创作原创赛马娘的设定
 
 **现在还能用吗**
 
@@ -1462,7 +1462,7 @@ PC 版赛马娘自动模式
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2025-07-10
 
@@ -1512,7 +1512,7 @@ PC 版赛马娘自动模式
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C++ · 最后更新 2025-07-08
 
@@ -1530,7 +1530,7 @@ PC 版赛马娘自动模式
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2025-07-07
 
@@ -1566,7 +1566,7 @@ PC 版赛马娘自动模式
 
 ⭐ 0 · 最后更新 2025-07-06
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -1598,7 +1598,7 @@ PC 版赛马娘自动模式
 
 **游戏版本：** 未知
 
-⭐ 0 · Haskell · Fork 1 · 最后更新 2025-07-02
+⭐ 0 · Haskell · 复刻 1 · 最后更新 2025-07-02
 
 ---
 
@@ -1694,7 +1694,7 @@ HTML/JavaScript 赛马娘育成练习（无描述）
 
 **游戏版本：** 未知
 
-⭐ 2 · Python · Fork 2 · 最后更新 2025-06-26
+⭐ 2 · Python · 复刻 2 · 最后更新 2025-06-26
 
 ---
 
@@ -1702,7 +1702,7 @@ HTML/JavaScript 赛马娘育成练习（无描述）
 
 **干什么的**
 
-Um jogo criado na Godot para ser controlado por um agente PPO de aprendizado por reforço. Este ambiente foi desenvolvido para servir como cenário de treinamento e teste para IA, utilizando uma integração existente entre Godot e PPO feita pelo https://github.com/edbeeching.
+一款在 Godot 中创建、由强化学习 PPO 智能体控制的游戏。该环境旨在作为 AI 的训练和测试场景，使用了 https://github.com/edbeeching 制作的现有 Godot 与 PPO 集成。
 
 **现在还能用吗**
 
@@ -1734,7 +1734,7 @@ Um jogo criado na Godot para ser controlado por um agente PPO de aprendizado por
 
 **干什么的**
 
-FOSS Toolset and Utilities (+web?) for Uma Musume
+面向赛马娘的自由开源软件工具集与实用工具（+网页？）
 
 **现在还能用吗**
 
@@ -1742,7 +1742,7 @@ FOSS Toolset and Utilities (+web?) for Uma Musume
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis, website_wiki_guide
+**分类：** 数据工具/分析、网站/百科/攻略
 
 ⭐ 1 · Python · 最后更新 2025-04-30
 
@@ -1810,11 +1810,11 @@ Umapyoi 额外卡牌（无描述）
 
 **游戏版本：** 未知
 
-**分类：** localization_translation
+**分类：** 本地化翻译
 
-⭐ 23 · Fork 4 · 最后更新 2025-04-14
+⭐ 23 · 复刻 4 · 最后更新 2025-04-14
 
-许可：NOASSERTION
+许可：未识别（无明确许可）
 
 标记：archived
 
@@ -1896,7 +1896,7 @@ Trainers' Legend G 简体中文译文仓库
 
 **游戏版本：** 未知
 
-⭐ 40 · Fork 19 · 最后更新 2025-03-23
+⭐ 40 · 复刻 19 · 最后更新 2025-03-23
 
 ---
 
@@ -1928,7 +1928,7 @@ DMM 版伴随启动器，增强游戏体验
 
 **游戏版本：** 未知
 
-⭐ 39 · Python · Fork 24 · 最后更新 2025-03-09
+⭐ 39 · Python · 复刻 24 · 最后更新 2025-03-09
 
 ---
 
@@ -1960,7 +1960,7 @@ DMM 版伴随启动器，增强游戏体验
 
 **游戏版本：** 未知
 
-⭐ 7 · C# · Fork 2 · 最后更新 2025-03-01
+⭐ 7 · C# · 复刻 2 · 最后更新 2025-03-01
 
 ---
 
@@ -1976,7 +1976,7 @@ DMM 版伴随启动器，增强游戏体验
 
 **游戏版本：** 未知
 
-⭐ 3 · Python · Fork 2 · 最后更新 2025-02-28
+⭐ 3 · Python · 复刻 2 · 最后更新 2025-02-28
 
 ---
 
@@ -1984,7 +1984,7 @@ DMM 版伴随启动器，增强游戏体验
 
 **干什么的**
 
-Umamusume: Pretty Derby resources unpack
+《赛马娘 Pretty Derby》资源解包
 
 **现在还能用吗**
 
@@ -1992,7 +1992,7 @@ Umamusume: Pretty Derby resources unpack
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 0 · Mathematica · 最后更新 2025-02-19
 
@@ -2010,7 +2010,7 @@ Umamusume: Pretty Derby resources unpack
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2025-02-15
 
@@ -2020,7 +2020,7 @@ Umamusume: Pretty Derby resources unpack
 
 **干什么的**
 
-Desafio de bootcamp: usar funções filter e reduce sobre dados de arquivos json para responder uma série de perguntas
+训练营挑战：使用 filter 和 reduce 函数处理 JSON 文件数据，回答一系列问题
 
 **现在还能用吗**
 
@@ -2036,7 +2036,7 @@ Desafio de bootcamp: usar funções filter e reduce sobre dados de arquivos json
 
 **干什么的**
 
-Apontamentos e Exercícios da leitura do livro Tutorial MySQL Uma introdução objetiva aos fundamentos do banco de dados MySQL
+阅读《MySQL 教程：MySQL 数据库基础客观入门》一书的笔记和练习
 
 **现在还能用吗**
 
@@ -2052,7 +2052,7 @@ Apontamentos e Exercícios da leitura do livro Tutorial MySQL Uma introdução o
 
 **干什么的**
 
-Treinamento em curso de React, visando aprender o uso da tecnologia. No caso, desenvolvi o leioute de uma rede social utilizando os conceitos de componentes, propriedades e estados em React JS
+React 课程培训，旨在学习该技术的使用。在此，我利用 React JS 的组件、属性和状态概念，开发了一个社交网络的布局
 
 **现在还能用吗**
 
@@ -2076,7 +2076,7 @@ Treinamento em curso de React, visando aprender o uso da tecnologia. No caso, de
 
 **游戏版本：** 未知
 
-⭐ 3 · Java · Fork 1 · 最后更新 2025-02-06
+⭐ 3 · Java · 复刻 1 · 最后更新 2025-02-06
 
 ---
 
@@ -2092,7 +2092,7 @@ Treinamento em curso de React, visando aprender o uso da tecnologia. No caso, de
 
 **游戏版本：** 未知
 
-⭐ 636 · C++ · Fork 43 · 最后更新 2025-02-02
+⭐ 636 · C++ · 复刻 43 · 最后更新 2025-02-02
 
 ---
 
@@ -2124,7 +2124,7 @@ Treinamento em curso de React, visando aprender o uso da tecnologia. No caso, de
 
 **游戏版本：** 未知
 
-⭐ 2 · TypeScript · Fork 2 · 最后更新 2025-01-09
+⭐ 2 · TypeScript · 复刻 2 · 最后更新 2025-01-09
 
 ---
 
@@ -2140,7 +2140,7 @@ Treinamento em curso de React, visando aprender o uso da tecnologia. No caso, de
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2025-01-01
 
