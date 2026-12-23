@@ -10,37 +10,6 @@
 ---
 
 
-### 1. [Campus-Advisors/campus-advisor-training-umar-draz-dotnet](https://github.com/Campus-Advisors/campus-advisor-training-umar-draz-dotnet)
-
-**干什么的**
-
-GitHub Classroom 创建的仓（描述仅此）
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2019-11-07
-
----
-
-### 2. [Campus-Advisors/campus-advisor-training-B-UMA](https://github.com/Campus-Advisors/campus-advisor-training-B-UMA)
-
-**干什么的**
-
-GitHub Classroom 创建的仓（描述仅此）
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2019-09-23
-
----
 
 ### 3. [williammc123/training-dveloper](https://github.com/williammc123/training-dveloper)
 
