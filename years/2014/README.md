@@ -14,7 +14,7 @@
 
 **干什么的**
 
-A Web Application which update Kutter(Mr.yusukebe) for my perl training.This is my first Perl code. I use catalyst for flamework.
+一个用于我 Perl 练习的 Web 应用，改版了 Kutter（yusukebe 先生的作品）。这是我的第一个 Perl 代码，使用 Catalyst 作为框架。
 
 **现在还能用吗**
 
