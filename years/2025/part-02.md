@@ -2112,21 +2112,6 @@ React 课程培训，旨在学习该技术的使用。在此，我利用 React J
 
 ---
 
-### 281. [Hachimi-Hachimi/PakaNews](https://github.com/Hachimi-Hachimi/PakaNews)
-
-**干什么的**
-
-游戏内新闻页复刻，基于 umapyoi.net API
-
-**现在还能用吗**
-
-🟠 较久没更新，需核对
-
-**游戏版本：** 未知
-
-⭐ 2 · TypeScript · 复刻 2 · 最后更新 2025-01-09
-
----
 
 ### 282. [channkenn/umamusume_dice](https://github.com/channkenn/umamusume_dice)
 
