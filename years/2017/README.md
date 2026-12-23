@@ -14,7 +14,7 @@
 
 **干什么的**
 
-Write blog and training code with nodejs mongodb
+用 Node.js 和 MongoDB 写博客和训练代码
 
 **现在还能用吗**
 
@@ -22,7 +22,7 @@ Write blog and training code with nodejs mongodb
 
 **游戏版本：** 未知
 
-⭐ 0 · JavaScript · Fork 1 · 最后更新 2017-12-23
+⭐ 0 · JavaScript · 复刻 1 · 最后更新 2017-12-23
 
 ---
 
