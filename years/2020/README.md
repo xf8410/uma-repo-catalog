@@ -14,7 +14,7 @@
 
 **干什么的**
 
-Treinamento de um agente com IA a partir da coleta de dados. Projeto utilizando carros como agentes e uma pista como ambiente. Projeto desenvolvido no curso A Beginneer's Guide to ML with Unity da Ude…
+基于数据收集训练一个 AI 智能体。使用汽车作为智能体、赛道作为环境的项目。在 Udemy 课程 A Beginner's Guide to ML with Unity 中开发的项目…
 
 **现在还能用吗**
 
@@ -30,7 +30,7 @@ Treinamento de um agente com IA a partir da coleta de dados. Projeto utilizando 
 
 **干什么的**
 
-Este repositorio tem como finalidade colocar em pratica conceitos da linguagem java e também adquirir uma base solida, tanto teórica quanto pratica, de desenvolvimento orientado a objetos e linguagem …
+本仓库旨在实践 Java 语言概念，并为面向对象开发和语言打下坚实的基础，包括理论与实践…
 
 **现在还能用吗**
 
@@ -46,7 +46,7 @@ Este repositorio tem como finalidade colocar em pratica conceitos da linguagem j
 
 **干什么的**
 
-Aulas com princípios fundamentais para criar uma aplicação Android(JAVA)
+用 Java 创建 Android 应用的基础原理课程
 
 **现在还能用吗**
 
