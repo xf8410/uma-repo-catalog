@@ -26,21 +26,6 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 463. [Rudyk1224/UMATT-Git-Training-Repository](https://github.com/Rudyk1224/UMATT-Git-Training-Repository)
-
-**干什么的**
-
-训练新软件成员学 Git 的仓库，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2026-10-02
-
----
 
 ### 464. [Yoisaki-Shann/ManhattanTachyon](https://github.com/Yoisaki-Shann/ManhattanTachyon)
 
@@ -194,21 +179,6 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 473. [umakushwah/DSA_Training_Uma_Kushwah](https://github.com/umakushwah/DSA_Training_Uma_Kushwah)
-
-**干什么的**
-
-未知（没有简介）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 0 · Java · 最后更新 2026-09-30
-
----
 
 ### 474. [ranglier/umamusume_roster_manager](https://github.com/ranglier/umamusume_roster_manager)
 
@@ -518,21 +488,6 @@ Umamusume Grand Gallop 主表
 
 ---
 
-### 493. [Tiancai-Panda/UMAZ](https://github.com/Tiancai-Panda/UMAZ)
-
-**干什么的**
-
-无训练的遥感图像视觉推理框架 UMAZ，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2026-09-21
-
----
 
 ### 494. [rizkicahyaa/ML-ClusteringUmamusumeCharacters](https://github.com/rizkicahyaa/ML-ClusteringUmamusumeCharacters)
 
@@ -1438,21 +1393,6 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 548. [RomuloLucasdev/Travelgram-Model-Training](https://github.com/RomuloLucasdev/Travelgram-Model-Training)
-
-**干什么的**
-
-Travelgram 社交旅行平台：把旅行照片视频变成互动指南，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 0 · HTML · 最后更新 2026-08-31
-
----
 
 ### 549. [abacus372/uma-inshi-shuukai](https://github.com/abacus372/uma-inshi-shuukai)
 
