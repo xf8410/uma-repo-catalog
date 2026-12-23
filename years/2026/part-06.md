@@ -98,21 +98,6 @@
 
 ---
 
-### 780. [johanntrenser/Training-Team3-DockUMan-Jan26](https://github.com/johanntrenser/Training-Team3-DockUMan-Jan26)
-
-**干什么的**
-
-无简介；训练团队项目，性质不明
-
-**现在还能用吗**
-
-🟡 数月没更新，需核对版本
-
-**游戏版本：** 未知
-
-⭐ 0 · C++ · 最后更新 2026-04-17
-
----
 
 ### 781. [QiumuBai/Umapyoi-Soul-Reroller](https://github.com/QiumuBai/Umapyoi-Soul-Reroller)
 
@@ -314,23 +299,6 @@
 
 ---
 
-### 793. [owaismounir206-art/Umamusume-Project-2.0](https://github.com/owaismounir206-art/Umamusume-Project-2.0)
-
-**干什么的**
-
-系统与网络课程作业，仅此而已
-
-**现在还能用吗**
-
-🟡 数月没更新，需核对版本
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-04-10
-
----
 
 ### 794. [zhaoyiran-cmyk/Uma-Musume-Pretty-Derby](https://github.com/zhaoyiran-cmyk/Uma-Musume-Pretty-Derby)
 
@@ -1876,21 +1844,6 @@ Umapyoi 趣味测试仓库
 
 ---
 
-### 886. [ArthurAssuncao/pomoTraining](https://github.com/ArthurAssuncao/pomoTraining)
-
-**干什么的**
-
-番茄钟加间隔锻炼的 Web 应用，MoveIt 的个人化改版
-
-**现在还能用吗**
-
-🟡 数月没更新，需核对版本
-
-**游戏版本：** 未知
-
-⭐ 4 · TypeScript · 最后更新 2026-01-29
-
----
 
 ### 887. [Mereki/UmaBuddy](https://github.com/Mereki/UmaBuddy)
 
