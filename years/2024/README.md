@@ -22,7 +22,7 @@
 
 **游戏版本：** 未知
 
-⭐ 8 · Python · Fork 4 · 最后更新 2024-12-31
+⭐ 8 · Python · 复刻 4 · 最后更新 2024-12-31
 
 ---
 
@@ -30,7 +30,7 @@
 
 **干什么的**
 
-このアプリはウマ娘のルームマッチのレース結果画面をキャプチャしてレース情報と着順情報を読み取って記録します。This App is get and records the results of Umamusume's room matches.
+该应用捕获《赛马娘》房间比赛的比赛结果画面，读取并记录比赛信息和名次信息。本应用获取并记录《赛马娘》房间比赛的结果。
 
 **现在还能用吗**
 
@@ -38,7 +38,7 @@
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2024-12-29
 
@@ -56,7 +56,7 @@
 
 **游戏版本：** 未知
 
-⭐ 463 · Python · Fork 96 · 最后更新 2024-12-27
+⭐ 463 · Python · 复刻 96 · 最后更新 2024-12-27
 
 ---
 
@@ -64,7 +64,7 @@
 
 **干什么的**
 
-umamusume-plugin-loader
+赛马娘插件加载器（umamusume-plugin-loader）
 
 **现在还能用吗**
 
@@ -72,7 +72,7 @@ umamusume-plugin-loader
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 1 · C++ · 最后更新 2024-12-20
 
@@ -106,7 +106,7 @@ umamusume-plugin-loader
 
 **游戏版本：** 未知
 
-⭐ 3 · Fork 1 · 最后更新 2024-11-05
+⭐ 3 · 复刻 1 · 最后更新 2024-11-05
 
 ---
 
@@ -122,7 +122,7 @@ umamusume-plugin-loader
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · C++ · 最后更新 2024-11-02
 
@@ -132,7 +132,7 @@ umamusume-plugin-loader
 
 **干什么的**
 
-the repository contain the training the model and than detecting umar in the picture
+本仓库包含训练模型，然后在图片中检测 umar
 
 **现在还能用吗**
 
@@ -172,7 +172,7 @@ rockisch 的 umamusu-utils 的 .NET CLI 实现，用于下载游戏资源。
 
 **游戏版本：** 未知
 
-⭐ 14 · C# · Fork 1 · 最后更新 2024-10-09
+⭐ 14 · C# · 复刻 1 · 最后更新 2024-10-09
 
 ---
 
@@ -204,7 +204,7 @@ NoneBot 赛马娘插件（无描述）
 
 **游戏版本：** 未知
 
-⭐ 0 · Python · Fork 1 · 最后更新 2024-09-23
+⭐ 0 · Python · 复刻 1 · 最后更新 2024-09-23
 
 ---
 
@@ -220,7 +220,7 @@ NoneBot 赛马娘插件（无描述）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C++ · 最后更新 2024-09-20
 
@@ -286,7 +286,7 @@ PHP 练习仓库，与赛马娘无明显关系。
 
 **游戏版本：** 未知
 
-⭐ 1 · JavaScript · Fork 5 · 最后更新 2024-09-09
+⭐ 1 · JavaScript · 复刻 5 · 最后更新 2024-09-09
 
 ---
 
@@ -310,7 +310,7 @@ PHP 练习仓库，与赛马娘无明显关系。
 
 **干什么的**
 
-A library of doujin articles of Umamusume: Pretty Derby
+《赛马娘 Pretty Derby》同人文章文库
 
 **现在还能用吗**
 
@@ -318,9 +318,9 @@ A library of doujin articles of Umamusume: Pretty Derby
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 36 · Vue · Fork 4 · 最后更新 2024-09-05
+⭐ 36 · Vue · 复刻 4 · 最后更新 2024-09-05
 
 标记：archived
 
@@ -330,7 +330,7 @@ A library of doujin articles of Umamusume: Pretty Derby
 
 **干什么的**
 
-A library of doujin articles of Umamusume: Pretty Derby
+《赛马娘 Pretty Derby》同人文章文库
 
 **现在还能用吗**
 
@@ -338,9 +338,9 @@ A library of doujin articles of Umamusume: Pretty Derby
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 24 · Kotlin · Fork 1 · 最后更新 2024-09-05
+⭐ 24 · Kotlin · 复刻 1 · 最后更新 2024-09-05
 
 标记：archived
 
@@ -366,7 +366,7 @@ umar 训练（简介仅 umar-training，性质不明）
 
 **干什么的**
 
-ウマ娘をフルスクリーン化
+让赛马娘全屏化
 
 **现在还能用吗**
 
@@ -374,7 +374,7 @@ umar 训练（简介仅 umar-training，性质不明）
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 3 · C# · 最后更新 2024-08-25
 
@@ -408,7 +408,7 @@ umar 训练（简介仅 umar-training，性质不明）
 
 **游戏版本：** 未知
 
-⭐ 45 · TypeScript · Fork 2 · 最后更新 2024-08-03
+⭐ 45 · TypeScript · 复刻 2 · 最后更新 2024-08-03
 
 ---
 
@@ -456,7 +456,7 @@ umar 训练（简介仅 umar-training，性质不明）
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · Python · 最后更新 2024-07-17
 
@@ -466,7 +466,7 @@ umar 训练（简介仅 umar-training，性质不明）
 
 **干什么的**
 
-umamusume tools
+赛马娘工具
 
 **现在还能用吗**
 
@@ -474,11 +474,11 @@ umamusume tools
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2024-06-28
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -486,7 +486,7 @@ umamusume tools
 
 **干什么的**
 
-ウマ娘のアセットファイルをダンプします (datフォルダにある英語の羅列のファイルに本来の名前を付けてコピーします)
+转储赛马娘的资产文件（将 dat 文件夹中英文罗列的文件改成本来的名称后复制）
 
 **现在还能用吗**
 
@@ -494,9 +494,9 @@ umamusume tools
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
-⭐ 18 · C# · Fork 2 · 最后更新 2024-06-25
+⭐ 18 · C# · 复刻 2 · 最后更新 2024-06-25
 
 ---
 
@@ -608,7 +608,7 @@ umamusume tools
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2024-05-08
 
@@ -658,7 +658,7 @@ umamusume tools
 
 **游戏版本：** 未知
 
-⭐ 1 · JavaScript · Fork 1 · 最后更新 2024-05-02
+⭐ 1 · JavaScript · 复刻 1 · 最后更新 2024-05-02
 
 ---
 
@@ -674,11 +674,11 @@ umamusume tools
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
-⭐ 6 · F# · Fork 3 · 最后更新 2024-04-21
+⭐ 6 · F# · 复刻 3 · 最后更新 2024-04-21
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -686,7 +686,7 @@ umamusume tools
 
 **干什么的**
 
-Curso Loiane.training, de CRUD mais Spring construindo uma aplicação simples.
+Loiane.training 课程：CRUD 加 Spring，构建一个简单应用。
 
 **现在还能用吗**
 
@@ -702,7 +702,7 @@ Curso Loiane.training, de CRUD mais Spring construindo uma aplicação simples.
 
 **干什么的**
 
-Tried to use reinforcement learning trainning UmaMusume AI but failed
+尝试用强化学习训练《赛马娘》AI，但失败了
 
 **现在还能用吗**
 
@@ -710,9 +710,9 @@ Tried to use reinforcement learning trainning UmaMusume AI but failed
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 0 · Python · Fork 1 · 最后更新 2024-04-19
+⭐ 0 · Python · 复刻 1 · 最后更新 2024-04-19
 
 ---
 
@@ -768,7 +768,7 @@ GitHub Classroom 创建的仓（描述仅此）
 
 **干什么的**
 
-Esse projeto fornece uma introdução abrangente e prática ao YOLO v8.
+该项目提供对 YOLO v8 全面且实用的介绍。
 
 **现在还能用吗**
 
@@ -800,7 +800,7 @@ Esse projeto fornece uma introdução abrangente e prática ao YOLO v8.
 
 **干什么的**
 
-Um Website para uma empresa fictícia, criado à fins de treino //// A Website for a fictitious company, created for training purposes
+一个为虚构公司制作的网站，用于练习 //// 一个为虚构公司制作的网站，用于训练目的
 
 **现在还能用吗**
 
@@ -810,7 +810,7 @@ Um Website para uma empresa fictícia, criado à fins de treino //// A Website f
 
 ⭐ 1 · CSS · 最后更新 2024-03-12
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -818,7 +818,7 @@ Um Website para uma empresa fictícia, criado à fins de treino //// A Website f
 
 **干什么的**
 
-Discord RPC Plugin for umamusume (DMM)
+赛马娘（DMM）的 Discord RPC 插件
 
 **现在还能用吗**
 
@@ -826,7 +826,7 @@ Discord RPC Plugin for umamusume (DMM)
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 0 · Visual Basic .NET · 最后更新 2024-03-08
 
@@ -908,7 +908,7 @@ DMM 版赛马娘英文翻译补丁（Carotene）。
 
 **游戏版本：** 未知
 
-⭐ 0 · Python · Fork 1 · 最后更新 2024-02-21
+⭐ 0 · Python · 复刻 1 · 最后更新 2024-02-21
 
 ---
 
@@ -924,7 +924,7 @@ DMM 版赛马娘英文翻译补丁（Carotene）。
 
 **游戏版本：** 未知
 
-⭐ 1 · C++ · Fork 1 · 最后更新 2024-02-16
+⭐ 1 · C++ · 复刻 1 · 最后更新 2024-02-16
 
 ---
 
@@ -932,7 +932,7 @@ DMM 版赛马娘英文翻译补丁（Carotene）。
 
 **干什么的**
 
-O objetivo do trabalho é desenvolver uma plataforma de comunicação para auxiliar pessoas a se encontrarem para realizar esporte ou exercícios físicos em conjunto. O usuário tem a opção de filtrar pela modalidade de interesse e, através de chat, consegue estabelecer contato com os demais integrantes para marcar um local e horário para realizar a atividade física
+该工作的目标是开发一个通信平台，帮助人们相约一起进行体育或体育锻炼。用户可以按感兴趣的运动项目筛选，并通过聊天与其他成员联系，约定进行体育活动的时间和地点
 
 **现在还能用吗**
 
@@ -942,7 +942,7 @@ O objetivo do trabalho é desenvolver uma plataforma de comunicação para auxil
 
 ⭐ 0 · CSS · 最后更新 2024-02-11
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -974,7 +974,7 @@ O objetivo do trabalho é desenvolver uma plataforma de comunicação para auxil
 
 **游戏版本：** 未知
 
-⭐ 2 · Python · Fork 1 · 最后更新 2024-02-02
+⭐ 2 · Python · 复刻 1 · 最后更新 2024-02-02
 
 ---
 
@@ -1014,7 +1014,7 @@ O objetivo do trabalho é desenvolver uma plataforma de comunicação para auxil
 
 **干什么的**
 
-API for Uma Musume things!
+《赛马娘》相关事物的 API！
 
 **现在还能用吗**
 
@@ -1022,7 +1022,7 @@ API for Uma Musume things!
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2024-01-16
 
@@ -1040,7 +1040,7 @@ API for Uma Musume things!
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Vue · 最后更新 2024-01-13
 
@@ -1058,7 +1058,7 @@ DMM 客户端本地化 Localify
 
 **游戏版本：** 未知
 
-⭐ 240 · C++ · Fork 55 · 最后更新 2024-01-08
+⭐ 240 · C++ · 复刻 55 · 最后更新 2024-01-08
 
 ---
 
