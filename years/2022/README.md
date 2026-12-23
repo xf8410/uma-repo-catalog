@@ -22,7 +22,7 @@
 
 **游戏版本：** 未知
 
-⭐ 6 · Fork 1 · 最后更新 2022-12-21
+⭐ 6 · 复刻 1 · 最后更新 2022-12-21
 
 ---
 
@@ -118,7 +118,7 @@ VPNGate VPN 列表（用于玩赛马娘）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2022-11-06
 
@@ -160,7 +160,7 @@ VPNGate VPN 列表（用于玩赛马娘）
 
 **干什么的**
 
-ウマ娘のキャラID、衣装ID、ライブIDそしてそれらに対応する名前が書いてあるテキストファイルを生成します。
+生成写有《赛马娘》角色 ID、服装 ID、演唱会 ID 以及与之对应名称的文本文件。
 
 **现在还能用吗**
 
@@ -168,7 +168,7 @@ VPNGate VPN 列表（用于玩赛马娘）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 4 · C# · 最后更新 2022-10-09
 
@@ -186,7 +186,7 @@ VPNGate VPN 列表（用于玩赛马娘）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2022-10-08
 
@@ -204,7 +204,7 @@ iOS 版 umamusume-localify
 
 **游戏版本：** 未知
 
-⭐ 0 · C++ · Fork 1 · 最后更新 2022-10-06
+⭐ 0 · C++ · 复刻 1 · 最后更新 2022-10-06
 
 ---
 
@@ -252,9 +252,9 @@ iOS 版 umamusume-localify
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script, simulator_ai_training, mod_hook_il2cpp, fangame_clone
+**分类：** 自动化/机器人脚本、模拟/AI育成、模组/IL2CPP钩子、同人游戏
 
-⭐ 4 · Python · Fork 1 · 最后更新 2022-09-15
+⭐ 4 · Python · 复刻 1 · 最后更新 2022-09-15
 
 ---
 
@@ -278,7 +278,7 @@ iOS 版 umamusume-localify
 
 **干什么的**
 
-A program to manage the uma-musume circle.
+管理赛马娘社团（circle）的程序。
 
 **现在还能用吗**
 
@@ -286,7 +286,7 @@ A program to manage the uma-musume circle.
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · C++ · 最后更新 2022-09-04
 
@@ -296,7 +296,7 @@ A program to manage the uma-musume circle.
 
 **干什么的**
 
-An experimental Umamusume Helper, based on JDK17, scrcpy and OpenCL.
+一个实验性的赛马娘助手，基于 JDK17、scrcpy 和 OpenCL。
 
 **现在还能用吗**
 
@@ -304,11 +304,11 @@ An experimental Umamusume Helper, based on JDK17, scrcpy and OpenCL.
 
 **游戏版本：** 未知
 
-**分类：** tool_utility
+**分类：** 工具
 
 ⭐ 1 · Java · 最后更新 2022-09-03
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -324,7 +324,7 @@ An experimental Umamusume Helper, based on JDK17, scrcpy and OpenCL.
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2022-09-01
 
@@ -342,7 +342,7 @@ An experimental Umamusume Helper, based on JDK17, scrcpy and OpenCL.
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2022-08-30
 
@@ -376,7 +376,7 @@ DMM 版游戏窗口等比最大化
 
 **游戏版本：** 未知
 
-⭐ 3 · C# · Fork 1 · 最后更新 2022-08-11
+⭐ 3 · C# · 复刻 1 · 最后更新 2022-08-11
 
 ---
 
@@ -392,7 +392,7 @@ DMM 版游戏窗口等比最大化
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2022-08-09
 
@@ -442,9 +442,9 @@ chieri bot 赛马娘模块部分代码
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
-⭐ 2 · Python · Fork 1 · 最后更新 2022-08-02
+⭐ 2 · Python · 复刻 1 · 最后更新 2022-08-02
 
 ---
 
@@ -460,9 +460,9 @@ chieri bot 赛马娘模块部分代码
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 0 · Python · Fork 1 · 最后更新 2022-08-02
+⭐ 0 · Python · 复刻 1 · 最后更新 2022-08-02
 
 ---
 
@@ -510,7 +510,7 @@ chieri bot 赛马娘模块部分代码
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2022-07-26
 
@@ -528,7 +528,7 @@ chieri bot 赛马娘模块部分代码
 
 **游戏版本：** 未知
 
-⭐ 0 · Fork 2 · 最后更新 2022-07-25
+⭐ 0 · 复刻 2 · 最后更新 2022-07-25
 
 ---
 
@@ -536,7 +536,7 @@ chieri bot 赛马娘模块部分代码
 
 **干什么的**
 
-Fan count tools for Uma Musume Pretty Derby
+《赛马娘 Pretty Derby》粉丝数工具
 
 **现在还能用吗**
 
@@ -544,7 +544,7 @@ Fan count tools for Uma Musume Pretty Derby
 
 **游戏版本：** 未知
 
-**分类：** data_tools_analysis
+**分类：** 数据工具/分析
 
 ⭐ 0 · Python · 最后更新 2022-07-25
 
@@ -594,7 +594,7 @@ Fan count tools for Uma Musume Pretty Derby
 
 **游戏版本：** 未知
 
-⭐ 22 · Shell · Fork 2 · 最后更新 2022-07-14
+⭐ 22 · Shell · 复刻 2 · 最后更新 2022-07-14
 
 ---
 
@@ -602,7 +602,7 @@ Fan count tools for Uma Musume Pretty Derby
 
 **干什么的**
 
-Num treino de HTML e CSS, criei uma landingpage estática para a loja @samy.cherry
+在一次 HTML 和 CSS 练习中，我为 @samy.cherry 商店创建了一个静态落地页
 
 **现在还能用吗**
 
@@ -626,7 +626,7 @@ Num treino de HTML e CSS, criei uma landingpage estática para a loja @samy.cher
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2022-07-03
 
@@ -692,9 +692,9 @@ Num treino de HTML e CSS, criei uma landingpage estática para a loja @samy.cher
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
-⭐ 13 · Python · Fork 3 · 最后更新 2022-06-19
+⭐ 13 · Python · 复刻 3 · 最后更新 2022-06-19
 
 ---
 
@@ -710,7 +710,7 @@ Num treino de HTML e CSS, criei uma landingpage estática para a loja @samy.cher
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C# · 最后更新 2022-06-08
 
@@ -720,7 +720,7 @@ Num treino de HTML e CSS, criei uma landingpage estática para a loja @samy.cher
 
 **干什么的**
 
-Shaders for Uma Musume mobile game models
+《赛马娘》手游模型的着色器
 
 **现在还能用吗**
 
@@ -728,9 +728,9 @@ Shaders for Uma Musume mobile game models
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 8 · Fork 1 · 最后更新 2022-06-06
+⭐ 8 · 复刻 1 · 最后更新 2022-06-06
 
 ---
 
@@ -746,7 +746,7 @@ Shaders for Uma Musume mobile game models
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2022-06-06
 
@@ -756,7 +756,7 @@ Shaders for Uma Musume mobile game models
 
 **干什么的**
 
-ウマ娘に登場するキャラの史実血統図
+赛马娘登场角色的史实血统图
 
 **现在还能用吗**
 
@@ -764,7 +764,7 @@ Shaders for Uma Musume mobile game models
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 2 · 最后更新 2022-05-27
 
@@ -790,7 +790,7 @@ Shaders for Uma Musume mobile game models
 
 **干什么的**
 
-Minecraft fabric umamusume mod (developing)
+Minecraft Fabric 赛马娘模组（开发中）
 
 **现在还能用吗**
 
@@ -798,7 +798,7 @@ Minecraft fabric umamusume mod (developing)
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 0 · Java · 最后更新 2022-05-15
 
@@ -816,7 +816,7 @@ Minecraft fabric umamusume mod (developing)
 
 **游戏版本：** 未知
 
-⭐ 109 · Python · Fork 17 · 最后更新 2022-05-12
+⭐ 109 · Python · 复刻 17 · 最后更新 2022-05-12
 
 ---
 
@@ -824,7 +824,7 @@ Minecraft fabric umamusume mod (developing)
 
 **干什么的**
 
-Umamusume (ウマ娘) Plugin. Intergrated with useful functions. 集成多个实用功能的赛马娘插件，提升游戏体验
+赛马娘插件。集成多个实用功能。集成多个实用功能的赛马娘插件，提升游戏体验
 
 **现在还能用吗**
 
@@ -832,11 +832,11 @@ Umamusume (ウマ娘) Plugin. Intergrated with useful functions. 集成多个实
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
-⭐ 7 · C++ · Fork 1 · 最后更新 2022-05-06
+⭐ 7 · C++ · 复刻 1 · 最后更新 2022-05-06
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 标记：archived
 
@@ -862,7 +862,7 @@ Discord 助手机器人
 
 **干什么的**
 
-Site inspirado em um dos maiores streaming de vídeo do mundo, o traningflix é uma plataforma de streaming para atletas que sonham em ser um profissional, mas não sabem por onde começar.
+灵感源自世界上最大的视频流媒体平台之一，trainingflix 是一个为梦想成为职业选手、却不知道从何开始的运动员打造的流媒体平台。
 
 **现在还能用吗**
 
@@ -910,7 +910,7 @@ Site inspirado em um dos maiores streaming de vídeo do mundo, o traningflix é 
 
 **干什么的**
 
-98世代のウマ娘を検出するアプリ
+检测 98 世代赛马娘的应用
 
 **现在还能用吗**
 
@@ -918,7 +918,7 @@ Site inspirado em um dos maiores streaming de vídeo do mundo, o traningflix é 
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · Jupyter Notebook · 最后更新 2022-04-16
 
@@ -952,7 +952,7 @@ Site inspirado em um dos maiores streaming de vídeo do mundo, o traningflix é 
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 0 · Java · 最后更新 2022-04-01
 
@@ -978,7 +978,7 @@ Umapyoi JavaScript 项目（无描述）
 
 **干什么的**
 
-Relations graph of Uma-Musume (Cygames) characters
+赛马娘（Cygames）角色关系图
 
 **现在还能用吗**
 
@@ -994,7 +994,7 @@ Relations graph of Uma-Musume (Cygames) characters
 
 **干什么的**
 
-ウマ娘（モデル馬）の情報を集めたときのファイルを置いています
+放置收集赛马娘（原型马）信息时所用文件的地方
 
 **现在还能用吗**
 
@@ -1018,7 +1018,7 @@ Relations graph of Uma-Musume (Cygames) characters
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2022-03-26
 
@@ -1052,7 +1052,7 @@ Relations graph of Uma-Musume (Cygames) characters
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Vue · 最后更新 2022-03-19
 
@@ -1070,7 +1070,7 @@ Relations graph of Uma-Musume (Cygames) characters
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2022-03-15
 
@@ -1080,7 +1080,7 @@ Relations graph of Uma-Musume (Cygames) characters
 
 **干什么的**
 
-[PT] Projeto com vários casos de testes básicos para diferentes situações de automação de testes em uma página web, usando Cypress. [EN] Project with many basic test cases for diferent situations on web pages test automations, using Cypress.
+[葡文] 使用 Cypress 对网页测试自动化不同情况的多个基础测试用例项目。[英文] 使用 Cypress 对网页测试自动化不同情况的多个基础测试用例项目。
 
 **现在还能用吗**
 
@@ -1096,7 +1096,7 @@ Relations graph of Uma-Musume (Cygames) characters
 
 **干什么的**
 
-play Uma Musume Pretty Derby PC version by keyboard
+用键盘玩《赛马娘》PC版
 
 **现在还能用吗**
 
@@ -1104,7 +1104,7 @@ play Uma Musume Pretty Derby PC version by keyboard
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 1 · Go · 最后更新 2022-03-04
 
@@ -1122,9 +1122,9 @@ play Uma Musume Pretty Derby PC version by keyboard
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 1 · HTML · Fork 1 · 最后更新 2022-03-04
+⭐ 1 · HTML · 复刻 1 · 最后更新 2022-03-04
 
 ---
 
@@ -1156,7 +1156,7 @@ play Uma Musume Pretty Derby PC version by keyboard
 
 **游戏版本：** 未知
 
-⭐ 3 · C++ · Fork 1 · 最后更新 2022-02-20
+⭐ 3 · C++ · 复刻 1 · 最后更新 2022-02-20
 
 ---
 
@@ -1180,7 +1180,7 @@ play Uma Musume Pretty Derby PC version by keyboard
 
 **干什么的**
 
-An C# implementation that can parse to Jobject(json) or rewrite the RaceScenario binary data of the game Umamusume.
+一个 C# 实现，可将赛马娘游戏的 RaceScenario 二进制数据解析为 JObject（JSON）或重写该数据。
 
 **现在还能用吗**
 
@@ -1188,7 +1188,7 @@ An C# implementation that can parse to Jobject(json) or rewrite the RaceScenario
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C# · 最后更新 2022-02-07
 
@@ -1222,7 +1222,7 @@ umamusume-localify一键更新
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 2 · Python · 最后更新 2022-01-23
 
@@ -1232,7 +1232,7 @@ umamusume-localify一键更新
 
 **干什么的**
 
-Treinando NestJs e criando uma API
+练习 NestJs 并创建一个 API
 
 **现在还能用吗**
 
@@ -1242,7 +1242,7 @@ Treinando NestJs e criando uma API
 
 ⭐ 1 · TypeScript · 最后更新 2022-01-19
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -1250,7 +1250,7 @@ Treinando NestJs e criando uma API
 
 **干什么的**
 
-ウマ娘シミュレーターの要望はこちらの Issue からどうぞ
+《赛马娘》模拟器的需求请从此 Issue 提出
 
 **现在还能用吗**
 
@@ -1258,7 +1258,7 @@ Treinando NestJs e criando uma API
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training
+**分类：** 模拟/AI育成
 
 ⭐ 0 · 最后更新 2022-01-04
 
@@ -1268,7 +1268,7 @@ Treinando NestJs e criando uma API
 
 **干什么的**
 
-ウマ娘のチームレースの結果スクショからポイントを自動取得して平均値を見るGAS
+从赛马娘团队赛结果截图自动获取分数并查看平均值的 GAS
 
 **现在还能用吗**
 
@@ -1276,7 +1276,7 @@ Treinando NestJs e criando uma API
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2022-01-01
 
