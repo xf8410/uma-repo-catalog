@@ -1426,20 +1426,3 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 ---
 
-### 85. [Campus-Advisors/github-education-teacher-training-Ankita-Umale](https://github.com/Campus-Advisors/github-education-teacher-training-Ankita-Umale)
-
-**干什么的**
-
-GitHub Classroom 创建的仓（描述仅此）
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2021-02-19
-
----
-
-[⬅ 回到目录](../../README.md)
