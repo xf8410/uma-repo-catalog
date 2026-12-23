@@ -700,21 +700,6 @@ GUI 工具，判断育成生涯选项结果（OCR）
 
 ---
 
-### 196. [JohnTheOder/Uma-musume-Lab-3](https://github.com/JohnTheOder/Uma-musume-Lab-3)
-
-**干什么的**
-
-赛马娘实验室网页（无描述）
-
-**现在还能用吗**
-
-❔ 没推送记录，活跃度未知
-
-**游戏版本：** 未知
-
-⭐ 0 · HTML · 最后更新 2025-08-08
-
----
 
 ### 197. [LACUNA-UmaMusume/lacuna-umamusume](https://github.com/LACUNA-UmaMusume/lacuna-umamusume)
 
@@ -1586,21 +1571,6 @@ PC 版赛马娘自动模式
 
 ---
 
-### 249. [dummyx/umapyoi](https://github.com/dummyx/umapyoi)
-
-**干什么的**
-
-未知（没有简介）
-
-**现在还能用吗**
-
-🟡 数月没更新，需核对版本
-
-**游戏版本：** 未知
-
-⭐ 0 · Haskell · 复刻 1 · 最后更新 2025-07-02
-
----
 
 ### 250. [Uma-Musume12/Uma-Musume-Pretty-Derby-2.16.6-APK-Descarga-Gratuita-para-Android](https://github.com/Uma-Musume12/Uma-Musume-Pretty-Derby-2.16.6-APK-Descarga-Gratuita-para-Android)
 
@@ -2032,21 +2002,6 @@ DMM 版伴随启动器，增强游戏体验
 
 ---
 
-### 276. [carlosgimenes/Training-MySQL-Tutorial](https://github.com/carlosgimenes/Training-MySQL-Tutorial)
-
-**干什么的**
-
-阅读《MySQL 教程：MySQL 数据库基础客观入门》一书的笔记和练习
-
-**现在还能用吗**
-
-🟠 较久没更新，需核对
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2025-02-13
-
----
 
 ### 277. [victorschneider/Ignite](https://github.com/victorschneider/Ignite)
 
