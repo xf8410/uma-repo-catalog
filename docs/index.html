@@ -15,7 +15,10 @@ input[type=search]{width:100%;padding:13px 14px;border:2px solid #c98a3d;border-
 .card{background:#fff;border:1px solid #e7ddcb;border-radius:17px;padding:14px;box-shadow:0 2px 9px rgba(90,65,30,.06);display:flex;flex-direction:column;gap:9px}
 .top{display:flex;gap:11px;align-items:center}.avatar{width:46px;height:46px;border-radius:13px;background:#eee;object-fit:cover}
 .name{font-weight:750;font-size:16px;word-break:break-all;line-height:1.25}.owner{font-size:12px;color:#8a7a62;margin-top:2px}
-.desc{font-size:14px;line-height:1.55;color:#453d31;min-height:43px}
+.desc{font-size:14px;line-height:1.55;color:#453d31}
+.sec{font-size:13.5px;line-height:1.65;color:#453d31;background:#fdfaf3;border:1px solid #f0e4cc;border-radius:11px;padding:9px 11px}
+.sec b{color:#7a4a21}
+.srvtag{background:#e8f2e4!important;border-color:#bcd6ae!important;color:#33551f!important;font-weight:700}
 .tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:12px;background:#fbf3e4;border:1px solid #ecd9b8;color:#77531f;border-radius:999px;padding:4px 8px}
 .meta{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:#6b5d49;margin-top:auto}
 .open{display:block;text-align:center;background:#7a4a21;color:#fff;text-decoration:none;padding:10px;border-radius:11px;font-weight:700}
@@ -23,15 +26,15 @@ input[type=search]{width:100%;padding:13px 14px;border:2px solid #c98a3d;border-
 .empty{text-align:center;padding:50px 16px;color:#7a6c58}
 @media(max-width:560px){.grid{grid-template-columns:1fr;padding:10px}h1{font-size:23px}}
 </style></head><body>
-<header><h1>🐴 赛马娘仓库图鉴</h1><div class="sub">1514 个仓库 · 点图标筛选 · 全部中文介绍 · 手机往下刷</div>
+<header><h1>🐴 赛马娘仓库图鉴</h1><div class="sub">1514 个仓库 · 详细介绍：用途/机制/服务器/可用性 · 默认日期最新在前、星标次之</div>
 <div class="stats"><div class="stat"><b>1514</b> 仓库</div><div class="stat"><b id="starCount">-</b> 有星</div><div class="stat"><b id="recentCount">-</b> 2026更新</div><div class="stat"><b>12</b> 分类</div></div></header>
 <div class="bar">
 <input id="q" type="search" placeholder="🔍 搜仓库名、用途、作者，比如：技能 / 模拟 / 汉化">
 <div class="chips" id="cats"></div>
 <div class="row"><select id="year"><option value="">全部年份</option></select><select id="lang"><option value="">全部语言</option></select>
-<select id="status"><option value="">全部状态</option><option value="recent">🟢 近期能用</option><option value="old">🟠 较久没更新</option><option value="archived">⚫ 已归档</option></select>
-<select id="sort"><option value="stars">⭐ 星多优先</option><option value="recent">🕐 最近更新</option><option value="name">🔤 名字排序</option></select></div></div>
-<div class="count" id="count">加载中…</div><main class="grid" id="grid"></main><div class="empty" id="empty" hidden>没找到，换个关键词试试。</div>
+<select id="server"><option value="">全部服务器</option></select><select id="status"><option value="">全部状态</option><option value="recent">🟢 近期能用</option><option value="old">🟠 较久没更新</option><option value="archived">⚫ 已归档</option></select>
+<select id="sort"><option value="recent">🕐 日期最新优先（星标次之）</option><option value="stars">⭐ 星标最多优先（日期次之）</option><option value="name">🔤 名字排序</option></select></div></div>
+<div class="count">详细介绍口径：据仓库简介/名称/分类/更新时间整理，未逐仓实测；服务器简介没写明的标「未知」不猜，推断处已注明。</div><div class="count" id="count">加载中…</div><main class="grid" id="grid"></main><div class="empty" id="empty" hidden>没找到，换个关键词试试。</div>
 <button class="more" id="more">加载更多</button>
 <script>
 const icons={'全部':'🌐','其他（未分类）':'📦','自动化/机器人脚本':'🤖','模拟/计算/优化':'🏁','网站/百科/攻略':'🌐','模组/插件/客户端钩子':'🧩','工具':'🛠️','数据工具/分析':'📊','模拟/AI育成':'🧠','数据集/抓取/接口':'🗄️','本地化翻译':'🌏','同人游戏':'🎮','模组/IL2CPP钩子':'🔌'};
@@ -41,10 +44,10 @@ function status(x){if(x.a)return['⚫ 已归档','archived'];if(x.y>='2025')retu
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function filtered(){
  const q=$('q').value.trim().toLowerCase();
- let r=all.filter(x=>(cat==='全部'||x.c===cat)&&(!$('year').value||x.y===$('year').value)&&(!$('lang').value||x.l===$('lang').value)&&(!$('status').value||status(x)[1]===$('status').value)&&(!q||(x.n+' '+x.d+' '+x.o+' '+x.c+' '+x.l).toLowerCase().includes(q)));
- if($('sort').value==='recent')r.sort((a,b)=>b.date.localeCompare(a.date)||b.s-a.s);
+ let r=all.filter(x=>(cat==='全部'||x.c===cat)&&(!$('year').value||x.y===$('year').value)&&(!$('lang').value||x.l===$('lang').value)&&(!$('server').value||(x.srv||'').startsWith($('server').value))&&(!$('status').value||status(x)[1]===$('status').value)&&(!q||(x.n+' '+x.d+' '+x.o+' '+x.c+' '+x.l+' '+(x.use||'')+' '+(x.mech||'')+' '+(x.srv||'')).toLowerCase().includes(q)));
+ if($('sort').value==='recent')r.sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.s-a.s);
  else if($('sort').value==='name')r.sort((a,b)=>a.n.toLowerCase().localeCompare(b.n.toLowerCase()));
- else r.sort((a,b)=>b.s-a.s||b.date.localeCompare(a.date));
+ else r.sort((a,b)=>b.s-a.s||(b.date||'').localeCompare(a.date||''));
  return r;
 }
 function render(){
@@ -53,7 +56,11 @@ function render(){
  <div class="top"><img class="avatar" loading="lazy" src="https://github.com/${encodeURIComponent(x.o)}.png?size=96" alt="">
  <div><div class="name">${esc(x.n.split('/').slice(1).join('/')||x.n)}</div><div class="owner">作者 ${esc(x.o)}</div></div></div>
  <div class="desc">${esc(x.d)}</div>
- <div class="tags"><span class="tag">${icons[x.c]||'📦'} ${esc(x.c)}</span><span class="tag">${st[0]}</span><span class="tag">💻 ${esc(x.l)}</span></div>
+ <div class="tags"><span class="tag srvtag">🌍 服务器：${esc((x.srv||'未知').split('（')[0])}</span><span class="tag">${icons[x.c]||'📦'} ${esc(x.c)}</span><span class="tag">${st[0]}</span><span class="tag">💻 ${esc(x.l)}</span></div>
+ <div class="sec"><b>用途：</b>${esc(x.use||x.d)}</div>
+ <div class="sec"><b>怎么运作（机制）：</b>${esc(x.mech||'未知')}</div>
+ <div class="sec"><b>服务器：</b>${esc(x.srv||'未知')}</div>
+ <div class="sec"><b>现在还能用吗：</b>${esc(x.avail||st[0])}</div>
  <div class="meta"><span>⭐ ${x.s}</span><span>🍴 ${x.f}</span><span>📅 ${esc(x.date||'未知')}</span><span>📜 ${esc(x.lic)}</span></div>
  <a class="open" href="${esc(x.u)}" target="_blank" rel="noopener">打开仓库 →</a></article>`}).join('');
  $('empty').hidden=r.length>0;$('more').hidden=shown>=r.length;
@@ -66,8 +73,9 @@ fetch('data.json').then(r=>r.json()).then(d=>{all=d;
  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));reset()});
  [...new Set(all.map(x=>x.y).filter(Boolean))].sort().reverse().forEach(y=>$('year').insertAdjacentHTML('beforeend',`<option>${y}</option>`));
  [...new Set(all.map(x=>x.l))].sort().forEach(l=>$('lang').insertAdjacentHTML('beforeend',`<option>${esc(l)}</option>`));
+ [...new Set(all.map(x=>(x.srv||'未知').split('（')[0]))].sort().forEach(v=>$('server').insertAdjacentHTML('beforeend',`<option value="${esc(v)}">🌍 ${esc(v)} ${all.filter(x=>(x.srv||'').startsWith(v)).length}</option>`));
  render();
 }).catch(()=>{$('count').textContent='数据加载失败，请刷新。'});
-['q','year','lang','status','sort'].forEach(id=>$(id).addEventListener('input',reset));
+['q','year','lang','server','status','sort'].forEach(id=>$(id).addEventListener('input',reset));
 $('more').onclick=()=>{shown+=60;render()};
 </script></body></html>
