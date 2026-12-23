@@ -46,7 +46,7 @@ GitHub Classroom 创建的仓（描述仅此）
 
 **干什么的**
 
-criação de uma plataforma para controle de Leads
+创建一个用于管理 Leads（潜在客户）的平台
 
 **现在还能用吗**
 
@@ -62,7 +62,7 @@ criação de uma plataforma para controle de Leads
 
 **干什么的**
 
-Projeto desenvolvido para uma live com participação minha no Training Center. Host meu amigo Matheus Malaquias.
+为我参与的 Training Center 直播开发的项目。主持人是我的朋友 Matheus Malaquias。
 
 **现在还能用吗**
 
