@@ -22,7 +22,7 @@
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 1 · JavaScript · 最后更新 2021-12-29
 
@@ -128,7 +128,7 @@ Discord 通用机器人
 
 **干什么的**
 
-ウマ娘のサークルメンバーの総獲得ファン数を調べる事を支援するソフトウェアです。
+支援查询赛马娘社团成员总获得粉丝数的软件。
 
 **现在还能用吗**
 
@@ -136,7 +136,7 @@ Discord 通用机器人
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 1 · C# · 最后更新 2021-11-02
 
@@ -170,7 +170,7 @@ Discord 通用机器人
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · HTML · 最后更新 2021-10-06
 
@@ -196,7 +196,7 @@ Discord 通用机器人
 
 **干什么的**
 
-Uma aplicação to-do para gerenciamento de tarefas
+一个用于任务管理的待办事项应用
 
 **现在还能用吗**
 
@@ -206,7 +206,7 @@ Uma aplicação to-do para gerenciamento de tarefas
 
 ⭐ 0 · TypeScript · 最后更新 2021-10-05
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -270,7 +270,7 @@ Uma aplicação to-do para gerenciamento de tarefas
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 7 · Shell · 最后更新 2021-09-20
 
@@ -304,7 +304,7 @@ Uma aplicação to-do para gerenciamento de tarefas
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Vue · 最后更新 2021-09-04
 
@@ -354,7 +354,7 @@ Uma aplicação to-do para gerenciamento de tarefas
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2021-08-28
 
@@ -404,7 +404,7 @@ Uma aplicação to-do para gerenciamento de tarefas
 
 **游戏版本：** 未知
 
-⭐ 7 · TypeScript · Fork 4 · 最后更新 2021-08-14
+⭐ 7 · TypeScript · 复刻 4 · 最后更新 2021-08-14
 
 ---
 
@@ -412,7 +412,7 @@ Uma aplicação to-do para gerenciamento de tarefas
 
 **干什么的**
 
-Um repositório simples com o objetivo de treinar listas em Android usando Kotlin, onde um laço de repetição popula a tela se valendo de um dataClass do tipo Aluno. Implementamos também uma interface p…
+一个简单的仓库，目的是用 Kotlin 练习 Android 列表，其中循环使用 Aluno 类型的 dataClass 填充屏幕。我们还实现了一个 p… 接口
 
 **现在还能用吗**
 
@@ -452,7 +452,7 @@ Um repositório simples com o objetivo de treinar listas em Android usando Kotli
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · C++ · 最后更新 2021-07-17
 
@@ -518,7 +518,7 @@ ADB 获取手机画面加图像识别点击策略，实现自动养马
 
 **游戏版本：** 未知
 
-⭐ 0 · Fork 1 · 最后更新 2021-07-10
+⭐ 0 · 复刻 1 · 最后更新 2021-07-10
 
 ---
 
@@ -566,7 +566,7 @@ ADB 获取手机画面加图像识别点击策略，实现自动养马
 
 **游戏版本：** 未知
 
-⭐ 0 · Fork 1 · 最后更新 2021-07-09
+⭐ 0 · 复刻 1 · 最后更新 2021-07-09
 
 ---
 
@@ -574,7 +574,7 @@ ADB 获取手机画面加图像识别点击策略，实现自动养马
 
 **干什么的**
 
-auto-umamusume
+赛马娘自动化（有封号风险）
 
 **现在还能用吗**
 
@@ -582,7 +582,7 @@ auto-umamusume
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2021-07-07
 
@@ -592,7 +592,7 @@ auto-umamusume
 
 **干什么的**
 
-why my umamusume losing
+为什么我的赛马娘总输
 
 **现在还能用吗**
 
@@ -600,7 +600,7 @@ why my umamusume losing
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2021-07-04
 
@@ -642,7 +642,7 @@ Power Automate 好友招募搜索辅助脚本
 
 **干什么的**
 
-ウマ娘+関連補助ツール一括起動スクリプト
+赛马娘 + 相关辅助工具一键启动脚本
 
 **现在还能用吗**
 
@@ -650,11 +650,11 @@ Power Automate 好友招募搜索辅助脚本
 
 **游戏版本：** 未知
 
-**分类：** automation_bot_script
+**分类：** 自动化/机器人脚本
 
 ⭐ 2 · Batchfile · 最后更新 2021-06-28
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -710,7 +710,7 @@ Umapyoi 相关（无描述，性质不明）
 
 **干什么的**
 
-Find a good breeding loop in the Uma Musume: Pretty Derby game
+在《赛马娘 Pretty Derby》游戏中寻找良好的种马循环
 
 **现在还能用吗**
 
@@ -734,7 +734,7 @@ Find a good breeding loop in the Uma Musume: Pretty Derby game
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · TypeScript · 最后更新 2021-06-17
 
@@ -760,7 +760,7 @@ Find a good breeding loop in the Uma Musume: Pretty Derby game
 
 **干什么的**
 
-게임 우마무스메 를 위한 이벤트 선택지 속성 확인 프로그램
+用于游戏《赛马娘》的事件选项属性确认程序
 
 **现在还能用吗**
 
@@ -768,11 +768,11 @@ Find a good breeding loop in the Uma Musume: Pretty Derby game
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 5 · Python · Fork 1 · 最后更新 2021-06-10
+⭐ 5 · Python · 复刻 1 · 最后更新 2021-06-10
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -788,11 +788,11 @@ Find a good breeding loop in the Uma Musume: Pretty Derby game
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2021-06-06
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -800,7 +800,7 @@ Find a good breeding loop in the Uma Musume: Pretty Derby game
 
 **干什么的**
 
-Create a renamed file that references the metadata of the DMM version of Uma Musume.
+创建一个引用赛马娘 DMM 版元数据的重命名文件。
 
 **现在还能用吗**
 
@@ -808,7 +808,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-**分类：** mod_plugin_hook_client
+**分类：** 模组/插件/客户端钩子
 
 ⭐ 0 · JavaScript · 最后更新 2021-06-06
 
@@ -818,7 +818,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **干什么的**
 
-『ウマ娘 プリティーダービー』で必要なガチャ課金額を推定する
+估算在《赛马娘 Pretty Derby》中抽卡所需的氪金金额
 
 **现在还能用吗**
 
@@ -826,11 +826,11 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 1 · TypeScript · Fork 1 · 最后更新 2021-06-02
+⭐ 1 · TypeScript · 复刻 1 · 最后更新 2021-06-02
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 标记：archived
 
@@ -856,7 +856,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **干什么的**
 
-ウマ娘2期10話をみよう
+一起来看《赛马娘》第2季第10话吧
 
 **现在还能用吗**
 
@@ -864,7 +864,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-**分类：** other_uncategorized
+**分类：** 其他（未分类）
 
 ⭐ 0 · Vim script · 最后更新 2021-05-24
 
@@ -882,7 +882,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-⭐ 9 · C# · Fork 2 · 最后更新 2021-05-21
+⭐ 9 · C# · 复刻 2 · 最后更新 2021-05-21
 
 ---
 
@@ -970,7 +970,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **干什么的**
 
-ウマ娘育成 UI の Android ウィジェット
+赛马娘育成 UI 的 Android 小部件
 
 **现在还能用吗**
 
@@ -978,7 +978,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · HTML · 最后更新 2021-05-06
 
@@ -996,7 +996,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2021-04-29
 
@@ -1046,7 +1046,7 @@ Create a renamed file that references the metadata of the DMM version of Uma Mus
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2021-04-26
 
@@ -1064,7 +1064,7 @@ Android 版「Juice the carrots」工具（描述原话，未明具体功能）
 
 **游戏版本：** 未知
 
-⭐ 32 · C++ · Fork 7 · 最后更新 2021-04-24
+⭐ 32 · C++ · 复刻 7 · 最后更新 2021-04-24
 
 ---
 
@@ -1080,7 +1080,7 @@ Android 版「Juice the carrots」工具（描述原话，未明具体功能）
 
 **游戏版本：** 未知
 
-⭐ 0 · Fork 4 · 最后更新 2021-04-21
+⭐ 0 · 复刻 4 · 最后更新 2021-04-21
 
 ---
 
@@ -1120,7 +1120,7 @@ Android 版「Juice the carrots」工具（描述原话，未明具体功能）
 
 **干什么的**
 
-Converts the decrypted game umamusume server communication msgpack packet to json and deserializes the included race_scianrio data to json.
+将解密后的赛马娘游戏服务器通信 msgpack 数据包转换为 JSON，并将其中包含的 race_scenario 数据反序列化为 JSON。
 
 **现在还能用吗**
 
@@ -1128,7 +1128,7 @@ Converts the decrypted game umamusume server communication msgpack packet to jso
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · C# · 最后更新 2021-04-17
 
@@ -1138,7 +1138,7 @@ Converts the decrypted game umamusume server communication msgpack packet to jso
 
 **干什么的**
 
-Auto mute umamusume client when it into background
+赛马娘客户端进入后台时自动静音
 
 **现在还能用吗**
 
@@ -1146,11 +1146,11 @@ Auto mute umamusume client when it into background
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · 最后更新 2021-04-12
 
-许可：MIT
+许可：MIT 许可证（宽松开源）
 
 ---
 
@@ -1158,7 +1158,7 @@ Auto mute umamusume client when it into background
 
 **干什么的**
 
-ウマ娘ランダマイザーを作ってます
+正在制作赛马娘随机生成器
 
 **现在还能用吗**
 
@@ -1166,7 +1166,7 @@ Auto mute umamusume client when it into background
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2021-04-11
 
@@ -1184,7 +1184,7 @@ Auto mute umamusume client when it into background
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Jupyter Notebook · 最后更新 2021-04-10
 
@@ -1194,7 +1194,7 @@ Auto mute umamusume client when it into background
 
 **干什么的**
 
-Display the effect of umamusume's event options
+显示赛马娘事件选项的效果
 
 **现在还能用吗**
 
@@ -1202,7 +1202,7 @@ Display the effect of umamusume's event options
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · Python · 最后更新 2021-04-07
 
@@ -1244,7 +1244,7 @@ Display the effect of umamusume's event options
 
 **干什么的**
 
-For translate korean
+用于翻译韩语
 
 **现在还能用吗**
 
@@ -1252,7 +1252,7 @@ For translate korean
 
 **游戏版本：** 未知
 
-**分类：** localization_translation
+**分类：** 本地化翻译
 
 ⭐ 0 · C# · 最后更新 2021-04-01
 
@@ -1286,7 +1286,7 @@ For translate korean
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 0 · JavaScript · 最后更新 2021-03-28
 
@@ -1344,7 +1344,7 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **干什么的**
 
-ウマ娘 プリティーダービー!
+赛马娘 Pretty Derby！
 
 **现在还能用吗**
 
@@ -1352,7 +1352,7 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
 ⭐ 1 · Jupyter Notebook · 最后更新 2021-03-20
 
@@ -1362,7 +1362,7 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **干什么的**
 
-ウマ娘のリセマラシミュレーターだよ！
+赛马娘刷初始模拟器哦！
 
 **现在还能用吗**
 
@@ -1370,7 +1370,7 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **游戏版本：** 未知
 
-**分类：** simulator_ai_training
+**分类：** 模拟/AI育成
 
 ⭐ 0 · C++ · 最后更新 2021-03-17
 
@@ -1388,7 +1388,7 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **游戏版本：** 未知
 
-⭐ 4 · TypeScript · Fork 1 · 最后更新 2021-03-02
+⭐ 4 · TypeScript · 复刻 1 · 最后更新 2021-03-02
 
 ---
 
@@ -1404,9 +1404,9 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **游戏版本：** 未知
 
-**分类：** other_unknown
+**分类：** 其他（未分类）
 
-⭐ 0 · Vue · Fork 2 · 最后更新 2021-02-28
+⭐ 0 · Vue · 复刻 2 · 最后更新 2021-02-28
 
 ---
 
@@ -1422,7 +1422,7 @@ MATLAB 赛马娘模拟器（无描述，仅据仓库名）
 
 **游戏版本：** 未知
 
-⭐ 0 · Batchfile · Fork 1 · 最后更新 2021-02-24
+⭐ 0 · Batchfile · 复刻 1 · 最后更新 2021-02-24
 
 ---
 
