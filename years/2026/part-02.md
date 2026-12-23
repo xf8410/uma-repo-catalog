@@ -650,23 +650,6 @@ UMA Room8192 PPO 神经网络训练优化（AutoDL RTX 4090 24GB + 16 核 CPU）
 
 ---
 
-### 187. [noccu/umamusu-translate](https://github.com/noccu/umamusu-translate)
-
-**干什么的**
-
-翻译《赛马娘 Pretty Derby》的工具集与补丁（又名 Legacy UmaTL）。已弃用。请前往 https://hachimi.noccu.art
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-**分类：** 本地化翻译
-
-⭐ 108 · Python · 复刻 28 · 最后更新 2026-12-07
-
----
 
 ### 188. [KaguyaFX/umapyoi_kaguyaBuild](https://github.com/KaguyaFX/umapyoi_kaguyaBuild)
 
@@ -2548,23 +2531,6 @@ Android 容器化运行研究（游戏嵌宿主 App 同屏）
 
 ---
 
-### 300. [uma-shiyanshi/uma-hachimi-mod](https://github.com/uma-shiyanshi/uma-hachimi-mod)
-
-**干什么的**
-
-Hachimi-Edge 无翻译魔改版（源码拷贝自 kairusds/Hachimi-Edge，无 fork 关系）：摘除翻译/贴图管线 + hachimi-ura 内建合并 —— 赛马娘线专用
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 模组/IL2CPP钩子
-
-⭐ 0 · Rust · 最后更新 2026-11-17
-
----
 
 ### 301. [uma-shiyanshi/uma-il2cpp-metadata](https://github.com/uma-shiyanshi/uma-il2cpp-metadata)
 
