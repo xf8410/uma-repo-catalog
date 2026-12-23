@@ -1,6 +1,6 @@
 # 2026 年 · 第 1 / 6 页
 
-## 这一页共 149 个仓库
+## 这一页共 133 个仓库
 
 > 按最后更新时间分年，新的在前。往下刷就行，不用左右拖。
 > 「还能用吗」是推断的，没逐个实测。版本没写明的写「未知」。
@@ -398,277 +398,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 24. [xf8410/uma-android-assets-01](https://github.com/xf8410/uma-android-assets-01)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第1组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 25. [xf8410/uma-android-assets-02](https://github.com/xf8410/uma-android-assets-02)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第2组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 26. [xf8410/uma-android-assets-03](https://github.com/xf8410/uma-android-assets-03)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第3组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 27. [xf8410/uma-android-assets-04](https://github.com/xf8410/uma-android-assets-04)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第4组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 28. [xf8410/uma-android-assets-05](https://github.com/xf8410/uma-android-assets-05)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第5组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 29. [xf8410/uma-android-assets-06](https://github.com/xf8410/uma-android-assets-06)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第6组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 30. [xf8410/uma-android-assets-07](https://github.com/xf8410/uma-android-assets-07)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第7组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 31. [xf8410/uma-android-assets-08](https://github.com/xf8410/uma-android-assets-08)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第8组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 32. [xf8410/uma-android-assets-09](https://github.com/xf8410/uma-android-assets-09)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第9组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 33. [xf8410/uma-android-assets-10](https://github.com/xf8410/uma-android-assets-10)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第10组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 34. [xf8410/uma-android-assets-11](https://github.com/xf8410/uma-android-assets-11)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第11组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 35. [xf8410/uma-android-assets-12](https://github.com/xf8410/uma-android-assets-12)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第12组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 36. [xf8410/uma-android-assets-13](https://github.com/xf8410/uma-android-assets-13)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第13组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 37. [xf8410/uma-android-assets-14](https://github.com/xf8410/uma-android-assets-14)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第14组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 38. [xf8410/uma-android-assets-15](https://github.com/xf8410/uma-android-assets-15)
-
-**干什么的**
-
-赛马娘Android CDN资源归档第15组：UnityFS原始分卷与索引（Release存放）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用；按更新时间推断
-
-**游戏版本：** 未知
-
-**分类：** 其他（未分类）
-
-⭐ 0 · 最后更新 2026-12-23
-
----
-
-### 39. [xf8410/uma-assets-01-3d-chara](https://github.com/xf8410/uma-assets-01-3d-chara)
+### 24. [xf8410/uma-assets-01-3d-chara](https://github.com/xf8410/uma-assets-01-3d-chara)
 
 **干什么的**
 
@@ -686,7 +416,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 40. [xf8410/uma-assets-02-2d-art](https://github.com/xf8410/uma-assets-02-2d-art)
+### 25. [xf8410/uma-assets-02-2d-art](https://github.com/xf8410/uma-assets-02-2d-art)
 
 **干什么的**
 
@@ -704,7 +434,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 41. [xf8410/uma-assets-03-3d-motion](https://github.com/xf8410/uma-assets-03-3d-motion)
+### 26. [xf8410/uma-assets-03-3d-motion](https://github.com/xf8410/uma-assets-03-3d-motion)
 
 **干什么的**
 
@@ -722,7 +452,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 42. [xf8410/uma-assets-04-3d-env](https://github.com/xf8410/uma-assets-04-3d-env)
+### 27. [xf8410/uma-assets-04-3d-env](https://github.com/xf8410/uma-assets-04-3d-env)
 
 **干什么的**
 
@@ -740,7 +470,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 43. [xf8410/uma-assets-05-story](https://github.com/xf8410/uma-assets-05-story)
+### 28. [xf8410/uma-assets-05-story](https://github.com/xf8410/uma-assets-05-story)
 
 **干什么的**
 
@@ -758,7 +488,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 44. [xf8410/uma-assets-06-misc](https://github.com/xf8410/uma-assets-06-misc)
+### 29. [xf8410/uma-assets-06-misc](https://github.com/xf8410/uma-assets-06-misc)
 
 **干什么的**
 
@@ -776,27 +506,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 45. [xf8410/uma-ps](https://github.com/xf8410/uma-ps)
-
-**干什么的**
-
-赛马娘育成玩法的本地私服：服务端权威、数据驱动、随机数可审计（事件链/技能评分/支援卡等级突破/GM/3D 赛事实况）
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-**分类：** 数据集/抓取/接口
-
-⭐ 0 · Python · 最后更新 2026-12-23
-
-许可：未识别（无明确许可）
-
----
-
-### 46. [xf8410/uma-race-lens](https://github.com/xf8410/uma-race-lens)
+### 30. [xf8410/uma-race-lens](https://github.com/xf8410/uma-race-lens)
 
 **干什么的**
 
@@ -814,7 +524,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 47. [xf8410/uma-so-next](https://github.com/xf8410/uma-so-next)
+### 31. [xf8410/uma-so-next](https://github.com/xf8410/uma-so-next)
 
 **干什么的**
 
@@ -832,7 +542,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 48. [xf8410/uma-so-pc](https://github.com/xf8410/uma-so-pc)
+### 32. [xf8410/uma-so-pc](https://github.com/xf8410/uma-so-pc)
 
 **干什么的**
 
@@ -850,7 +560,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 49. [xf8410/umasim-clean](https://github.com/xf8410/umasim-clean)
+### 33. [xf8410/umasim-clean](https://github.com/xf8410/umasim-clean)
 
 **干什么的**
 
@@ -868,7 +578,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 50. [damchunindeliver/Umamusume-Pretty-Derby-Trainer](https://github.com/damchunindeliver/Umamusume-Pretty-Derby-Trainer)
+### 34. [damchunindeliver/Umamusume-Pretty-Derby-Trainer](https://github.com/damchunindeliver/Umamusume-Pretty-Derby-Trainer)
 
 **干什么的**
 
@@ -886,7 +596,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 51. [KawaiiShadowii/tannhauser.moe](https://github.com/KawaiiShadowii/tannhauser.moe)
+### 35. [KawaiiShadowii/tannhauser.moe](https://github.com/KawaiiShadowii/tannhauser.moe)
 
 **干什么的**
 
@@ -902,7 +612,7 @@ Standard Procedures 赛马娘外观内容
 
 ---
 
-### 52. [UmaTL/hachimi-tl-en](https://github.com/UmaTL/hachimi-tl-en)
+### 36. [UmaTL/hachimi-tl-en](https://github.com/UmaTL/hachimi-tl-en)
 
 **干什么的**
 
@@ -918,7 +628,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 53. [maplehugs/umamusume_apworld](https://github.com/maplehugs/umamusume_apworld)
+### 37. [maplehugs/umamusume_apworld](https://github.com/maplehugs/umamusume_apworld)
 
 **干什么的**
 
@@ -938,7 +648,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 54. [quantumxiaol/umamusume-agent](https://github.com/quantumxiaol/umamusume-agent)
+### 38. [quantumxiaol/umamusume-agent](https://github.com/quantumxiaol/umamusume-agent)
 
 **干什么的**
 
@@ -958,7 +668,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 55. [lhceist41/uma-auto-plus](https://github.com/lhceist41/uma-auto-plus)
+### 39. [lhceist41/uma-auto-plus](https://github.com/lhceist41/uma-auto-plus)
 
 **干什么的**
 
@@ -974,7 +684,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 56. [UmaTL/hachimi-tl-en-sd](https://github.com/UmaTL/hachimi-tl-en-sd)
+### 40. [UmaTL/hachimi-tl-en-sd](https://github.com/UmaTL/hachimi-tl-en-sd)
 
 **干什么的**
 
@@ -990,7 +700,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 57. [YIRer/umamusume_trainers](https://github.com/YIRer/umamusume_trainers)
+### 41. [YIRer/umamusume_trainers](https://github.com/YIRer/umamusume_trainers)
 
 **干什么的**
 
@@ -1008,7 +718,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 58. [Hiro1137/Uma_start](https://github.com/Hiro1137/Uma_start)
+### 42. [Hiro1137/Uma_start](https://github.com/Hiro1137/Uma_start)
 
 **干什么的**
 
@@ -1024,7 +734,7 @@ Hachimi 格式赛马娘英文翻译仓库（UmaTL）。
 
 ---
 
-### 59. [MaximillionSnyder/RevisorDiosas](https://github.com/MaximillionSnyder/RevisorDiosas)
+### 43. [MaximillionSnyder/RevisorDiosas](https://github.com/MaximillionSnyder/RevisorDiosas)
 
 **干什么的**
 
@@ -1040,7 +750,7 @@ Grandmasters 育成日志与小组件安卓应用
 
 ---
 
-### 60. [Point-Game-Proviteus/ulo-career-companion-releases](https://github.com/Point-Game-Proviteus/ulo-career-companion-releases)
+### 44. [Point-Game-Proviteus/ulo-career-companion-releases](https://github.com/Point-Game-Proviteus/ulo-career-companion-releases)
 
 **干什么的**
 
@@ -1056,7 +766,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 61. [Raisin0/UmaVerse](https://github.com/Raisin0/UmaVerse)
+### 45. [Raisin0/UmaVerse](https://github.com/Raisin0/UmaVerse)
 
 **干什么的**
 
@@ -1072,7 +782,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 62. [Roga0926/Umadex](https://github.com/Roga0926/Umadex)
+### 46. [Roga0926/Umadex](https://github.com/Roga0926/Umadex)
 
 **干什么的**
 
@@ -1088,7 +798,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 63. [YangLin320/Bestderby-Case-Study](https://github.com/YangLin320/Bestderby-Case-Study)
+### 47. [YangLin320/Bestderby-Case-Study](https://github.com/YangLin320/Bestderby-Case-Study)
 
 **干什么的**
 
@@ -1106,7 +816,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 64. [cruisedotdev/wayfaringstars](https://github.com/cruisedotdev/wayfaringstars)
+### 48. [cruisedotdev/wayfaringstars](https://github.com/cruisedotdev/wayfaringstars)
 
 **干什么的**
 
@@ -1124,7 +834,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 65. [mehtama1234/umar-jamil-distributed-training-concepts-research](https://github.com/mehtama1234/umar-jamil-distributed-training-concepts-research)
+### 49. [mehtama1234/umar-jamil-distributed-training-concepts-research](https://github.com/mehtama1234/umar-jamil-distributed-training-concepts-research)
 
 **干什么的**
 
@@ -1140,7 +850,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 66. [moyakaynt231494-boop/-Umamusume-Pretty-Derby-Steam](https://github.com/moyakaynt231494-boop/-Umamusume-Pretty-Derby-Steam)
+### 50. [moyakaynt231494-boop/-Umamusume-Pretty-Derby-Steam](https://github.com/moyakaynt231494-boop/-Umamusume-Pretty-Derby-Steam)
 
 **干什么的**
 
@@ -1158,7 +868,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 67. [reKOmo/uma-ddoc](https://github.com/reKOmo/uma-ddoc)
+### 51. [reKOmo/uma-ddoc](https://github.com/reKOmo/uma-ddoc)
 
 **干什么的**
 
@@ -1174,7 +884,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 68. [sabiledine/uma-widget](https://github.com/sabiledine/uma-widget)
+### 52. [sabiledine/uma-widget](https://github.com/sabiledine/uma-widget)
 
 **干什么的**
 
@@ -1190,7 +900,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 69. [stellarica/uma-legacy-optimizer](https://github.com/stellarica/uma-legacy-optimizer)
+### 53. [stellarica/uma-legacy-optimizer](https://github.com/stellarica/uma-legacy-optimizer)
 
 **干什么的**
 
@@ -1206,7 +916,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 70. [fa0311/DMMGamePlayerFastLauncher](https://github.com/fa0311/DMMGamePlayerFastLauncher)
+### 54. [fa0311/DMMGamePlayerFastLauncher](https://github.com/fa0311/DMMGamePlayerFastLauncher)
 
 **干什么的**
 
@@ -1224,7 +934,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 71. [daftuyda/UmaTools](https://github.com/daftuyda/UmaTools)
+### 55. [daftuyda/UmaTools](https://github.com/daftuyda/UmaTools)
 
 **干什么的**
 
@@ -1242,7 +952,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 72. [Shiroitokon/auto-saimaniang](https://github.com/Shiroitokon/auto-saimaniang)
+### 56. [Shiroitokon/auto-saimaniang](https://github.com/Shiroitokon/auto-saimaniang)
 
 **干什么的**
 
@@ -1258,7 +968,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 73. [jhon1466/UmaServer](https://github.com/jhon1466/UmaServer)
+### 57. [jhon1466/UmaServer](https://github.com/jhon1466/UmaServer)
 
 **干什么的**
 
@@ -1274,7 +984,7 @@ ULO Career Companion 发布仓：记录育成生涯并复盘的 Windows 应用
 
 ---
 
-### 74. [JustWastingTime/TazunaDiscordBot](https://github.com/JustWastingTime/TazunaDiscordBot)
+### 58. [JustWastingTime/TazunaDiscordBot](https://github.com/JustWastingTime/TazunaDiscordBot)
 
 **干什么的**
 
@@ -1290,7 +1000,7 @@ Discord 查询机器人：技能、马娘与支援卡
 
 ---
 
-### 75. [shiyuzi-ship-it/umamusumedb](https://github.com/shiyuzi-ship-it/umamusumedb)
+### 59. [shiyuzi-ship-it/umamusumedb](https://github.com/shiyuzi-ship-it/umamusumedb)
 
 **干什么的**
 
@@ -1306,7 +1016,7 @@ Discord 查询机器人：技能、马娘与支援卡
 
 ---
 
-### 76. [yashikiDEV/ys_loRA_Training](https://github.com/yashikiDEV/ys_loRA_Training)
+### 60. [yashikiDEV/ys_loRA_Training](https://github.com/yashikiDEV/ys_loRA_Training)
 
 **干什么的**
 
@@ -1324,7 +1034,7 @@ Discord 查询机器人：技能、马娘与支援卡
 
 ---
 
-### 77. [0999312/Umapyoi-Addon-Pack](https://github.com/0999312/Umapyoi-Addon-Pack)
+### 61. [0999312/Umapyoi-Addon-Pack](https://github.com/0999312/Umapyoi-Addon-Pack)
 
 **干什么的**
 
@@ -1340,7 +1050,7 @@ Umapyoi 模组官方附属包
 
 ---
 
-### 78. [IzzatFirdaus/umamusume-laravel13](https://github.com/IzzatFirdaus/umamusume-laravel13)
+### 62. [IzzatFirdaus/umamusume-laravel13](https://github.com/IzzatFirdaus/umamusume-laravel13)
 
 **干什么的**
 
@@ -1356,7 +1066,7 @@ Umapyoi 模组官方附属包
 
 ---
 
-### 79. [KanadeK/gold-ship-codex-pet](https://github.com/KanadeK/gold-ship-codex-pet)
+### 63. [KanadeK/gold-ship-codex-pet](https://github.com/KanadeK/gold-ship-codex-pet)
 
 **干什么的**
 
@@ -1372,7 +1082,7 @@ Codex 黄金船宠物及校验、发布工具
 
 ---
 
-### 80. [KanadeK/haru-urara-codex-pet](https://github.com/KanadeK/haru-urara-codex-pet)
+### 64. [KanadeK/haru-urara-codex-pet](https://github.com/KanadeK/haru-urara-codex-pet)
 
 **干什么的**
 
@@ -1388,7 +1098,7 @@ Codex 春乌拉拉宠物及视觉无障碍审计
 
 ---
 
-### 81. [Kaneek0/carotlabs](https://github.com/Kaneek0/carotlabs)
+### 65. [Kaneek0/carotlabs](https://github.com/Kaneek0/carotlabs)
 
 **干什么的**
 
@@ -1404,7 +1114,7 @@ Codex 春乌拉拉宠物及视觉无障碍审计
 
 ---
 
-### 82. [KizuSeirei/Uma_TT_Planner](https://github.com/KizuSeirei/Uma_TT_Planner)
+### 66. [KizuSeirei/Uma_TT_Planner](https://github.com/KizuSeirei/Uma_TT_Planner)
 
 **干什么的**
 
@@ -1420,7 +1130,7 @@ Codex 春乌拉拉宠物及视觉无障碍审计
 
 ---
 
-### 83. [PhoDenXanhDev/AgnesPlugin](https://github.com/PhoDenXanhDev/AgnesPlugin)
+### 67. [PhoDenXanhDev/AgnesPlugin](https://github.com/PhoDenXanhDev/AgnesPlugin)
 
 **干什么的**
 
@@ -1436,7 +1146,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 84. [Pmxzz/umamusume-trophy-tracker](https://github.com/Pmxzz/umamusume-trophy-tracker)
+### 68. [Pmxzz/umamusume-trophy-tracker](https://github.com/Pmxzz/umamusume-trophy-tracker)
 
 **干什么的**
 
@@ -1452,7 +1162,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 85. [RezkyRizaldi/uma-trainer-finder](https://github.com/RezkyRizaldi/uma-trainer-finder)
+### 69. [RezkyRizaldi/uma-trainer-finder](https://github.com/RezkyRizaldi/uma-trainer-finder)
 
 **干什么的**
 
@@ -1468,7 +1178,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 86. [cleartoolhub/gacha-pity-probability-specs](https://github.com/cleartoolhub/gacha-pity-probability-specs)
+### 70. [cleartoolhub/gacha-pity-probability-specs](https://github.com/cleartoolhub/gacha-pity-probability-specs)
 
 **干什么的**
 
@@ -1486,7 +1196,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 87. [lunizura/uma-gm-coach-rs](https://github.com/lunizura/uma-gm-coach-rs)
+### 71. [lunizura/uma-gm-coach-rs](https://github.com/lunizura/uma-gm-coach-rs)
 
 **干什么的**
 
@@ -1504,7 +1214,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 88. [m1qn1/UmaGluer](https://github.com/m1qn1/UmaGluer)
+### 72. [m1qn1/UmaGluer](https://github.com/m1qn1/UmaGluer)
 
 **干什么的**
 
@@ -1522,7 +1232,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 89. [m1qn1/UmaOverGlued](https://github.com/m1qn1/UmaOverGlued)
+### 73. [m1qn1/UmaOverGlued](https://github.com/m1qn1/UmaOverGlued)
 
 **干什么的**
 
@@ -1542,7 +1252,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 90. [yl12053/umapyoi_epic_fight_compat](https://github.com/yl12053/umapyoi_epic_fight_compat)
+### 74. [yl12053/umapyoi_epic_fight_compat](https://github.com/yl12053/umapyoi_epic_fight_compat)
 
 **干什么的**
 
@@ -1560,7 +1270,7 @@ Hachimi 插件：Steam 国际服赛马娘工具与 AgnesControl 代理控制
 
 ---
 
-### 91. [AorsiniYT/hachimi-tl-es](https://github.com/AorsiniYT/hachimi-tl-es)
+### 75. [AorsiniYT/hachimi-tl-es](https://github.com/AorsiniYT/hachimi-tl-es)
 
 **干什么的**
 
@@ -1576,7 +1286,7 @@ Hachimi 格式西班牙语翻译仓（UmaTL）
 
 ---
 
-### 92. [SweepTosher/umamusume-sweepy](https://github.com/SweepTosher/umamusume-sweepy)
+### 76. [SweepTosher/umamusume-sweepy](https://github.com/SweepTosher/umamusume-sweepy)
 
 **干什么的**
 
@@ -1592,7 +1302,7 @@ Hachimi 格式西班牙语翻译仓（UmaTL）
 
 ---
 
-### 93. [Ahtheerr/hachimi-tl-br](https://github.com/Ahtheerr/hachimi-tl-br)
+### 77. [Ahtheerr/hachimi-tl-br](https://github.com/Ahtheerr/hachimi-tl-br)
 
 **干什么的**
 
@@ -1608,7 +1318,7 @@ Hachimi 格式的巴西葡萄牙语翻译仓（UmaTL）
 
 ---
 
-### 94. [AbnormallyGrim/uma-stable-match](https://github.com/AbnormallyGrim/uma-stable-match)
+### 78. [AbnormallyGrim/uma-stable-match](https://github.com/AbnormallyGrim/uma-stable-match)
 
 **干什么的**
 
@@ -1624,7 +1334,7 @@ Hachimi 格式的巴西葡萄牙语翻译仓（UmaTL）
 
 ---
 
-### 95. [moblinworks/moirai](https://github.com/moblinworks/moirai)
+### 79. [moblinworks/moirai](https://github.com/moblinworks/moirai)
 
 **干什么的**
 
@@ -1642,7 +1352,7 @@ Hachimi 格式的巴西葡萄牙语翻译仓（UmaTL）
 
 ---
 
-### 96. [Asis41/UmaScreen](https://github.com/Asis41/UmaScreen)
+### 80. [Asis41/UmaScreen](https://github.com/Asis41/UmaScreen)
 
 **干什么的**
 
@@ -1658,7 +1368,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 97. [Rondeliush/uma-pct](https://github.com/Rondeliush/uma-pct)
+### 81. [Rondeliush/uma-pct](https://github.com/Rondeliush/uma-pct)
 
 **干什么的**
 
@@ -1674,7 +1384,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 98. [kapitanzet3-a11y/UmaRU-Updates](https://github.com/kapitanzet3-a11y/UmaRU-Updates)
+### 82. [kapitanzet3-a11y/UmaRU-Updates](https://github.com/kapitanzet3-a11y/UmaRU-Updates)
 
 **干什么的**
 
@@ -1690,7 +1400,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 99. [kinecat413112-BOT/umamusume-bot](https://github.com/kinecat413112-BOT/umamusume-bot)
+### 83. [kinecat413112-BOT/umamusume-bot](https://github.com/kinecat413112-BOT/umamusume-bot)
 
 **干什么的**
 
@@ -1706,7 +1416,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 100. [mostcalmman/MyTermBase](https://github.com/mostcalmman/MyTermBase)
+### 84. [mostcalmman/MyTermBase](https://github.com/mostcalmman/MyTermBase)
 
 **干什么的**
 
@@ -1724,7 +1434,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 101. [osuyomi-commits/fpf-uma-tool-collection](https://github.com/osuyomi-commits/fpf-uma-tool-collection)
+### 85. [osuyomi-commits/fpf-uma-tool-collection](https://github.com/osuyomi-commits/fpf-uma-tool-collection)
 
 **干什么的**
 
@@ -1742,7 +1452,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 102. [ranglier/Paddock](https://github.com/ranglier/Paddock)
+### 86. [ranglier/Paddock](https://github.com/ranglier/Paddock)
 
 **干什么的**
 
@@ -1758,7 +1468,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 103. [amate/UmaUmaCruise](https://github.com/amate/UmaUmaCruise)
+### 87. [amate/UmaUmaCruise](https://github.com/amate/UmaUmaCruise)
 
 **干什么的**
 
@@ -1776,7 +1486,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 104. [daftuyda/GlobalSim](https://github.com/daftuyda/GlobalSim)
+### 88. [daftuyda/GlobalSim](https://github.com/daftuyda/GlobalSim)
 
 **干什么的**
 
@@ -1794,7 +1504,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 105. [72RI/Umaffinity](https://github.com/72RI/Umaffinity)
+### 89. [72RI/Umaffinity](https://github.com/72RI/Umaffinity)
 
 **干什么的**
 
@@ -1810,7 +1520,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 106. [muxueliunian/umaai-island](https://github.com/muxueliunian/umaai-island)
+### 90. [muxueliunian/umaai-island](https://github.com/muxueliunian/umaai-island)
 
 **干什么的**
 
@@ -1828,7 +1538,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 107. [ryosanhin/takeoff-mayano](https://github.com/ryosanhin/takeoff-mayano)
+### 91. [ryosanhin/takeoff-mayano](https://github.com/ryosanhin/takeoff-mayano)
 
 **干什么的**
 
@@ -1844,7 +1554,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 108. [teykaijun/umamusume-race-simulator](https://github.com/teykaijun/umamusume-race-simulator)
+### 92. [teykaijun/umamusume-race-simulator](https://github.com/teykaijun/umamusume-race-simulator)
 
 **干什么的**
 
@@ -1860,7 +1570,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 109. [xf8410/uma-lab-notebook](https://github.com/xf8410/uma-lab-notebook)
+### 93. [xf8410/uma-lab-notebook](https://github.com/xf8410/uma-lab-notebook)
 
 **干什么的**
 
@@ -1878,7 +1588,7 @@ Windows 悬浮层：西班牙语 Game8 攻略与 GameTora 技能
 
 ---
 
-### 110. [Acrith/umaladder-companion-releases](https://github.com/Acrith/umaladder-companion-releases)
+### 94. [Acrith/umaladder-companion-releases](https://github.com/Acrith/umaladder-companion-releases)
 
 **干什么的**
 
@@ -1894,7 +1604,7 @@ UmaLadder Companion 安装包发布仓，源码私有、仅放发布版
 
 ---
 
-### 111. [re57da1st/Umamusume-Balatro](https://github.com/re57da1st/Umamusume-Balatro)
+### 95. [re57da1st/Umamusume-Balatro](https://github.com/re57da1st/Umamusume-Balatro)
 
 **干什么的**
 
@@ -1910,7 +1620,7 @@ UmaLadder Companion 安装包发布仓，源码私有、仅放发布版
 
 ---
 
-### 112. [GC-1328/Umamusume-Pretty-Derby-Boba-Drops](https://github.com/GC-1328/Umamusume-Pretty-Derby-Boba-Drops)
+### 96. [GC-1328/Umamusume-Pretty-Derby-Boba-Drops](https://github.com/GC-1328/Umamusume-Pretty-Derby-Boba-Drops)
 
 **干什么的**
 
@@ -1926,7 +1636,7 @@ UmaLadder Companion 安装包发布仓，源码私有、仅放发布版
 
 ---
 
-### 113. [Jalen5449/umamusume-deck-builder](https://github.com/Jalen5449/umamusume-deck-builder)
+### 97. [Jalen5449/umamusume-deck-builder](https://github.com/Jalen5449/umamusume-deck-builder)
 
 **干什么的**
 
@@ -1942,7 +1652,7 @@ UmaLadder Companion 安装包发布仓，源码私有、仅放发布版
 
 ---
 
-### 114. [Kimjio/umamusume-assets](https://github.com/Kimjio/umamusume-assets)
+### 98. [Kimjio/umamusume-assets](https://github.com/Kimjio/umamusume-assets)
 
 **干什么的**
 
@@ -1958,7 +1668,7 @@ Unity AssetBundle 资源工程
 
 ---
 
-### 115. [azismaulana1883/yuukaanouma](https://github.com/azismaulana1883/yuukaanouma)
+### 99. [azismaulana1883/yuukaanouma](https://github.com/azismaulana1883/yuukaanouma)
 
 **干什么的**
 
@@ -1976,7 +1686,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 116. [lunizura/umabelli](https://github.com/lunizura/umabelli)
+### 100. [lunizura/umabelli](https://github.com/lunizura/umabelli)
 
 **干什么的**
 
@@ -1996,7 +1706,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 117. [wildquaker/umamusume-cheat-sheet](https://github.com/wildquaker/umamusume-cheat-sheet)
+### 101. [wildquaker/umamusume-cheat-sheet](https://github.com/wildquaker/umamusume-cheat-sheet)
 
 **干什么的**
 
@@ -2016,7 +1726,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 118. [samsulpanjul/umamusume-auto-train](https://github.com/samsulpanjul/umamusume-auto-train)
+### 102. [samsulpanjul/umamusume-auto-train](https://github.com/samsulpanjul/umamusume-auto-train)
 
 **干什么的**
 
@@ -2032,7 +1742,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 119. [Resbeaconbot/BF1-Offline-Mods](https://github.com/Resbeaconbot/BF1-Offline-Mods)
+### 103. [Resbeaconbot/BF1-Offline-Mods](https://github.com/Resbeaconbot/BF1-Offline-Mods)
 
 **干什么的**
 
@@ -2048,7 +1758,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 120. [hlibi17/daiwa-scarlet-2b-gguf](https://github.com/hlibi17/daiwa-scarlet-2b-gguf)
+### 104. [hlibi17/daiwa-scarlet-2b-gguf](https://github.com/hlibi17/daiwa-scarlet-2b-gguf)
 
 **干什么的**
 
@@ -2064,7 +1774,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 121. [oHaruki/UmaStudio](https://github.com/oHaruki/UmaStudio)
+### 105. [oHaruki/UmaStudio](https://github.com/oHaruki/UmaStudio)
 
 **干什么的**
 
@@ -2082,7 +1792,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 122. [cursewalker04/F-14B-Tomcat-Mayano-Top-Gun-Livery---Flightgear](https://github.com/cursewalker04/F-14B-Tomcat-Mayano-Top-Gun-Livery---Flightgear)
+### 106. [cursewalker04/F-14B-Tomcat-Mayano-Top-Gun-Livery---Flightgear](https://github.com/cursewalker04/F-14B-Tomcat-Mayano-Top-Gun-Livery---Flightgear)
 
 **干什么的**
 
@@ -2100,7 +1810,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 123. [xf8410/umamusume-island-ai](https://github.com/xf8410/umamusume-island-ai)
+### 107. [xf8410/umamusume-island-ai](https://github.com/xf8410/umamusume-island-ai)
 
 **干什么的**
 
@@ -2120,7 +1830,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 124. [LemonsNight/uma-auto-test](https://github.com/LemonsNight/uma-auto-test)
+### 108. [LemonsNight/uma-auto-test](https://github.com/LemonsNight/uma-auto-test)
 
 **干什么的**
 
@@ -2136,7 +1846,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 125. [Tcw7468/uma_timeline](https://github.com/Tcw7468/uma_timeline)
+### 109. [Tcw7468/uma_timeline](https://github.com/Tcw7468/uma_timeline)
 
 **干什么的**
 
@@ -2152,7 +1862,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 126. [DiamondBunz/PrettyDorbyTTCalculator](https://github.com/DiamondBunz/PrettyDorbyTTCalculator)
+### 110. [DiamondBunz/PrettyDorbyTTCalculator](https://github.com/DiamondBunz/PrettyDorbyTTCalculator)
 
 **干什么的**
 
@@ -2168,7 +1878,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 127. [ElRubio21091/DissenyPracticaUmamusumeRaul](https://github.com/ElRubio21091/DissenyPracticaUmamusumeRaul)
+### 111. [ElRubio21091/DissenyPracticaUmamusumeRaul](https://github.com/ElRubio21091/DissenyPracticaUmamusumeRaul)
 
 **干什么的**
 
@@ -2184,7 +1894,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 128. [SaltyShii/lineageplanner-salty](https://github.com/SaltyShii/lineageplanner-salty)
+### 112. [SaltyShii/lineageplanner-salty](https://github.com/SaltyShii/lineageplanner-salty)
 
 **干什么的**
 
@@ -2200,7 +1910,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 129. [Somewhatmilk/umamusume-macro](https://github.com/Somewhatmilk/umamusume-macro)
+### 113. [Somewhatmilk/umamusume-macro](https://github.com/Somewhatmilk/umamusume-macro)
 
 **干什么的**
 
@@ -2216,7 +1926,7 @@ Yuukaa No Uma（来自《赛马娘》粉丝）
 
 ---
 
-### 130. [Svyyyaaat/UmaGram](https://github.com/Svyyyaaat/UmaGram)
+### 114. [Svyyyaaat/UmaGram](https://github.com/Svyyyaaat/UmaGram)
 
 **干什么的**
 
@@ -2232,7 +1942,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 131. [Zyronx1206/UmaServer-DMM](https://github.com/Zyronx1206/UmaServer-DMM)
+### 115. [Zyronx1206/UmaServer-DMM](https://github.com/Zyronx1206/UmaServer-DMM)
 
 **干什么的**
 
@@ -2252,7 +1962,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 132. [jordanbrowne501/Umamusume-Krillion](https://github.com/jordanbrowne501/Umamusume-Krillion)
+### 116. [jordanbrowne501/Umamusume-Krillion](https://github.com/jordanbrowne501/Umamusume-Krillion)
 
 **干什么的**
 
@@ -2268,7 +1978,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 133. [xf8410/uma-asset-bridge](https://github.com/xf8410/uma-asset-bridge)
+### 117. [xf8410/uma-asset-bridge](https://github.com/xf8410/uma-asset-bridge)
 
 **干什么的**
 
@@ -2286,7 +1996,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 134. [xf8410/umamusume-island-ai-exp](https://github.com/xf8410/umamusume-island-ai-exp)
+### 118. [xf8410/umamusume-island-ai-exp](https://github.com/xf8410/umamusume-island-ai-exp)
 
 **干什么的**
 
@@ -2306,7 +2016,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 135. [ChiKo-qwq/Umamusume_Todo](https://github.com/ChiKo-qwq/Umamusume_Todo)
+### 119. [ChiKo-qwq/Umamusume_Todo](https://github.com/ChiKo-qwq/Umamusume_Todo)
 
 **干什么的**
 
@@ -2322,7 +2032,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 136. [mochimuse/uma-musume-race-simulator](https://github.com/mochimuse/uma-musume-race-simulator)
+### 120. [mochimuse/uma-musume-race-simulator](https://github.com/mochimuse/uma-musume-race-simulator)
 
 **干什么的**
 
@@ -2340,7 +2050,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 137. [shk053-rgb/umamusume-roguelike](https://github.com/shk053-rgb/umamusume-roguelike)
+### 121. [shk053-rgb/umamusume-roguelike](https://github.com/shk053-rgb/umamusume-roguelike)
 
 **干什么的**
 
@@ -2356,7 +2066,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 138. [tkworks1622933-boop/umamusume-ate](https://github.com/tkworks1622933-boop/umamusume-ate)
+### 122. [tkworks1622933-boop/umamusume-ate](https://github.com/tkworks1622933-boop/umamusume-ate)
 
 **干什么的**
 
@@ -2372,7 +2082,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 139. [MarshmallowAndroid/UmamusumeExplorer](https://github.com/MarshmallowAndroid/UmamusumeExplorer)
+### 123. [MarshmallowAndroid/UmamusumeExplorer](https://github.com/MarshmallowAndroid/UmamusumeExplorer)
 
 **干什么的**
 
@@ -2388,7 +2098,7 @@ Telegram 赛马娘机器人。
 
 ---
 
-### 140. [Kimjio/umamusume-localify-android](https://github.com/Kimjio/umamusume-localify-android)
+### 124. [Kimjio/umamusume-localify-android](https://github.com/Kimjio/umamusume-localify-android)
 
 **干什么的**
 
@@ -2404,7 +2114,7 @@ Android 版 umamusume-localify（Zygisk）
 
 ---
 
-### 141. [CateDesu/UmaSpeedTrainer](https://github.com/CateDesu/UmaSpeedTrainer)
+### 125. [CateDesu/UmaSpeedTrainer](https://github.com/CateDesu/UmaSpeedTrainer)
 
 **干什么的**
 
@@ -2420,7 +2130,7 @@ Linux（Proton）与 Windows 上的速度训练器（描述原话 Speed trainer�
 
 ---
 
-### 142. [deadpixel134/umamusume-vr](https://github.com/deadpixel134/umamusume-vr)
+### 126. [deadpixel134/umamusume-vr](https://github.com/deadpixel134/umamusume-vr)
 
 **干什么的**
 
@@ -2438,7 +2148,7 @@ Linux（Proton）与 Windows 上的速度训练器（描述原话 Speed trainer�
 
 ---
 
-### 143. [mrhorseshoe/Uma-IT](https://github.com/mrhorseshoe/Uma-IT)
+### 127. [mrhorseshoe/Uma-IT](https://github.com/mrhorseshoe/Uma-IT)
 
 **干什么的**
 
@@ -2458,7 +2168,7 @@ Linux（Proton）与 Windows 上的速度训练器（描述原话 Speed trainer�
 
 ---
 
-### 144. [IvoryTower48/Uma-affinity-optimizer](https://github.com/IvoryTower48/Uma-affinity-optimizer)
+### 128. [IvoryTower48/Uma-affinity-optimizer](https://github.com/IvoryTower48/Uma-affinity-optimizer)
 
 **干什么的**
 
@@ -2474,7 +2184,7 @@ Linux（Proton）与 Windows 上的速度训练器（描述原话 Speed trainer�
 
 ---
 
-### 145. [LuckyEag1e/ZennoRobRoy](https://github.com/LuckyEag1e/ZennoRobRoy)
+### 129. [LuckyEag1e/ZennoRobRoy](https://github.com/LuckyEag1e/ZennoRobRoy)
 
 **干什么的**
 
@@ -2490,7 +2200,7 @@ Linux（Proton）与 Windows 上的速度训练器（描述原话 Speed trainer�
 
 ---
 
-### 146. [NotaDolphin7/umamusume-mcp](https://github.com/NotaDolphin7/umamusume-mcp)
+### 130. [NotaDolphin7/umamusume-mcp](https://github.com/NotaDolphin7/umamusume-mcp)
 
 **干什么的**
 
@@ -2506,7 +2216,7 @@ Linux（Proton）与 Windows 上的速度训练器（描述原话 Speed trainer�
 
 ---
 
-### 147. [iteriani/sweepy-advisor](https://github.com/iteriani/sweepy-advisor)
+### 131. [iteriani/sweepy-advisor](https://github.com/iteriani/sweepy-advisor)
 
 **干什么的**
 
@@ -2522,7 +2232,7 @@ Frida 实时悬浮窗（Sweepy 决策服务驱动，非无头机器人）
 
 ---
 
-### 148. [penta45-a11y/uma-pitstop-toolkit-](https://github.com/penta45-a11y/uma-pitstop-toolkit-)
+### 132. [penta45-a11y/uma-pitstop-toolkit-](https://github.com/penta45-a11y/uma-pitstop-toolkit-)
 
 **干什么的**
 
@@ -2540,7 +2250,7 @@ Frida 实时悬浮窗（Sweepy 决策服务驱动，非无头机器人）
 
 ---
 
-### 149. [sammin22707-ship-it/umamusume-roguelike](https://github.com/sammin22707-ship-it/umamusume-roguelike)
+### 133. [sammin22707-ship-it/umamusume-roguelike](https://github.com/sammin22707-ship-it/umamusume-roguelike)
 
 **干什么的**
 
