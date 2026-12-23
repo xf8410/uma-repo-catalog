@@ -1,6 +1,6 @@
 # 2026 年 · 第 4 / 6 页
 
-## 这一页共 158 个仓库
+## 这一页共 154 个仓库
 
 > 按最后更新时间分年，新的在前。往下刷就行，不用左右拖。
 > 「还能用吗」是推断的，没逐个实测。版本没写明的写「未知」。
@@ -10,7 +10,7 @@
 ---
 
 
-### 462. [Oct3H/forever-young-codex-pet](https://github.com/Oct3H/forever-young-codex-pet)
+### 1. [Oct3H/forever-young-codex-pet](https://github.com/Oct3H/forever-young-codex-pet)
 
 **干什么的**
 
@@ -27,7 +27,7 @@ Forever Young 同人 Codex 桌面宠物
 ---
 
 
-### 464. [Yoisaki-Shann/ManhattanTachyon](https://github.com/Yoisaki-Shann/ManhattanTachyon)
+### 2. [Yoisaki-Shann/ManhattanTachyon](https://github.com/Yoisaki-Shann/ManhattanTachyon)
 
 **干什么的**
 
@@ -45,7 +45,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 465. [mic13ray/-umamusume-skill-planner](https://github.com/mic13ray/-umamusume-skill-planner)
+### 3. [mic13ray/-umamusume-skill-planner](https://github.com/mic13ray/-umamusume-skill-planner)
 
 **干什么的**
 
@@ -63,7 +63,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 466. [sukuna-shinmyomaru/umamusume-quota-dashboard](https://github.com/sukuna-shinmyomaru/umamusume-quota-dashboard)
+### 4. [sukuna-shinmyomaru/umamusume-quota-dashboard](https://github.com/sukuna-shinmyomaru/umamusume-quota-dashboard)
 
 **干什么的**
 
@@ -79,7 +79,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 467. [ThinkFirstJason/umamusume-team-spica](https://github.com/ThinkFirstJason/umamusume-team-spica)
+### 5. [ThinkFirstJason/umamusume-team-spica](https://github.com/ThinkFirstJason/umamusume-team-spica)
 
 **干什么的**
 
@@ -95,7 +95,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 468. [SimpleSandman/UmaMusumeAPI](https://github.com/SimpleSandman/UmaMusumeAPI)
+### 6. [SimpleSandman/UmaMusumeAPI](https://github.com/SimpleSandman/UmaMusumeAPI)
 
 **干什么的**
 
@@ -111,7 +111,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 469. [SimpleSandman/UmaMusumeMetaMasterMDB](https://github.com/SimpleSandman/UmaMusumeMetaMasterMDB)
+### 7. [SimpleSandman/UmaMusumeMetaMasterMDB](https://github.com/SimpleSandman/UmaMusumeMetaMasterMDB)
 
 **干什么的**
 
@@ -127,7 +127,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 470. [SimpleSandman/UmaMusumeLoadSqlData](https://github.com/SimpleSandman/UmaMusumeLoadSqlData)
+### 8. [SimpleSandman/UmaMusumeLoadSqlData](https://github.com/SimpleSandman/UmaMusumeLoadSqlData)
 
 **干什么的**
 
@@ -143,7 +143,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 471. [andy-dam/tracen-replay](https://github.com/andy-dam/tracen-replay)
+### 9. [andy-dam/tracen-replay](https://github.com/andy-dam/tracen-replay)
 
 **干什么的**
 
@@ -163,7 +163,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 472. [0WhPeanut/Umamusume](https://github.com/0WhPeanut/Umamusume)
+### 10. [0WhPeanut/Umamusume](https://github.com/0WhPeanut/Umamusume)
 
 **干什么的**
 
@@ -180,7 +180,7 @@ Forever Young 同人 Codex 桌面宠物
 ---
 
 
-### 474. [ranglier/umamusume_roster_manager](https://github.com/ranglier/umamusume_roster_manager)
+### 11. [ranglier/umamusume_roster_manager](https://github.com/ranglier/umamusume_roster_manager)
 
 **干什么的**
 
@@ -196,7 +196,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 475. [DonutCanEat/umapyoi-score-realtime-calculator](https://github.com/DonutCanEat/umapyoi-score-realtime-calculator)
+### 12. [DonutCanEat/umapyoi-score-realtime-calculator](https://github.com/DonutCanEat/umapyoi-score-realtime-calculator)
 
 **干什么的**
 
@@ -212,7 +212,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 476. [ImMayunnaise/mejiro-bright_discord-theme](https://github.com/ImMayunnaise/mejiro-bright_discord-theme)
+### 13. [ImMayunnaise/mejiro-bright_discord-theme](https://github.com/ImMayunnaise/mejiro-bright_discord-theme)
 
 **干什么的**
 
@@ -228,7 +228,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 477. [ShadowShark99/Umapyoi-University](https://github.com/ShadowShark99/Umapyoi-University)
+### 14. [ShadowShark99/Umapyoi-University](https://github.com/ShadowShark99/Umapyoi-University)
 
 **干什么的**
 
@@ -244,7 +244,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 478. [yumigurumi/uma-mtg](https://github.com/yumigurumi/uma-mtg)
+### 15. [yumigurumi/uma-mtg](https://github.com/yumigurumi/uma-mtg)
 
 **干什么的**
 
@@ -262,7 +262,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 479. [Kamiyan0509/umamusume_Factor_Design_Diagram](https://github.com/Kamiyan0509/umamusume_Factor_Design_Diagram)
+### 16. [Kamiyan0509/umamusume_Factor_Design_Diagram](https://github.com/Kamiyan0509/umamusume_Factor_Design_Diagram)
 
 **干什么的**
 
@@ -278,7 +278,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 480. [SeentheDigital/history-of-the-edit](https://github.com/SeentheDigital/history-of-the-edit)
+### 17. [SeentheDigital/history-of-the-edit](https://github.com/SeentheDigital/history-of-the-edit)
 
 **干什么的**
 
@@ -294,7 +294,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 481. [jngo-1129/trainer-notebook](https://github.com/jngo-1129/trainer-notebook)
+### 18. [jngo-1129/trainer-notebook](https://github.com/jngo-1129/trainer-notebook)
 
 **干什么的**
 
@@ -310,7 +310,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 482. [hourai0310/umamusume-sort](https://github.com/hourai0310/umamusume-sort)
+### 19. [hourai0310/umamusume-sort](https://github.com/hourai0310/umamusume-sort)
 
 **干什么的**
 
@@ -326,7 +326,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 483. [tom0-shibi/uma-factor-stitcher](https://github.com/tom0-shibi/uma-factor-stitcher)
+### 20. [tom0-shibi/uma-factor-stitcher](https://github.com/tom0-shibi/uma-factor-stitcher)
 
 **干什么的**
 
@@ -342,7 +342,7 @@ Forever Young 同人 Codex 桌面宠物
 
 ---
 
-### 484. [EmAlter/CurrenChanJumpscare](https://github.com/EmAlter/CurrenChanJumpscare)
+### 21. [EmAlter/CurrenChanJumpscare](https://github.com/EmAlter/CurrenChanJumpscare)
 
 **干什么的**
 
@@ -358,7 +358,7 @@ Windows 真机怜跳脸惊吓程序
 
 ---
 
-### 485. [sumomomomomo/uma-voice-dataset-creator](https://github.com/sumomomomomo/uma-voice-dataset-creator)
+### 22. [sumomomomomo/uma-voice-dataset-creator](https://github.com/sumomomomomo/uma-voice-dataset-creator)
 
 **干什么的**
 
@@ -374,7 +374,7 @@ Windows 真机怜跳脸惊吓程序
 
 ---
 
-### 486. [rizkicahyaa/umamusume-content-based](https://github.com/rizkicahyaa/umamusume-content-based)
+### 23. [rizkicahyaa/umamusume-content-based](https://github.com/rizkicahyaa/umamusume-content-based)
 
 **干什么的**
 
@@ -390,7 +390,7 @@ Windows 真机怜跳脸惊吓程序
 
 ---
 
-### 487. [rizkicahyaa/umamusume-content-based-web](https://github.com/rizkicahyaa/umamusume-content-based-web)
+### 24. [rizkicahyaa/umamusume-content-based-web](https://github.com/rizkicahyaa/umamusume-content-based-web)
 
 **干什么的**
 
@@ -406,7 +406,7 @@ Windows 真机怜跳脸惊吓程序
 
 ---
 
-### 488. [Kokoapo/umamusume-trainee-analysis](https://github.com/Kokoapo/umamusume-trainee-analysis)
+### 25. [Kokoapo/umamusume-trainee-analysis](https://github.com/Kokoapo/umamusume-trainee-analysis)
 
 **干什么的**
 
@@ -422,7 +422,7 @@ Windows 真机怜跳脸惊吓程序
 
 ---
 
-### 489. [Kenscoder/umabase](https://github.com/Kenscoder/umabase)
+### 26. [Kenscoder/umabase](https://github.com/Kenscoder/umabase)
 
 **干什么的**
 
@@ -438,7 +438,7 @@ Umamusume Grand Gallop 主表
 
 ---
 
-### 490. [NIKAYREZZA/ui-umamusume](https://github.com/NIKAYREZZA/ui-umamusume)
+### 27. [NIKAYREZZA/ui-umamusume](https://github.com/NIKAYREZZA/ui-umamusume)
 
 **干什么的**
 
@@ -454,7 +454,7 @@ Umamusume Grand Gallop 主表
 
 ---
 
-### 491. [Kartt30/Beyond-the-Finish-Line](https://github.com/Kartt30/Beyond-the-Finish-Line)
+### 28. [Kartt30/Beyond-the-Finish-Line](https://github.com/Kartt30/Beyond-the-Finish-Line)
 
 **干什么的**
 
@@ -470,7 +470,7 @@ Umamusume Grand Gallop 主表
 
 ---
 
-### 492. [umaai-project/uma-autoupdate](https://github.com/umaai-project/uma-autoupdate)
+### 29. [umaai-project/uma-autoupdate](https://github.com/umaai-project/uma-autoupdate)
 
 **干什么的**
 
@@ -489,7 +489,7 @@ Umamusume Grand Gallop 主表
 ---
 
 
-### 494. [rizkicahyaa/ML-ClusteringUmamusumeCharacters](https://github.com/rizkicahyaa/ML-ClusteringUmamusumeCharacters)
+### 30. [rizkicahyaa/ML-ClusteringUmamusumeCharacters](https://github.com/rizkicahyaa/ML-ClusteringUmamusumeCharacters)
 
 **干什么的**
 
@@ -505,7 +505,7 @@ K-Means 按成长率与适性聚类角色
 
 ---
 
-### 495. [arturojehudielmolo19-sketch/MihonoBourbon-bot-Wats](https://github.com/arturojehudielmolo19-sketch/MihonoBourbon-bot-Wats)
+### 31. [arturojehudielmolo19-sketch/MihonoBourbon-bot-Wats](https://github.com/arturojehudielmolo19-sketch/MihonoBourbon-bot-Wats)
 
 **干什么的**
 
@@ -523,7 +523,7 @@ WhatsApp 机器人，没什么理由，就是一个赛马娘粉丝为想要机�
 
 ---
 
-### 496. [h1ghg3n/UMA-ST-2](https://github.com/h1ghg3n/UMA-ST-2)
+### 32. [h1ghg3n/UMA-ST-2](https://github.com/h1ghg3n/UMA-ST-2)
 
 **干什么的**
 
@@ -539,7 +539,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 497. [Apolexian/umadottranslate](https://github.com/Apolexian/umadottranslate)
+### 33. [Apolexian/umadottranslate](https://github.com/Apolexian/umadottranslate)
 
 **干什么的**
 
@@ -555,7 +555,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 498. [ArtisanNippers/uma-musume-evidence-v2](https://github.com/ArtisanNippers/uma-musume-evidence-v2)
+### 34. [ArtisanNippers/uma-musume-evidence-v2](https://github.com/ArtisanNippers/uma-musume-evidence-v2)
 
 **干什么的**
 
@@ -571,7 +571,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 499. [brozone700/CompSci121HorseRace](https://github.com/brozone700/CompSci121HorseRace)
+### 35. [brozone700/CompSci121HorseRace](https://github.com/brozone700/CompSci121HorseRace)
 
 **干什么的**
 
@@ -589,7 +589,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 500. [hych789/Umamusume-TCT-Mod](https://github.com/hych789/Umamusume-TCT-Mod)
+### 36. [hych789/Umamusume-TCT-Mod](https://github.com/hych789/Umamusume-TCT-Mod)
 
 **干什么的**
 
@@ -605,7 +605,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 501. [rizkicahyaa/uma-in](https://github.com/rizkicahyaa/uma-in)
+### 37. [rizkicahyaa/uma-in](https://github.com/rizkicahyaa/uma-in)
 
 **干什么的**
 
@@ -621,7 +621,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 502. [Tsuyuchan-jp/umamusume-sp-calc](https://github.com/Tsuyuchan-jp/umamusume-sp-calc)
+### 38. [Tsuyuchan-jp/umamusume-sp-calc](https://github.com/Tsuyuchan-jp/umamusume-sp-calc)
 
 **干什么的**
 
@@ -637,7 +637,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 503. [rizkicahyaa/uma-scraping](https://github.com/rizkicahyaa/uma-scraping)
+### 39. [rizkicahyaa/uma-scraping](https://github.com/rizkicahyaa/uma-scraping)
 
 **干什么的**
 
@@ -653,7 +653,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 504. [Kokoapo/umamusume-trainee-dataset](https://github.com/Kokoapo/umamusume-trainee-dataset)
+### 40. [Kokoapo/umamusume-trainee-dataset](https://github.com/Kokoapo/umamusume-trainee-dataset)
 
 **干什么的**
 
@@ -669,7 +669,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 505. [188599/umamusume-daily-race-carat-earning-tracker](https://github.com/188599/umamusume-daily-race-carat-earning-tracker)
+### 41. [188599/umamusume-daily-race-carat-earning-tracker](https://github.com/188599/umamusume-daily-race-carat-earning-tracker)
 
 **干什么的**
 
@@ -685,7 +685,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 506. [Kairoli/UmaPilot_Global](https://github.com/Kairoli/UmaPilot_Global)
+### 42. [Kairoli/UmaPilot_Global](https://github.com/Kairoli/UmaPilot_Global)
 
 **干什么的**
 
@@ -701,7 +701,7 @@ Discord 社区活动服务（社团赛/社团点/WIN5）
 
 ---
 
-### 507. [jeep-ta/umaWeb](https://github.com/jeep-ta/umaWeb)
+### 43. [jeep-ta/umaWeb](https://github.com/jeep-ta/umaWeb)
 
 **干什么的**
 
@@ -717,7 +717,7 @@ Chromium 扩展：Q 版马娘在网页底部活动（可调大小/速度/数量/
 
 ---
 
-### 508. [4gn3s-t4chy0n/agnes-tachyon-3d-shooter](https://github.com/4gn3s-t4chy0n/agnes-tachyon-3d-shooter)
+### 44. [4gn3s-t4chy0n/agnes-tachyon-3d-shooter](https://github.com/4gn3s-t4chy0n/agnes-tachyon-3d-shooter)
 
 **干什么的**
 
@@ -733,7 +733,7 @@ Chromium 扩展：Q 版马娘在网页底部活动（可调大小/速度/数量/
 
 ---
 
-### 509. [umarminhas567-glitch/mern-training-umar](https://github.com/umarminhas567-glitch/mern-training-umar)
+### 45. [umarminhas567-glitch/mern-training-umar](https://github.com/umarminhas567-glitch/mern-training-umar)
 
 **干什么的**
 
@@ -749,7 +749,7 @@ Chromium 扩展：Q 版马娘在网页底部活动（可调大小/速度/数量/
 
 ---
 
-### 510. [MaximillionSnyder/umafinidad](https://github.com/MaximillionSnyder/umafinidad)
+### 46. [MaximillionSnyder/umafinidad](https://github.com/MaximillionSnyder/umafinidad)
 
 **干什么的**
 
@@ -765,7 +765,7 @@ Chromium 扩展：Q 版马娘在网页底部活动（可调大小/速度/数量/
 
 ---
 
-### 511. [steve1316/uma-android-training-helper](https://github.com/steve1316/uma-android-training-helper)
+### 47. [steve1316/uma-android-training-helper](https://github.com/steve1316/uma-android-training-helper)
 
 **干什么的**
 
@@ -781,7 +781,7 @@ Android 训练选项辅助应用
 
 ---
 
-### 512. [Linxiren/uma_automation](https://github.com/Linxiren/uma_automation)
+### 48. [Linxiren/uma_automation](https://github.com/Linxiren/uma_automation)
 
 **干什么的**
 
@@ -797,7 +797,7 @@ Android 训练选项辅助应用
 
 ---
 
-### 513. [yuurraa/umamusume-card-duel](https://github.com/yuurraa/umamusume-card-duel)
+### 49. [yuurraa/umamusume-card-duel](https://github.com/yuurraa/umamusume-card-duel)
 
 **干什么的**
 
@@ -817,7 +817,7 @@ Android 训练选项辅助应用
 
 ---
 
-### 514. [PongPagong-dev/BatiBot](https://github.com/PongPagong-dev/BatiBot)
+### 50. [PongPagong-dev/BatiBot](https://github.com/PongPagong-dev/BatiBot)
 
 **干什么的**
 
@@ -833,7 +833,7 @@ Android 训练选项辅助应用
 
 ---
 
-### 515. [SafeCanine35581/uma-pretty-english](https://github.com/SafeCanine35581/uma-pretty-english)
+### 51. [SafeCanine35581/uma-pretty-english](https://github.com/SafeCanine35581/uma-pretty-english)
 
 **干什么的**
 
@@ -849,7 +849,7 @@ Android 训练选项辅助应用
 
 ---
 
-### 516. [WenniDev/umafont](https://github.com/WenniDev/umafont)
+### 52. [WenniDev/umafont](https://github.com/WenniDev/umafont)
 
 **干什么的**
 
@@ -867,7 +867,7 @@ Android 训练选项辅助应用
 
 ---
 
-### 517. [Calandagan/Zenno-Rob-Roy](https://github.com/Calandagan/Zenno-Rob-Roy)
+### 53. [Calandagan/Zenno-Rob-Roy](https://github.com/Calandagan/Zenno-Rob-Roy)
 
 **干什么的**
 
@@ -883,7 +883,7 @@ Windows 便携自动化套件：启动器、育成机器人、福来预知、OCR
 
 ---
 
-### 518. [aoki1102si/umano-shippline](https://github.com/aoki1102si/umano-shippline)
+### 54. [aoki1102si/umano-shippline](https://github.com/aoki1102si/umano-shippline)
 
 **干什么的**
 
@@ -901,7 +901,7 @@ Windows 便携自动化套件：启动器、育成机器人、福来预知、OCR
 
 ---
 
-### 519. [Maple-M136279841/uma-musume-grub-theme](https://github.com/Maple-M136279841/uma-musume-grub-theme)
+### 55. [Maple-M136279841/uma-musume-grub-theme](https://github.com/Maple-M136279841/uma-musume-grub-theme)
 
 **干什么的**
 
@@ -917,7 +917,7 @@ Windows 便携自动化套件：启动器、育成机器人、福来预知、OCR
 
 ---
 
-### 520. [behamann/digital-torena](https://github.com/behamann/digital-torena)
+### 56. [behamann/digital-torena](https://github.com/behamann/digital-torena)
 
 **干什么的**
 
@@ -935,7 +935,7 @@ Digital Torena——赛马娘冠军杯（Champions Meeting）阵容构筑工具�
 
 ---
 
-### 521. [tnn4/uma-musume-price-estimator](https://github.com/tnn4/uma-musume-price-estimator)
+### 57. [tnn4/uma-musume-price-estimator](https://github.com/tnn4/uma-musume-price-estimator)
 
 **干什么的**
 
@@ -951,7 +951,7 @@ Digital Torena——赛马娘冠军杯（Champions Meeting）阵容构筑工具�
 
 ---
 
-### 522. [yyahz/umamusume-seed-installer](https://github.com/yyahz/umamusume-seed-installer)
+### 58. [yyahz/umamusume-seed-installer](https://github.com/yyahz/umamusume-seed-installer)
 
 **干什么的**
 
@@ -971,7 +971,7 @@ Digital Torena——赛马娘冠军杯（Champions Meeting）阵容构筑工具�
 
 ---
 
-### 523. [Shigure-Ruiseki/hachimi-tl-vi](https://github.com/Shigure-Ruiseki/hachimi-tl-vi)
+### 59. [Shigure-Ruiseki/hachimi-tl-vi](https://github.com/Shigure-Ruiseki/hachimi-tl-vi)
 
 **干什么的**
 
@@ -987,7 +987,7 @@ Hachimi 格式赛马娘越南语翻译。
 
 ---
 
-### 524. [RAPC22/Umasunda](https://github.com/RAPC22/Umasunda)
+### 60. [RAPC22/Umasunda](https://github.com/RAPC22/Umasunda)
 
 **干什么的**
 
@@ -1003,7 +1003,7 @@ Hachimi 格式赛马娘越南语翻译。
 
 ---
 
-### 525. [SheffPlaysGames/UmaSpecPriority](https://github.com/SheffPlaysGames/UmaSpecPriority)
+### 61. [SheffPlaysGames/UmaSpecPriority](https://github.com/SheffPlaysGames/UmaSpecPriority)
 
 **干什么的**
 
@@ -1019,7 +1019,7 @@ Hachimi 格式赛马娘越南语翻译。
 
 ---
 
-### 526. [Wiesmak/tracen-player](https://github.com/Wiesmak/tracen-player)
+### 62. [Wiesmak/tracen-player](https://github.com/Wiesmak/tracen-player)
 
 **干什么的**
 
@@ -1039,7 +1039,7 @@ Hachimi 格式赛马娘越南语翻译。
 
 ---
 
-### 527. [quantumxiaol/umamusume-agent-prompt](https://github.com/quantumxiaol/umamusume-agent-prompt)
+### 63. [quantumxiaol/umamusume-agent-prompt](https://github.com/quantumxiaol/umamusume-agent-prompt)
 
 **干什么的**
 
@@ -1057,7 +1057,7 @@ Hachimi 格式赛马娘越南语翻译。
 
 ---
 
-### 528. [KevinVG207/GodotUmaKart](https://github.com/KevinVG207/GodotUmaKart)
+### 64. [KevinVG207/GodotUmaKart](https://github.com/KevinVG207/GodotUmaKart)
 
 **干什么的**
 
@@ -1073,7 +1073,7 @@ Godot 卡丁车同人竞速游戏
 
 ---
 
-### 529. [ZuseGD/Umamusume_Virgo_Cup_Dashboard](https://github.com/ZuseGD/Umamusume_Virgo_Cup_Dashboard)
+### 65. [ZuseGD/Umamusume_Virgo_Cup_Dashboard](https://github.com/ZuseGD/Umamusume_Virgo_Cup_Dashboard)
 
 **干什么的**
 
@@ -1093,7 +1093,7 @@ Godot 卡丁车同人竞速游戏
 
 ---
 
-### 530. [cangwulu/UmamusumeAutoBreeding](https://github.com/cangwulu/UmamusumeAutoBreeding)
+### 66. [cangwulu/UmamusumeAutoBreeding](https://github.com/cangwulu/UmamusumeAutoBreeding)
 
 **干什么的**
 
@@ -1111,7 +1111,7 @@ Godot 卡丁车同人竞速游戏
 
 ---
 
-### 531. [KusozakoAtama10k/Umapyoi-Delight](https://github.com/KusozakoAtama10k/Umapyoi-Delight)
+### 67. [KusozakoAtama10k/Umapyoi-Delight](https://github.com/KusozakoAtama10k/Umapyoi-Delight)
 
 **干什么的**
 
@@ -1127,7 +1127,7 @@ Umapyoi-Delight（无描述，仅据仓库名，Minecraft 联动推断）
 
 ---
 
-### 532. [mayiflex/UmamusumeDarkMode](https://github.com/mayiflex/UmamusumeDarkMode)
+### 68. [mayiflex/UmamusumeDarkMode](https://github.com/mayiflex/UmamusumeDarkMode)
 
 **干什么的**
 
@@ -1145,7 +1145,7 @@ Umapyoi-Delight（无描述，仅据仓库名，Minecraft 联动推断）
 
 ---
 
-### 533. [Iagobarros211256/umamusume-all-in-one-kde-plasma-port](https://github.com/Iagobarros211256/umamusume-all-in-one-kde-plasma-port)
+### 69. [Iagobarros211256/umamusume-all-in-one-kde-plasma-port](https://github.com/Iagobarros211256/umamusume-all-in-one-kde-plasma-port)
 
 **干什么的**
 
@@ -1161,7 +1161,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 534. [carupisu0320/umamusume-rinoronnti](https://github.com/carupisu0320/umamusume-rinoronnti)
+### 70. [carupisu0320/umamusume-rinoronnti](https://github.com/carupisu0320/umamusume-rinoronnti)
 
 **干什么的**
 
@@ -1179,7 +1179,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 535. [fzdeltaa/everett-bot](https://github.com/fzdeltaa/everett-bot)
+### 71. [fzdeltaa/everett-bot](https://github.com/fzdeltaa/everett-bot)
 
 **干什么的**
 
@@ -1195,7 +1195,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 536. [nhelv69/JaranTL](https://github.com/nhelv69/JaranTL)
+### 72. [nhelv69/JaranTL](https://github.com/nhelv69/JaranTL)
 
 **干什么的**
 
@@ -1213,7 +1213,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 537. [pn-somesubs/umamusume_cinderella_gray](https://github.com/pn-somesubs/umamusume_cinderella_gray)
+### 73. [pn-somesubs/umamusume_cinderella_gray](https://github.com/pn-somesubs/umamusume_cinderella_gray)
 
 **干什么的**
 
@@ -1231,7 +1231,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 538. [tonyzeng262/uma-musume-companion](https://github.com/tonyzeng262/uma-musume-companion)
+### 74. [tonyzeng262/uma-musume-companion](https://github.com/tonyzeng262/uma-musume-companion)
 
 **干什么的**
 
@@ -1247,7 +1247,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 539. [misterlolipop04/misterlolipop04.github.io](https://github.com/misterlolipop04/misterlolipop04.github.io)
+### 75. [misterlolipop04/misterlolipop04.github.io](https://github.com/misterlolipop04/misterlolipop04.github.io)
 
 **干什么的**
 
@@ -1265,7 +1265,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 540. [Devdarsh1307/ToraBot](https://github.com/Devdarsh1307/ToraBot)
+### 76. [Devdarsh1307/ToraBot](https://github.com/Devdarsh1307/ToraBot)
 
 **干什么的**
 
@@ -1281,7 +1281,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 541. [umapyoi-calc/umapyoi-calc](https://github.com/umapyoi-calc/umapyoi-calc)
+### 77. [umapyoi-calc/umapyoi-calc](https://github.com/umapyoi-calc/umapyoi-calc)
 
 **干什么的**
 
@@ -1297,7 +1297,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 542. [Starscream-14/umamusume-autotrain](https://github.com/Starscream-14/umamusume-autotrain)
+### 78. [Starscream-14/umamusume-autotrain](https://github.com/Starscream-14/umamusume-autotrain)
 
 **干什么的**
 
@@ -1313,7 +1313,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 543. [kattychankattychan2-source/mambo-deno-site](https://github.com/kattychankattychan2-source/mambo-deno-site)
+### 79. [kattychankattychan2-source/mambo-deno-site](https://github.com/kattychankattychan2-source/mambo-deno-site)
 
 **干什么的**
 
@@ -1329,7 +1329,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 544. [kawa0x0A/UmamusumeIconRolling](https://github.com/kawa0x0A/UmamusumeIconRolling)
+### 80. [kawa0x0A/UmamusumeIconRolling](https://github.com/kawa0x0A/UmamusumeIconRolling)
 
 **干什么的**
 
@@ -1345,7 +1345,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 545. [kawa0x0A/UmamusumePointP](https://github.com/kawa0x0A/UmamusumePointP)
+### 81. [kawa0x0A/UmamusumePointP](https://github.com/kawa0x0A/UmamusumePointP)
 
 **干什么的**
 
@@ -1361,7 +1361,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 546. [Muhammad-Ahmad-cyber006/UmaMusume_DOOM_GAME](https://github.com/Muhammad-Ahmad-cyber006/UmaMusume_DOOM_GAME)
+### 82. [Muhammad-Ahmad-cyber006/UmaMusume_DOOM_GAME](https://github.com/Muhammad-Ahmad-cyber006/UmaMusume_DOOM_GAME)
 
 **干什么的**
 
@@ -1377,7 +1377,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 547. [NightxRainbow/Data-Crawl-Umamusume](https://github.com/NightxRainbow/Data-Crawl-Umamusume)
+### 83. [NightxRainbow/Data-Crawl-Umamusume](https://github.com/NightxRainbow/Data-Crawl-Umamusume)
 
 **干什么的**
 
@@ -1394,7 +1394,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 ---
 
 
-### 549. [abacus372/uma-inshi-shuukai](https://github.com/abacus372/uma-inshi-shuukai)
+### 84. [abacus372/uma-inshi-shuukai](https://github.com/abacus372/uma-inshi-shuukai)
 
 **干什么的**
 
@@ -1412,7 +1412,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 550. [Nighty3333/HeavenCast](https://github.com/Nighty3333/HeavenCast)
+### 85. [Nighty3333/HeavenCast](https://github.com/Nighty3333/HeavenCast)
 
 **干什么的**
 
@@ -1428,7 +1428,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 551. [pqqqqqdev/UmaDesktopPet](https://github.com/pqqqqqdev/UmaDesktopPet)
+### 86. [pqqqqqdev/UmaDesktopPet](https://github.com/pqqqqqdev/UmaDesktopPet)
 
 **干什么的**
 
@@ -1448,7 +1448,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 552. [carloshosiqueira/UmamusumeScoreAverage-TT](https://github.com/carloshosiqueira/UmamusumeScoreAverage-TT)
+### 87. [carloshosiqueira/UmamusumeScoreAverage-TT](https://github.com/carloshosiqueira/UmamusumeScoreAverage-TT)
 
 **干什么的**
 
@@ -1466,7 +1466,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 553. [cjcajoles/Umamusume](https://github.com/cjcajoles/Umamusume)
+### 88. [cjcajoles/Umamusume](https://github.com/cjcajoles/Umamusume)
 
 **干什么的**
 
@@ -1484,7 +1484,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 554. [daftuyda/CustomCard](https://github.com/daftuyda/CustomCard)
+### 89. [daftuyda/CustomCard](https://github.com/daftuyda/CustomCard)
 
 **干什么的**
 
@@ -1502,7 +1502,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 555. [kawa0x0A/UmamusumeScalingPuzzle](https://github.com/kawa0x0A/UmamusumeScalingPuzzle)
+### 90. [kawa0x0A/UmamusumeScalingPuzzle](https://github.com/kawa0x0A/UmamusumeScalingPuzzle)
 
 **干什么的**
 
@@ -1518,7 +1518,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 556. [kawa0x0A/UmamusumeTowerBattle](https://github.com/kawa0x0A/UmamusumeTowerBattle)
+### 91. [kawa0x0A/UmamusumeTowerBattle](https://github.com/kawa0x0A/UmamusumeTowerBattle)
 
 **干什么的**
 
@@ -1534,7 +1534,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 557. [niizam/uma-fps-unlocker](https://github.com/niizam/uma-fps-unlocker)
+### 92. [niizam/uma-fps-unlocker](https://github.com/niizam/uma-fps-unlocker)
 
 **干什么的**
 
@@ -1554,7 +1554,7 @@ KDE Plasma 一体化移植项目（无描述，仅据仓库名）
 
 ---
 
-### 558. [Martin-Milbradt/uma-grand-live](https://github.com/Martin-Milbradt/uma-grand-live)
+### 93. [Martin-Milbradt/uma-grand-live](https://github.com/Martin-Milbradt/uma-grand-live)
 
 **干什么的**
 
@@ -1570,7 +1570,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 559. [kawa0x0A/UmamusumeProfileQuiz](https://github.com/kawa0x0A/UmamusumeProfileQuiz)
+### 94. [kawa0x0A/UmamusumeProfileQuiz](https://github.com/kawa0x0A/UmamusumeProfileQuiz)
 
 **干什么的**
 
@@ -1586,7 +1586,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 560. [xuandinh030705/umamusume](https://github.com/xuandinh030705/umamusume)
+### 95. [xuandinh030705/umamusume](https://github.com/xuandinh030705/umamusume)
 
 **干什么的**
 
@@ -1604,7 +1604,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 561. [eduardomartins-hub/training_html_css](https://github.com/eduardomartins-hub/training_html_css)
+### 96. [eduardomartins-hub/training_html_css](https://github.com/eduardomartins-hub/training_html_css)
 
 **干什么的**
 
@@ -1620,7 +1620,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 562. [eueliseeu/java-calculator](https://github.com/eueliseeu/java-calculator)
+### 97. [eueliseeu/java-calculator](https://github.com/eueliseeu/java-calculator)
 
 **干什么的**
 
@@ -1636,7 +1636,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 563. [yogutilin/Java-Umamusume-](https://github.com/yogutilin/Java-Umamusume-)
+### 98. [yogutilin/Java-Umamusume-](https://github.com/yogutilin/Java-Umamusume-)
 
 **干什么的**
 
@@ -1654,7 +1654,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 564. [operaodev/umafetch](https://github.com/operaodev/umafetch)
+### 99. [operaodev/umafetch](https://github.com/operaodev/umafetch)
 
 **干什么的**
 
@@ -1674,7 +1674,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 565. [kawa0x0A/UmamusumeZoom](https://github.com/kawa0x0A/UmamusumeZoom)
+### 100. [kawa0x0A/UmamusumeZoom](https://github.com/kawa0x0A/UmamusumeZoom)
 
 **干什么的**
 
@@ -1690,7 +1690,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 566. [MaximillionSnyder/MaximillionSnyder.github.io](https://github.com/MaximillionSnyder/MaximillionSnyder.github.io)
+### 101. [MaximillionSnyder/MaximillionSnyder.github.io](https://github.com/MaximillionSnyder/MaximillionSnyder.github.io)
 
 **干什么的**
 
@@ -1706,7 +1706,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 567. [mikaeljuliao/-next-trainings-lab](https://github.com/mikaeljuliao/-next-trainings-lab)
+### 102. [mikaeljuliao/-next-trainings-lab](https://github.com/mikaeljuliao/-next-trainings-lab)
 
 **干什么的**
 
@@ -1722,7 +1722,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 568. [llcaptainmorgan/OverwatchHorseRacing](https://github.com/llcaptainmorgan/OverwatchHorseRacing)
+### 103. [llcaptainmorgan/OverwatchHorseRacing](https://github.com/llcaptainmorgan/OverwatchHorseRacing)
 
 **干什么的**
 
@@ -1738,7 +1738,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 569. [longhazem/himne](https://github.com/longhazem/himne)
+### 104. [longhazem/himne](https://github.com/longhazem/himne)
 
 **干什么的**
 
@@ -1754,7 +1754,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 570. [Angelix1/umamusume](https://github.com/Angelix1/umamusume)
+### 105. [Angelix1/umamusume](https://github.com/Angelix1/umamusume)
 
 **干什么的**
 
@@ -1770,7 +1770,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 571. [UmaNoYoru/Umamusume-Dark-Mode](https://github.com/UmaNoYoru/Umamusume-Dark-Mode)
+### 106. [UmaNoYoru/Umamusume-Dark-Mode](https://github.com/UmaNoYoru/Umamusume-Dark-Mode)
 
 **干什么的**
 
@@ -1786,7 +1786,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 572. [Rom1foucher/LiveRoute](https://github.com/Rom1foucher/LiveRoute)
+### 107. [Rom1foucher/LiveRoute](https://github.com/Rom1foucher/LiveRoute)
 
 **干什么的**
 
@@ -1802,7 +1802,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 573. [mielkotatsulala-crypto/umamusume-goods-navi](https://github.com/mielkotatsulala-crypto/umamusume-goods-navi)
+### 108. [mielkotatsulala-crypto/umamusume-goods-navi](https://github.com/mielkotatsulala-crypto/umamusume-goods-navi)
 
 **干什么的**
 
@@ -1820,7 +1820,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 574. [AngelHC001/proyClassroom](https://github.com/AngelHC001/proyClassroom)
+### 109. [AngelHC001/proyClassroom](https://github.com/AngelHC001/proyClassroom)
 
 **干什么的**
 
@@ -1836,7 +1836,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 575. [DsiHch/Umamusume-roll-simulator](https://github.com/DsiHch/Umamusume-roll-simulator)
+### 110. [DsiHch/Umamusume-roll-simulator](https://github.com/DsiHch/Umamusume-roll-simulator)
 
 **干什么的**
 
@@ -1852,7 +1852,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 576. [Zennisch/UmaDex](https://github.com/Zennisch/UmaDex)
+### 111. [Zennisch/UmaDex](https://github.com/Zennisch/UmaDex)
 
 **干什么的**
 
@@ -1870,7 +1870,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 577. [iurker1758/umalab](https://github.com/iurker1758/umalab)
+### 112. [iurker1758/umalab](https://github.com/iurker1758/umalab)
 
 **干什么的**
 
@@ -1886,7 +1886,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 578. [witenson-cmyk/Umamusume-Pretty-Derby-Manual-AP-World](https://github.com/witenson-cmyk/Umamusume-Pretty-Derby-Manual-AP-World)
+### 113. [witenson-cmyk/Umamusume-Pretty-Derby-Manual-AP-World](https://github.com/witenson-cmyk/Umamusume-Pretty-Derby-Manual-AP-World)
 
 **干什么的**
 
@@ -1904,7 +1904,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 579. [Tsuyuchan-jp/umamusume-rental-factor-fill](https://github.com/Tsuyuchan-jp/umamusume-rental-factor-fill)
+### 114. [Tsuyuchan-jp/umamusume-rental-factor-fill](https://github.com/Tsuyuchan-jp/umamusume-rental-factor-fill)
 
 **干什么的**
 
@@ -1920,7 +1920,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 580. [ZhuWilliam/uma_sp_to_bashin_knapsack](https://github.com/ZhuWilliam/uma_sp_to_bashin_knapsack)
+### 115. [ZhuWilliam/uma_sp_to_bashin_knapsack](https://github.com/ZhuWilliam/uma_sp_to_bashin_knapsack)
 
 **干什么的**
 
@@ -1938,7 +1938,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 581. [nnaemekaede/Uma-Spark-Calculator](https://github.com/nnaemekaede/Uma-Spark-Calculator)
+### 116. [nnaemekaede/Uma-Spark-Calculator](https://github.com/nnaemekaede/Uma-Spark-Calculator)
 
 **干什么的**
 
@@ -1956,7 +1956,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 582. [summerwya/uma-bone-tools](https://github.com/summerwya/uma-bone-tools)
+### 117. [summerwya/uma-bone-tools](https://github.com/summerwya/uma-bone-tools)
 
 **干什么的**
 
@@ -1972,7 +1972,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 583. [DereckFault99/umamusume-pagina](https://github.com/DereckFault99/umamusume-pagina)
+### 118. [DereckFault99/umamusume-pagina](https://github.com/DereckFault99/umamusume-pagina)
 
 **干什么的**
 
@@ -1988,7 +1988,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 584. [anmin517/tavern-helper-uma](https://github.com/anmin517/tavern-helper-uma)
+### 119. [anmin517/tavern-helper-uma](https://github.com/anmin517/tavern-helper-uma)
 
 **干什么的**
 
@@ -2006,7 +2006,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 585. [jsntm/UmaTT_Discordbot](https://github.com/jsntm/UmaTT_Discordbot)
+### 120. [jsntm/UmaTT_Discordbot](https://github.com/jsntm/UmaTT_Discordbot)
 
 **干什么的**
 
@@ -2022,7 +2022,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 586. [VuLeDuy1/umabreeder](https://github.com/VuLeDuy1/umabreeder)
+### 121. [VuLeDuy1/umabreeder](https://github.com/VuLeDuy1/umabreeder)
 
 **干什么的**
 
@@ -2040,7 +2040,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 587. [VuLeDuy1/Umagraph](https://github.com/VuLeDuy1/Umagraph)
+### 122. [VuLeDuy1/Umagraph](https://github.com/VuLeDuy1/Umagraph)
 
 **干什么的**
 
@@ -2058,7 +2058,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 588. [damon-murdoch/uma-resources](https://github.com/damon-murdoch/uma-resources)
+### 123. [damon-murdoch/uma-resources](https://github.com/damon-murdoch/uma-resources)
 
 **干什么的**
 
@@ -2074,7 +2074,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 589. [markvalmores/Uma-Musume-Derby-Slots](https://github.com/markvalmores/Uma-Musume-Derby-Slots)
+### 124. [markvalmores/Uma-Musume-Derby-Slots](https://github.com/markvalmores/Uma-Musume-Derby-Slots)
 
 **干什么的**
 
@@ -2092,7 +2092,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 590. [lakazatong/uma-musume-anki](https://github.com/lakazatong/uma-musume-anki)
+### 125. [lakazatong/uma-musume-anki](https://github.com/lakazatong/uma-musume-anki)
 
 **干什么的**
 
@@ -2108,7 +2108,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 591. [MonikuBalling/UmAI](https://github.com/MonikuBalling/UmAI)
+### 126. [MonikuBalling/UmAI](https://github.com/MonikuBalling/UmAI)
 
 **干什么的**
 
@@ -2124,7 +2124,7 @@ Grand Live 歌曲购入与 Performance Point 消耗单文件追踪器
 
 ---
 
-### 592. [brightlabs-vrc/urs-community](https://github.com/brightlabs-vrc/urs-community)
+### 127. [brightlabs-vrc/urs-community](https://github.com/brightlabs-vrc/urs-community)
 
 **干什么的**
 
@@ -2142,7 +2142,7 @@ URS 社区准则与资源，由我们的合作伙伴赛马娘竞速协会管理�
 
 ---
 
-### 593. [quantumxiaol/umamusume-qq-bot](https://github.com/quantumxiaol/umamusume-qq-bot)
+### 128. [quantumxiaol/umamusume-qq-bot](https://github.com/quantumxiaol/umamusume-qq-bot)
 
 **干什么的**
 
@@ -2160,7 +2160,7 @@ URS 社区准则与资源，由我们的合作伙伴赛马娘竞速协会管理�
 
 ---
 
-### 594. [Onotoki/Umapyoi-Portal](https://github.com/Onotoki/Umapyoi-Portal)
+### 129. [Onotoki/Umapyoi-Portal](https://github.com/Onotoki/Umapyoi-Portal)
 
 **干什么的**
 
@@ -2176,7 +2176,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 595. [DereckFault99/pagina-aeropuerto-umamusume](https://github.com/DereckFault99/pagina-aeropuerto-umamusume)
+### 130. [DereckFault99/pagina-aeropuerto-umamusume](https://github.com/DereckFault99/pagina-aeropuerto-umamusume)
 
 **干什么的**
 
@@ -2192,7 +2192,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 596. [DrMoppig/Umamusume-helper](https://github.com/DrMoppig/Umamusume-helper)
+### 131. [DrMoppig/Umamusume-helper](https://github.com/DrMoppig/Umamusume-helper)
 
 **干什么的**
 
@@ -2208,7 +2208,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 597. [OrangeII/umaui](https://github.com/OrangeII/umaui)
+### 132. [OrangeII/umaui](https://github.com/OrangeII/umaui)
 
 **干什么的**
 
@@ -2224,7 +2224,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 598. [MattG129/Umamusume-Scout-Planning-Calculator](https://github.com/MattG129/Umamusume-Scout-Planning-Calculator)
+### 133. [MattG129/Umamusume-Scout-Planning-Calculator](https://github.com/MattG129/Umamusume-Scout-Planning-Calculator)
 
 **干什么的**
 
@@ -2240,7 +2240,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 599. [lgoon0616lgoon-cmyk/umamusume-song-search](https://github.com/lgoon0616lgoon-cmyk/umamusume-song-search)
+### 134. [lgoon0616lgoon-cmyk/umamusume-song-search](https://github.com/lgoon0616lgoon-cmyk/umamusume-song-search)
 
 **干什么的**
 
@@ -2256,7 +2256,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 600. [lgoon0616lgoon-cmyk/umamusume-song-search-](https://github.com/lgoon0616lgoon-cmyk/umamusume-song-search-)
+### 135. [lgoon0616lgoon-cmyk/umamusume-song-search-](https://github.com/lgoon0616lgoon-cmyk/umamusume-song-search-)
 
 **干什么的**
 
@@ -2272,7 +2272,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 601. [WeegeeNumbuh1/MamboMonitor](https://github.com/WeegeeNumbuh1/MamboMonitor)
+### 136. [WeegeeNumbuh1/MamboMonitor](https://github.com/WeegeeNumbuh1/MamboMonitor)
 
 **干什么的**
 
@@ -2290,7 +2290,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 602. [Pedro-lazy/Wiki-de-UmaMusume](https://github.com/Pedro-lazy/Wiki-de-UmaMusume)
+### 137. [Pedro-lazy/Wiki-de-UmaMusume](https://github.com/Pedro-lazy/Wiki-de-UmaMusume)
 
 **干什么的**
 
@@ -2306,7 +2306,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 603. [LilyWayLolz/mudamusume](https://github.com/LilyWayLolz/mudamusume)
+### 138. [LilyWayLolz/mudamusume](https://github.com/LilyWayLolz/mudamusume)
 
 **干什么的**
 
@@ -2322,7 +2322,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 604. [DrMoppig/umamusume-news](https://github.com/DrMoppig/umamusume-news)
+### 139. [DrMoppig/umamusume-news](https://github.com/DrMoppig/umamusume-news)
 
 **干什么的**
 
@@ -2338,7 +2338,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 605. [doodush/umascheduler](https://github.com/doodush/umascheduler)
+### 140. [doodush/umascheduler](https://github.com/doodush/umascheduler)
 
 **干什么的**
 
@@ -2356,7 +2356,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 606. [CatsLover2006/umaTools](https://github.com/CatsLover2006/umaTools)
+### 141. [CatsLover2006/umaTools](https://github.com/CatsLover2006/umaTools)
 
 **干什么的**
 
@@ -2372,7 +2372,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 607. [Sosyaa-Yanzhi/PrettyDerby_JapanUmamusumeManagementSystem](https://github.com/Sosyaa-Yanzhi/PrettyDerby_JapanUmamusumeManagementSystem)
+### 142. [Sosyaa-Yanzhi/PrettyDerby_JapanUmamusumeManagementSystem](https://github.com/Sosyaa-Yanzhi/PrettyDerby_JapanUmamusumeManagementSystem)
 
 **干什么的**
 
@@ -2388,7 +2388,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 608. [iamdumb2735-sketch/Sakura-Bakushin-O-s-quiz](https://github.com/iamdumb2735-sketch/Sakura-Bakushin-O-s-quiz)
+### 143. [iamdumb2735-sketch/Sakura-Bakushin-O-s-quiz](https://github.com/iamdumb2735-sketch/Sakura-Bakushin-O-s-quiz)
 
 **干什么的**
 
@@ -2404,7 +2404,7 @@ Umapyoi 门户站（无描述，仅据仓库名）
 
 ---
 
-### 609. [Sneppys/UmaShader](https://github.com/Sneppys/UmaShader)
+### 144. [Sneppys/UmaShader](https://github.com/Sneppys/UmaShader)
 
 **干什么的**
 
@@ -2420,7 +2420,7 @@ VRChat 可用的赛马娘风格 Unity 着色器，使用游戏原纹理。
 
 ---
 
-### 610. [LaughingMuffin/muffin-hub-umamusume-sweepy](https://github.com/LaughingMuffin/muffin-hub-umamusume-sweepy)
+### 145. [LaughingMuffin/muffin-hub-umamusume-sweepy](https://github.com/LaughingMuffin/muffin-hub-umamusume-sweepy)
 
 **干什么的**
 
@@ -2436,7 +2436,7 @@ Steam 版无头育成机器人，Sweepy 的维护 fork
 
 ---
 
-### 611. [turbokazax/uma-status-line](https://github.com/turbokazax/uma-status-line)
+### 146. [turbokazax/uma-status-line](https://github.com/turbokazax/uma-status-line)
 
 **干什么的**
 
@@ -2452,7 +2452,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 612. [viajero-comun12/Umamusume](https://github.com/viajero-comun12/Umamusume)
+### 147. [viajero-comun12/Umamusume](https://github.com/viajero-comun12/Umamusume)
 
 **干什么的**
 
@@ -2470,7 +2470,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 613. [kyra33/GachaGameCalendar](https://github.com/kyra33/GachaGameCalendar)
+### 148. [kyra33/GachaGameCalendar](https://github.com/kyra33/GachaGameCalendar)
 
 **干什么的**
 
@@ -2486,7 +2486,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 614. [BrandonL00/UmaSim](https://github.com/BrandonL00/UmaSim)
+### 149. [BrandonL00/UmaSim](https://github.com/BrandonL00/UmaSim)
 
 **干什么的**
 
@@ -2502,7 +2502,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 615. [JustinRRios/umamusume-career-analyzer](https://github.com/JustinRRios/umamusume-career-analyzer)
+### 150. [JustinRRios/umamusume-career-analyzer](https://github.com/JustinRRios/umamusume-career-analyzer)
 
 **干什么的**
 
@@ -2518,7 +2518,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 616. [marcosw170398/training-app](https://github.com/marcosw170398/training-app)
+### 151. [marcosw170398/training-app](https://github.com/marcosw170398/training-app)
 
 **干什么的**
 
@@ -2534,7 +2534,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 617. [nika75984-cpu/Uamusume](https://github.com/nika75984-cpu/Uamusume)
+### 152. [nika75984-cpu/Uamusume](https://github.com/nika75984-cpu/Uamusume)
 
 **干什么的**
 
@@ -2552,7 +2552,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 618. [Nemmoxida/Etsuko-Otonashi-Bot](https://github.com/Nemmoxida/Etsuko-Otonashi-Bot)
+### 153. [Nemmoxida/Etsuko-Otonashi-Bot](https://github.com/Nemmoxida/Etsuko-Otonashi-Bot)
 
 **干什么的**
 
@@ -2568,7 +2568,7 @@ Claude Code 动画马娘状态栏
 
 ---
 
-### 619. [lunauii/wei-timer](https://github.com/lunauii/wei-timer)
+### 154. [lunauii/wei-timer](https://github.com/lunauii/wei-timer)
 
 **干什么的**
 
