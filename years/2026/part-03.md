@@ -2378,21 +2378,6 @@ Python 仿赛马娘游戏
 
 ---
 
-### 446. [umair150/UmairAliCH-NIAI-Batch-3](https://github.com/umair150/UmairAliCH-NIAI-Batch-3)
-
-**干什么的**
-
-我的 **NIAI – NETSOL 第 3 期 AI/ML 培训**仓库，属于 NAVTTC 项目。本仓库包含整个 t… 期间完成的课堂笔记、实践练习、作业和 NAVTTC 任务。
-
-**现在还能用吗**
-
-🟢 近期在更新，可能能用
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2026-10-13
-
----
 
 ### 447. [chongha96/Umamusume-CM-Data-Pipeline](https://github.com/chongha96/Umamusume-CM-Data-Pipeline)
 
