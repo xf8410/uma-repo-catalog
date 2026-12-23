@@ -242,21 +242,6 @@ NoneBot 赛马娘插件（无描述）
 
 ---
 
-### 15. [The-OwlVips/phpTraining](https://github.com/The-OwlVips/phpTraining)
-
-**干什么的**
-
-PHP 练习仓库，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🟠 较久没更新，需核对
-
-**游戏版本：** 未知
-
-⭐ 0 · PHP · 最后更新 2024-09-15
-
----
 
 ### 16. [uma-novamodule/uma_trainingg](https://github.com/uma-novamodule/uma_trainingg)
 
@@ -380,21 +365,6 @@ umar 训练（简介仅 umar-training，性质不明）
 
 ---
 
-### 23. [Silvio-SC/training-location-API](https://github.com/Silvio-SC/training-location-API)
-
-**干什么的**
-
-查找与评价格斗训练地点的 API，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🟠 较久没更新，需核对
-
-**游戏版本：** 未知
-
-⭐ 0 · Java · 最后更新 2024-08-21
-
----
 
 ### 24. [SSHZ-ORG/hakuraku](https://github.com/SSHZ-ORG/hakuraku)
 
@@ -548,21 +518,6 @@ umar 训练（简介仅 umar-training，性质不明）
 
 ---
 
-### 33. [RaissaPeneluc/.NET-CSharp-TrainingAPI](https://github.com/RaissaPeneluc/.NET-CSharp-TrainingAPI)
-
-**干什么的**
-
-练习用 Web API：C#/.NET、Entity Framework 与 CRUD，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🟠 较久没更新，需核对
-
-**游戏版本：** 未知
-
-⭐ 0 · C# · 最后更新 2024-06-01
-
----
 
 ### 34. [shinjiyu/UmaMusumePrettyDerby_AutoBot](https://github.com/shinjiyu/UmaMusumePrettyDerby_AutoBot)
 
@@ -748,21 +703,6 @@ SBGT 国服辅助工具运行组件
 
 ---
 
-### 45. [Campus-Advisors/github-education-teacher-training-UMANG772](https://github.com/Campus-Advisors/github-education-teacher-training-UMANG772)
-
-**干什么的**
-
-GitHub Classroom 创建的仓（描述仅此）
-
-**现在还能用吗**
-
-🟠 较久没更新，需核对
-
-**游戏版本：** 未知
-
-⭐ 0 · 最后更新 2024-03-24
-
----
 
 ### 46. [YujiMatubara/Yolov8-Training](https://github.com/YujiMatubara/Yolov8-Training)
 
