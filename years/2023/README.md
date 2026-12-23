@@ -160,21 +160,6 @@ Hoi4ウマ娘MOD作成
 
 ---
 
-### 10. [Sonvene/CodeTraining](https://github.com/Sonvene/CodeTraining)
-
-**干什么的**
-
-葡语编程训练小项目合集平台，与赛马娘无明显关系。
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · Python · 最后更新 2023-11-07
-
----
 
 ### 11. [g-Ratie/UmaMusume-ImageColor-Extractor](https://github.com/g-Ratie/UmaMusume-ImageColor-Extractor)
 
@@ -1106,21 +1091,6 @@ compare updated text/比较提取的更新文本
 
 ---
 
-### 66. [wwwacedo/easy-training](https://github.com/wwwacedo/easy-training)
-
-**干什么的**
-
-一个用于编排健身训练并将数据保存在浏览器 localStorage 中的 Web 应用。
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · JavaScript · 最后更新 2023-01-29
-
----
 
 ### 67. [huidetang/XiandaiFenshuVol5](https://github.com/huidetang/XiandaiFenshuVol5)
 
@@ -1170,21 +1140,6 @@ compare updated text/比较提取的更新文本
 
 ---
 
-### 70. [diegoprado-developer/bank-training](https://github.com/diegoprado-developer/bank-training)
-
-**干什么的**
-
-目标是用 Angular 第 6 版开发一个 SPA（单页应用）网上银行。尽管这是框架的新版本，你们仍可从第 2 版起跟随教程和…
-
-**现在还能用吗**
-
-🔴 多年没更新，大概率过时
-
-**游戏版本：** 未知
-
-⭐ 0 · TypeScript · 最后更新 2023-01-07
-
----
 
 ### 71. [chieri-bot/umamusume-alias](https://github.com/chieri-bot/umamusume-alias)
 
